@@ -1,0 +1,345 @@
+{
+  "category": {
+    "id": "business-finance",
+    "name_ar": "الأعمال والمبيعات والمالية والتسويق",
+    "name_en": "Business, CRM, Finance & SEO",
+    "icon": "briefcase",
+    "desc_ar": "إدارة علاقات العملاء CRM، المحاسبة والفواتير Zoho Books، وتحليل التسويق والـ SEO.",
+    "skill_count": 36,
+    "plugin_count": 5,
+    "active_count": 0,
+    "plugins": [
+      "levels-fyi",
+      "semrush",
+      "zoho-bigin",
+      "zoho-crm-plugin",
+      "zohobooks-antigravity"
+    ]
+  },
+  "skills": [
+    {
+      "id": "levels-fyi/benchmark-my-pay",
+      "plugin": "levels-fyi",
+      "name": "benchmark-my-pay",
+      "description": "Benchmark the user's current pay with Levels.fyi data. Use for 'am I underpaid', raise or promotion talks, merit-cycle or comp statements, equity refreshers, and recruiter pay-expectation questions.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "levels-fyi/compare-offers",
+      "plugin": "levels-fyi",
+      "name": "compare-offers",
+      "description": "Compare job offers side by side with Levels.fyi pay data. Use when the user has two or more offers, a counteroffer, or an offer and their current job, and asks which to take or which pays more.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "levels-fyi/contribute-salary",
+      "plugin": "levels-fyi",
+      "name": "contribute-salary",
+      "description": "Add the user's own salary or offer to Levels.fyi. Use when the user wants to share, submit or add their pay, including from an offer letter or comp statement, or says yes after you offer to add it.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "levels-fyi/evaluate-offer",
+      "plugin": "levels-fyi",
+      "name": "evaluate-offer",
+      "description": "Evaluate a job offer, counteroffer or retention offer against Levels.fyi pay. Use when the user shares or uploads an offer letter and asks if it's good, fair or low, or what to negotiate.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "levels-fyi/get-started",
+      "plugin": "levels-fyi",
+      "name": "get-started",
+      "description": "Show what Levels.fyi can do and suggest first questions. Use right after the plugin is installed, or when the user asks what Levels.fyi can do or how to start.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "levels-fyi/levels-fyi",
+      "plugin": "levels-fyi",
+      "name": "levels-fyi",
+      "description": "Answer pay and job questions with Levels.fyi data, or report wrong or missing data. Use for any salary or pay question, company pay by level, pay by city or country, RSU vesting, or open jobs.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "semrush/backlink-audit",
+      "plugin": "semrush",
+      "name": "backlink-audit",
+      "description": "Audit a domain's backlink profile — anchor distribution, referring domains, toxic patterns, competitor link gaps, and broken-link recovery — and produce an evidence-labeled action plan. Use when the user asks for a backlink audit, whether their links are toxic or spammy, where competitors get links they do not have, or how to recover lost links.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "semrush/competitor-gap",
+      "plugin": "semrush",
+      "name": "competitor-gap",
+      "description": "Identify a domain's real search competitors from shared rankings, then map keyword, content, backlink, and traffic-channel gaps with a prioritised closing plan. Use when the user asks who competes with them in search, which keywords or content they are missing, or how they compare against a named competitor.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "semrush/content-brief",
+      "plugin": "semrush",
+      "name": "content-brief",
+      "description": "Turn one target keyword into a content brief a writer can ship — intent, audience and angle, SERP context, title and meta description, outline, FAQs, scope guidance, and an internal linking plan. Use when the user asks for a content brief, a blog outline, what to write about a keyword, or how long an article should be.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "semrush/internal-link-audit",
+      "plugin": "semrush",
+      "name": "internal-link-audit",
+      "description": "Audit internal linking to find orphan pages, broken internal links, crawl-depth problems, and weak anchor distribution, then plan the hub-and-spoke structure that fixes them. Use when the user asks about internal links, orphan pages, site architecture, crawl depth, or how to pass authority to priority pages.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "semrush/keyword-research",
+      "plugin": "semrush",
+      "name": "keyword-research",
+      "description": "Run a keyword research workflow on a topic or domain — existing rankings, keyword ideas from a seed, intent classification, filtering by volume, difficulty, CPC and business value, then clustering by topic. Use when the user asks for keyword research, keyword ideas, search volume or keyword difficulty, or which keywords to target.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "semrush/schema-markup",
+      "plugin": "semrush",
+      "name": "schema-markup",
+      "description": "Audit the structured data a page actually declares, decide which entities belong on it, and draft validated JSON-LD from verified facts only, separating Schema.org validity from Google rich-result eligibility. Use when the user asks about schema markup, structured data, JSON-LD, or whether a page is eligible for rich results.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "semrush/serp-analysis",
+      "plugin": "semrush",
+      "name": "serp-analysis",
+      "description": "Analyse the current Google top 10 for one keyword — keyword metrics, search intent, SERP features, the winning content format, and the gap the user can realistically win. Use when the user asks what ranks for a keyword, what the SERP looks like, which format to write, or why competitors outrank them.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "semrush/technical-seo-audit",
+      "plugin": "semrush",
+      "name": "technical-seo-audit",
+      "description": "Audit crawlability, indexability, HTTPS and redirects, Core Web Vitals, mobile parity, metadata, canonicals, structured data, and internal architecture using Semrush Site Audit data, separating confirmed defects from analyst judgment. Use when the user asks for a technical SEO audit or a site health check, why pages are not indexed, or why a site is losing search visibility for technical reasons.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zoho-bigin/bigin-email",
+      "plugin": "zoho-bigin",
+      "name": "bigin-email",
+      "description": "Send email from Bigin to a contact, company, or deal record — composed for the user, optionally scheduled — using a configured Bigin from-address so it is logged on the record. Use when the user asks to email, follow up with, or send a recap or quote to someone in Bigin, or says \"send it\" after an email has been drafted.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zoho-bigin/bigin-help",
+      "plugin": "zoho-bigin",
+      "name": "bigin-help",
+      "description": "Answer questions about how Bigin works — features, setup steps, how-to, workflows, team pipelines, terminology, limitations, prerequisites, and general troubleshooting — from official Bigin documentation, without touching live CRM data. Use for \"how do I…\", \"can Bigin…\", \"what is a sub-pipeline\", or \"why can't I see…\" questions about the product itself.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zoho-bigin/bigin-read",
+      "plugin": "zoho-bigin",
+      "name": "bigin-read",
+      "description": "Find, list, count, summarize, and analyze Bigin CRM data — contacts, companies, deals in any team pipeline (including custom labels like inquiries or tickets), products, tasks, events, calls, notes, related records, tags, and deleted records. Read-only. Use whenever the user wants to see or understand Bigin data, e.g. \"find John\", \"how many deals closed this month\", \"show notes on Acme\", \"overdue tasks\", \"open inquiries\", daily or weekly agendas (\"what's on my plate today\"), and pipeline health reviews (\"how is my pipeline looking\", weekly sales report, forecast).",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zoho-bigin/bigin-write",
+      "plugin": "zoho-bigin",
+      "name": "bigin-write",
+      "description": "Create, update, bulk-update, or upsert Bigin records (contacts, companies, deals in any team pipeline, products, tasks, events, calls), add or edit notes, create or apply tags, and turn call or meeting notes into a note, call record, deal update, and follow-up tasks — resolving metadata first and executing only after one explicit YES. Use whenever the user wants to change Bigin data or log an interaction, including \"add John if he isn't there yet\", \"onboard Acme into the onboarding pipeline\", or pasted call notes.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zoho-crm-plugin/zoho-crm",
+      "plugin": "zoho-crm-plugin",
+      "name": "zoho-crm",
+      "description": "Zoho CRM v8.0 orchestration layer — primitive selection, code generation, and validation across all CRM developer tools: REST API, Deluge Functions, ClientScript, Widgets, COQL, Queries Workbench, and Connections. Works whether or not MCP tools are connected. Trigger on \"Zoho CRM\", \"Deluge script\", \"ClientScript\", \"COQL\", \"CRM widget\", \"zoho.crm.*\", \"invokeurl\", \"CRM automation\", \"CRM integration\", \"CRM query\", \"Queries Workbench\", \"Blueprint\", \"Workflow Rule\", or any CRM module operation. Do NOT use for Catalyst, Zoho Creator, or other Zoho products — use the appropriate product skill instead.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-account-overview",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-account-overview",
+      "description": "Overview of a Zoho Books organization — org details, users, opening balance, locations, chart of accounts, receivables/payables, profit and loss style insights, revenue and top expenses. Use when the user asks how the business is doing, P&L, what is overdue, who has access, or wants org/account lookups.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-automation",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-automation",
+      "description": "Configure Zoho Books workflows, webhooks, alerts, custom functions, schedulers, buttons, field updates and blueprints. Use when the user wants to automate a Books action, inspect failed workflows, or manage a webhook.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-banking",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-banking",
+      "description": "Manage Zoho Books bank and credit-card accounts, feeds, rules and reconciliation — match, categorize, exclude or restore transactions. Use when the user wants to reconcile a bank line, import a statement, or set up a bank rule.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-bills",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-bills",
+      "description": "Record, approve and review Zoho Books vendor bills and recurring bills. Use when the user wants to enter a vendor bill, convert a purchase order to a bill, apply vendor credits, or set up a repeating bill.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-contacts",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-contacts",
+      "description": "Find, create and update Zoho Books customers and vendors, including contact persons, addresses, portal access, statements, 1099 tracking and CRM import. Use when the user asks to look up a contact, add a customer or vendor, email a statement, or sync from CRM.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-credit-notes",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-credit-notes",
+      "description": "Issue, apply, refund and review Zoho Books credit notes. Use when the user wants to credit a customer, apply a credit to invoices, refund a credit, or void a credit note.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-currencies",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-currencies",
+      "description": "Manage Zoho Books currencies, exchange rates and base-currency adjustments. Use when the user wants to add a currency, set a rate, or post a base-currency adjustment.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-customization",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-customization",
+      "description": "Configure Zoho Books custom fields, custom views, custom modules, related lists, reporting tags and web tabs. Use when the user wants a new field, a filtered view, a custom module record, or a reporting tag.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-expenses",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-expenses",
+      "description": "Record, categorize and analyze Zoho Books expenses, recurring expenses and employees. Use when the user wants to log an expense, attach a receipt, review spending by category or vendor, or set up a repeating expense.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-fixed-assets",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-fixed-assets",
+      "description": "Track Zoho Books fixed assets — acquire, activate for depreciation, forecast, sell or write off. Use when the user wants to add an asset, start depreciation, sell an asset, or review asset history.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-invoicing",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-invoicing",
+      "description": "Create, update, send and review Zoho Books invoices, estimates, recurring invoices, retainer invoices, sales receipts, customer debit notes and customer payments. Use when the user wants to bill a customer, send a quote, collect payment, write off a balance, or set up a recurring invoice.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-items-taxes",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-items-taxes",
+      "description": "Manage Zoho Books items, pricebooks, taxes, tax groups, authorities and exemptions. Use when the user wants to add or change a product or service, set a price list, or record a tax the user specifies.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-journals",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-journals",
+      "description": "Create and review Zoho Books manual journals and chart-of-accounts entries, including publishing a draft journal. Use when the user wants a journal entry, a new ledger account, or to inspect account activity.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-projects",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-projects",
+      "description": "Manage Zoho Books projects, tasks and time entries, including timers and project users. Use when the user wants to create a project, log time, start or stop a timer, or bill project work.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-purchases",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-purchases",
+      "description": "Create, approve, email and review Zoho Books purchase orders, including converting a PO to a bill. Use when the user wants to order from a vendor, check open POs, or mark a PO billed.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-sales-orders",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-sales-orders",
+      "description": "Create, approve, fulfill and review Zoho Books sales orders and delivery challans. Use when the user wants to confirm a customer order, ship goods, mark a challan delivered or returned, or convert an order toward an invoice.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    },
+    {
+      "id": "zohobooks-antigravity/books-vendor-settlements",
+      "plugin": "zohobooks-antigravity",
+      "name": "books-vendor-settlements",
+      "description": "Record vendor payments and vendor credits in Zoho Books — pay bills, apply credits, refund excess, or issue a vendor credit. Use when the user wants to pay a vendor, apply a vendor credit, or refund a vendor overpayment.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "business-finance"
+    }
+  ]
+}

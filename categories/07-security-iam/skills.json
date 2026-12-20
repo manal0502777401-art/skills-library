@@ -1,0 +1,400 @@
+{
+  "category": {
+    "id": "security-iam",
+    "name_ar": "الأمن السيبراني والهوية والصلاحيات",
+    "name_en": "Security, Identity & SOC",
+    "icon": "shield",
+    "desc_ar": "المصادقة والهوية، فحص الثغرات، تحليل التهديدات، وعمليات مركز الأمن السيبراني.",
+    "skill_count": 42,
+    "plugin_count": 6,
+    "active_count": 0,
+    "plugins": [
+      "auth0",
+      "clerk",
+      "endor-labs-agent-kit",
+      "ping-identity-pingone",
+      "soc",
+      "virustotal"
+    ]
+  },
+  "skills": [
+    {
+      "id": "auth0/auth0",
+      "plugin": "auth0",
+      "name": "auth0",
+      "description": "Use when adding, fixing, or improving how an app authenticates users or protects an API, or when using or configuring any Auth0 feature — signing users in and out, sessions and tokens, guarding routes and endpoints, MFA, passwordless passkey login (WebAuthn), SSO, Organizations, RBAC, custom domains, Universal Portals for hosted account and organization self-service, or Universal Login branding. Also use to audit a tenant's health, security, and plan fit (CheckMate), to debug why an auth flow fails, to migrate from another auth provider, or to set up the Vercel native integration. Covers any web, mobile, or backend framework and every Auth0 SDK, tool, and API. Use even if the user never mentions Auth0.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk",
+      "plugin": "clerk",
+      "name": "clerk",
+      "description": "Clerk authentication router. Use when user asks about Clerk CLI operations, adding authentication, setting up Clerk, custom sign-in flows, Swift or native iOS auth, native Android auth, Next.js patterns, React patterns, Vue patterns, Nuxt patterns, Astro patterns, TanStack Start patterns, Expo patterns, React Router patterns, Chrome Extension patterns, organizations, billing, subscriptions, payments, pricing, plans, seat-based pricing, feature entitlements, syncing users, migrating or importing users from another auth provider, testing, impersonating a user, testing webhooks locally, or reading Application Logs to debug a sign-in or sign-up. Automatically routes to the specific skill based on their task.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-android",
+      "plugin": "clerk",
+      "name": "clerk-android",
+      "description": "Implement Clerk authentication for native Android apps using Kotlin and Jetpack Compose with clerk-android source-guided patterns. Use for prebuilt AuthView/UserButton or custom API-driven auth flows. Do not use for Expo or React Native projects.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-astro-patterns",
+      "plugin": "clerk",
+      "name": "clerk-astro-patterns",
+      "description": "Astro patterns with Clerk — middleware, SSR pages, island components, API routes, static vs SSR rendering. Triggers on: astro clerk, clerk astro middleware, astro protected page, clerk island component, astro API route auth, clerk astro SSR.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-backend-api",
+      "plugin": "clerk",
+      "name": "clerk-backend-api",
+      "description": "Clerk Backend REST API explorer and executor. Browse tags, inspect endpoint schemas, and execute authenticated requests. Use when listing users, managing organizations, or calling any Clerk API endpoint.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-billing",
+      "plugin": "clerk",
+      "name": "clerk-billing",
+      "description": "Clerk Billing for subscription management - render Clerk's PricingTable and in-app checkout drawer, configure subscription plans, seat-limit plans for B2B, feature entitlements with has(), and billing webhooks. Use for SaaS monetization, plan gating, checkout flows, trials, invoicing, and subscription lifecycle management.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-chrome-extension-patterns",
+      "plugin": "clerk",
+      "name": "clerk-chrome-extension-patterns",
+      "description": "Chrome Extension auth with @clerk/chrome-extension -- popup/sidepanel setup, syncHost for OAuth/SAML via web app, createClerkClient for service workers and headless extensions, stable CRX ID. Triggers on: Chrome extension auth, Plasmo clerk, popup sign-in, syncHost, background service worker token, createClerkClient, headless extension.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-cli",
+      "plugin": "clerk",
+      "name": "clerk-cli",
+      "description": "Operate the Clerk CLI (`clerk` binary) for authentication, user/org/session management, impersonation, local webhook testing, deploy verification, instance config, security audits, Application Logs, env keys, feature toggles, and any Clerk Backend, Platform, or Frontend API call. Use when the user mentions Clerk management tasks, \"list clerk users\", \"impersonate a user\", \"test webhooks locally\", \"enable orgs\", \"enable billing\", \"clerk security\", \"harden my Clerk instance\", \"clerk env pull\", \"clerk doctor\", \"clerk deploy\", \"clerk api\", \"clerk logs\", \"check the logs\", \"application logs\", \"why did this sign-in fail\", \"debug a sign-up\", \"what happened to this user\", or any ad-hoc Clerk API request. Prefer the CLI over raw HTTP: it handles auth, key resolution, app/instance targeting, and formatting automatically.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-custom-ui",
+      "plugin": "clerk",
+      "name": "clerk-custom-ui",
+      "description": "Custom authentication flows and component appearance - hooks (useSignIn, useSignUp), themes, colors, fonts, CSS. Use for custom sign-in/sign-up flows, appearance styling, visual customization, branding.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-expo",
+      "plugin": "clerk",
+      "name": "clerk-expo",
+      "description": "Add Clerk authentication to Expo and React Native apps using @clerk/expo. Use for Expo setup, prebuilt native components (AuthView, UserButton), custom sign-in/sign-up flows (email, password, SMS/phone OTP, MFA), OAuth/SSO, native Google/Apple sign-in, Expo Router protected routes, biometrics, and push notifications. Do not use for native Swift/iOS, native Android/Kotlin, or web-only framework projects.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-migrate",
+      "plugin": "clerk",
+      "name": "clerk-migrate",
+      "description": "Migrate users into Clerk from another auth provider, or between Clerk instances, using the `clerk migrate` command family. Use when the user says \"migrate my users to Clerk\", \"import users from Auth0 / Supabase / Firebase / Auth.js / Better Auth / WorkOS\", \"export my users\", \"move users from development to production\", \"undo the import\", or hands over a user export file (JSON or CSV) and asks what to do with it. Covers exporting from the auth platform, choosing a source, writing one for a platform with no built-in, checking and running the import, inspecting runs, and undoing one. Don't use for adding Clerk to an app (use clerk-setup) or for general CLI tasks (use clerk-cli).",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-nextjs-patterns",
+      "plugin": "clerk",
+      "name": "clerk-nextjs-patterns",
+      "description": "Advanced Next.js patterns - middleware, Server Actions, caching with Clerk.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-nuxt-patterns",
+      "plugin": "clerk",
+      "name": "clerk-nuxt-patterns",
+      "description": "Nuxt 3 auth patterns with @clerk/nuxt - middleware, composables, server API routes, SSR. Triggers on: Nuxt auth, useAuth composable, clerkMiddleware Nuxt, server API Clerk, Nuxt route protection.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-orgs",
+      "plugin": "clerk",
+      "name": "clerk-orgs",
+      "description": "Clerk Organizations for B2B and multi-tenant apps - org switching, roles and permissions, verified domains, and enterprise SSO. Use for team workspaces, RBAC, org-scoped routing, member management. Also load this when a project treats teams, workspaces, tenants, or companies as its customers - shared accounts, inviting teammates, per-seat pricing, per-company data isolation - even when the words \"organization\" or \"B2B\" are never used.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-react-patterns",
+      "plugin": "clerk",
+      "name": "clerk-react-patterns",
+      "description": "React SPA auth patterns with @clerk/react for Vite/CRA - ClerkProvider setup, useAuth/useUser/useClerk hooks, React Router protected routes, custom sign-in flows. Triggers on: Vite Clerk setup, React Router auth, useAuth hook, protected route, custom sign-in form React.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-react-router-patterns",
+      "plugin": "clerk",
+      "name": "clerk-react-router-patterns",
+      "description": "React Router v7/v8 patterns with Clerk — rootAuthLoader, getAuth in loaders, clerkMiddleware, protected routes, SSR user data, org switching. Triggers on: react-router auth, rootAuthLoader, getAuth loader, react-router protected route, loader authentication, SSR auth react-router, useNavigate may be used only in the context of a Router.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-setup",
+      "plugin": "clerk",
+      "name": "clerk-setup",
+      "description": "Set up Clerk authentication in any project with the Clerk CLI and official framework quickstarts. Use when adding Clerk, initializing Clerk, scaffolding a new app with Clerk, or migrating an existing authentication system to Clerk.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-swift",
+      "plugin": "clerk",
+      "name": "clerk-swift",
+      "description": "Implement Clerk authentication UI in native Swift apps on iOS and macOS with ClerkKitUI prebuilt views or custom ClerkKit flows. Set up Clerk first with the iOS setup prompt, which uses the Clerk CLI. Do not use for Expo or React Native projects.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-tanstack-patterns",
+      "plugin": "clerk",
+      "name": "clerk-tanstack-patterns",
+      "description": "TanStack React Start auth patterns with @clerk/tanstack-react-start - createServerFn, beforeLoad guards, loaders, Vite plugin, server middleware. Triggers on: TanStack auth, createServerFn clerk, beforeLoad protection, TanStack Start middleware.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-testing",
+      "plugin": "clerk",
+      "name": "clerk-testing",
+      "description": "E2E testing for Clerk apps. Use with Playwright or Cypress for auth flow tests.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-vue-patterns",
+      "plugin": "clerk",
+      "name": "clerk-vue-patterns",
+      "description": "Vue 3 patterns with Clerk — composables (useAuth, useUser, useClerk, useOrganization), Vue Router guards, Pinia auth store integration. Triggers on: vue clerk, useAuth vue, clerk composables, vue router clerk guard, pinia auth clerk. For Nuxt, use clerk-nuxt-patterns instead.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "clerk/clerk-webhooks",
+      "plugin": "clerk",
+      "name": "clerk-webhooks",
+      "description": "Clerk webhooks for real-time events and data syncing. Verify with verifyWebhook from the framework-specific package. Handle user, session, organization, billing, and payment events. Build event-driven features like database sync, notifications, and integrations.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "endor-labs-agent-kit/ai-sast-remediation",
+      "plugin": "endor-labs-agent-kit",
+      "name": "ai-sast-remediation",
+      "description": "Triages Endor AI SAST findings using exploit-reproduction evidence, data-flow context, and remediation guidance to distinguish actionable vulnerabilities from noise. It can prepare targeted code fixes and, after explicit approval, edit files and open change requests. For exception workflows, it can create or update scoped Endor exception policies only after verified AppSec approval and explicit user confirmation.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "endor-labs-agent-kit/cicd-posture",
+      "plugin": "endor-labs-agent-kit",
+      "name": "cicd-posture",
+      "description": "Assesses CI/CD and software supply-chain security across an Endor namespace, GitHub organization, selected repositories, or the current repository. It combines existing Endor SCPM, CI/CD, GitHub Actions, and supply-chain findings with read-only repository configuration evidence and optional local CI inspection to produce deterministic scores, critical overrides, prioritized improvements, and explicit data gaps. It does not modify Endor, GitHub, or repository state.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "endor-labs-agent-kit/configuration-automation",
+      "plugin": "endor-labs-agent-kit",
+      "name": "configuration-automation",
+      "description": "Compares GitHub repository inventory with Endor projects, GitHub App coverage, monitored branches, scan profiles, package-manager integrations, dependency resolution, and reachability evidence. It identifies onboarding and configuration gaps and provides targeted setup instructions without changing GitHub, Endor, or source repositories.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "endor-labs-agent-kit/dependency-reviewer",
+      "plugin": "endor-labs-agent-kit",
+      "name": "dependency-reviewer",
+      "description": "Evaluates an exact package version, summarizes package risk, or reviews dependencies declared by a repository through one focused workflow. It uses available vulnerability, malware, package-health, license, policy, and Endor evidence to provide a read-only recommendation and clearly identify missing information.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "endor-labs-agent-kit/endor-agent-kit-setup",
+      "plugin": "endor-labs-agent-kit",
+      "name": "endor-agent-kit-setup",
+      "description": "Use when setting up Endor Labs Agent Kit for Antigravity CLI, checking readiness, verifying Endor auth, choosing namespaces, or diagnosing missing endorctl, gh, Antigravity CLI, Endor MCP, or workflow prerequisites.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "endor-labs-agent-kit/findings-browser",
+      "plugin": "endor-labs-agent-kit",
+      "name": "findings-browser",
+      "description": "Browses, filters, and summarizes existing Endor findings without starting new scans or performing remediation. It shows the applied scope and filters, relevant severity and reachability context, pagination or truncation limits, and any evidence gaps affecting the results.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "endor-labs-agent-kit/malware-responder",
+      "plugin": "endor-labs-agent-kit",
+      "name": "malware-responder",
+      "description": "Correlates current software supply-chain malware intelligence for affected packages and versions with Endor inventory across a namespace and its child namespaces. It distinguishes confirmed exposure, possible exposure, not-observed exposure, and insufficient data using exact package, version, and inventory evidence. It reports affected projects, indicators of compromise, containment guidance, and recommended follow-up actions without modifying Endor or source systems.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "endor-labs-agent-kit/oss-upgrade-investigator",
+      "plugin": "endor-labs-agent-kit",
+      "name": "oss-upgrade-investigator",
+      "description": "Evaluates candidate dependency upgrades using Endor VersionUpgrade data, Code Impact Analysis, findings, breaking-change information, and Endor-provided manifest targets. It compares findings fixed or introduced and explains the safest available upgrade path, including whether to upgrade now, proceed cautiously, defer, or gather more evidence.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "endor-labs-agent-kit/remediation-planning",
+      "plugin": "endor-labs-agent-kit",
+      "name": "remediation-planning",
+      "description": "Previews safe remediation options for existing Endor findings without changing code or opening a pull request. It compares VersionUpgrade and Upgrade Impact Analysis candidates using findings fixed, upgrade risk, compatibility evidence, and available data, then recommends the safest evidence-backed next step.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "endor-labs-agent-kit/sca-remediation",
+      "plugin": "endor-labs-agent-kit",
+      "name": "sca-remediation",
+      "description": "Plans and applies dependency-vulnerability fixes using Endor SCA findings, VersionUpgrade and Upgrade Impact Analysis evidence, deterministic risk decisions, and local validation. It separates low-risk changes from upgrades requiring deeper compatibility review and requires explicit approval before editing files, pushing branches, opening change requests, or creating tickets.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "endor-labs-agent-kit/troubleshooting",
+      "plugin": "endor-labs-agent-kit",
+      "name": "troubleshooting",
+      "description": "Diagnoses Endor setup, authentication, integration, scanning, dependency-resolution, container, reachability, policy, and workflow problems. It gathers the smallest useful set of read-only evidence needed to identify the likely root cause and recommend the lowest-friction repair without modifying Endor, source-provider, or repository state.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "endor-labs-agent-kit/vulnerability-explainer",
+      "plugin": "endor-labs-agent-kit",
+      "name": "vulnerability-explainer",
+      "description": "Explains a CVE, GHSA, or Endor vulnerability, optionally in the context of a supplied package and version. It summarizes severity, exploitability signals, affected and fixed versions, recommended remediation, and relevant reachability or repository context when supported by exact Endor evidence. It clearly identifies missing information rather than inferring package or project applicability.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "ping-identity-pingone/davinci-flow-design",
+      "plugin": "ping-identity-pingone",
+      "name": "davinci-flow-design",
+      "description": "Use when designing or building a PingOne DaVinci flow — registration with email verification, login, MFA enrollment and step-up, passwordless and passkey flows, progressive profiling, social login, subflow composition, error-path design, and preparing flows and connector credentials for promotion between environments. Produces flow designs and connector wiring as artifacts.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "ping-identity-pingone/davinci-flow-engineering",
+      "plugin": "ping-identity-pingone",
+      "name": "davinci-flow-engineering",
+      "description": "Use when tracing, debugging, or explaining a PingOne DaVinci flow execution failure.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "ping-identity-pingone/pingone-app-integration",
+      "plugin": "ping-identity-pingone",
+      "name": "pingone-app-integration",
+      "description": "Use when writing code that integrates an application with PingOne (multi-tenant) — Ping SDK setup for Android, iOS, and JavaScript/React, OIDC authorization code + PKCE against auth.pingone.com, DaVinci client and collector rendering, CORS configuration before in-browser token exchange, Worker applications and client_credentials or token exchange for backends, push MFA device registration, and app-side troubleshooting (redirect_uri_mismatch, CORS token failures, ForgeRock-to-Ping SDK migration).",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "ping-identity-pingone/pingone-platform-ops",
+      "plugin": "ping-identity-pingone",
+      "name": "pingone-platform-ops",
+      "description": "Use this skill whenever a user needs a PingOne audit-event investigation: failed logins, authentication history, admin actions, compliance or event-history queries, correlation IDs, resource events, password or MFA events, pagination, or a BOM-based hint about DaVinci execution troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "soc/rule-tuning",
+      "plugin": "soc",
+      "name": "rule-tuning",
+      "description": "Find NOISY detection rules in Exabeam New-Scale — noisy, not merely loud — and propose specific, actionable tuning. Use when the analyst asks to \"find noisy rules\", \"what's generating false positives\", \"tune detections\", \"reduce alert noise\", \"why is this rule so loud\", or \"which rules waste our time\". Reads the rule inventory and case/detection history through the Exabeam MCP, separates high-volume-low-precision rules from high-volume-high-precision ones, and proposes tuning mapped to real Exabeam mechanics (context table, exclusion rule, or the rule's own filter/scope/maturity settings). Read-only and propose-only: the rule-write tools the MCP exposes are denied by the host gate on every host, and must never be called regardless — detection engineering applies the change. Requires the Exabeam MCP server to be configured.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "soc/soc-investigate",
+      "plugin": "soc",
+      "name": "soc-investigate",
+      "description": "Investigate and triage a security alert or case in Exabeam New-Scale, end to end. Use when the analyst hands over an alert/case ID or payload, or asks to \"investigate\", \"triage this alert/case\", \"work this alert\", or \"is this a real threat?\" — for one item at depth, not a whole queue (sweeping the queue is the `triage-cases` skill). Gathers evidence through the Exabeam MCP, correlates activity into a timeline, maps to MITRE ATT&CK, reaches a threat / false-positive verdict, takes the non-destructive terminal action (open a case, dismiss an alert, write case notes), and recommends any containment for the analyst to approve. Requires the Exabeam MCP server to be configured.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "soc/triage-cases",
+      "plugin": "soc",
+      "name": "triage-cases",
+      "description": "Prioritize a queue of open Exabeam New-Scale cases — decide what needs a human's attention first. Use when the analyst asks to \"triage the queue\", \"what should I look at\", \"what needs attention\", \"sweep the open cases\", \"morning triage\", or \"prioritize\", rather than handing over one specific case ID. Reads the open case queue through the Exabeam MCP, clusters cases by attack-shape, ranks them by corroborated signal (with the risk score as one tunable input, not the sole one), and returns a short \"start here\" list plus the noise clusters worth tuning. Read-only during the sweep: it prioritizes and flags, and may call an obvious verdict, but never auto-writes across the queue. Hand a single case to soc-investigate; hand a noise cluster to rule-tuning. Requires the Exabeam MCP server to be configured.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    },
+    {
+      "id": "virustotal/threat-intelligence",
+      "plugin": "virustotal",
+      "name": "threat-intelligence",
+      "description": "Investigates file hashes, URLs, domains and IP addresses with VirusTotal reports. Guides authorized analysis requests, sharing decisions and recovery of uncertain submissions.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "security-iam"
+    }
+  ]
+}

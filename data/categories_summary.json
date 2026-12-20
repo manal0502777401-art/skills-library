@@ -1,0 +1,305 @@
+[
+  {
+    "id": "core-agy",
+    "name_ar": "المهارات الأساسية وتخصيص Antigravity",
+    "name_en": "Core & Antigravity Platform",
+    "icon": "sparkles",
+    "desc_ar": "المهارات المدمجة الأساسية، تخصيص الوكيل، بناء واجهات تفاعلية، وتهيئة بيئة العمل.",
+    "skill_count": 11,
+    "plugin_count": 4,
+    "active_count": 6,
+    "plugins": [
+      "antigravity-apps",
+      "builtin",
+      "forge-agent-lens",
+      "google-antigravity-sdk"
+    ]
+  },
+  {
+    "id": "swe-dev",
+    "name_ar": "هندسة البرمجيات وجودة الكود و GitHub",
+    "name_en": "Software Engineering, QA & GitHub",
+    "icon": "code",
+    "desc_ar": "إدارة GitHub، مراجعة الكود، الاختبارات، التوثيق البرمجي، وتصميم الأنظمة.",
+    "skill_count": 78,
+    "plugin_count": 12,
+    "active_count": 1,
+    "plugins": [
+      "algolia-docsearch",
+      "chrome-devtools-plugin",
+      "coderabbit",
+      "context7",
+      "egm",
+      "github",
+      "google-developer-knowledge",
+      "postman",
+      "qodo",
+      "sonarqube",
+      "superpowers",
+      "testmu-ai"
+    ]
+  },
+  {
+    "id": "web-mobile",
+    "name_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "name_en": "Web, Mobile & Game Development",
+    "icon": "globe",
+    "desc_ar": "بناء ونشر مواقع الويب، تطبيقات Flutter و Expo و Android، منصات CMS، ومحرك Unity.",
+    "skill_count": 248,
+    "plugin_count": 14,
+    "active_count": 0,
+    "plugins": [
+      "android-cli-plugin",
+      "base44",
+      "cloudflare",
+      "expo",
+      "flutter",
+      "modern-web-guidance-plugin",
+      "netlify",
+      "scandit-sdk",
+      "spacefast",
+      "tiiny-host",
+      "unity",
+      "vercel-plugin",
+      "wix",
+      "wordpress"
+    ]
+  },
+  {
+    "id": "cloud-devops",
+    "name_ar": "السحابة والبنية التحتية و DevOps",
+    "name_en": "Cloud, DevOps & Infrastructure",
+    "icon": "cloud",
+    "desc_ar": "Google Cloud و Firebase و Railway و CI/CD وخطوط النشر وخرائط Google Maps.",
+    "skill_count": 108,
+    "plugin_count": 6,
+    "active_count": 0,
+    "plugins": [
+      "firebase",
+      "google-cloud-agy-remote-beta",
+      "google-cloud-developer",
+      "google_maps_platform",
+      "harness-antigravity",
+      "railway"
+    ]
+  },
+  {
+    "id": "data-db",
+    "name_ar": "البيانات وقواعد البيانات والتحليلات",
+    "name_en": "Data, Databases & Analytics",
+    "icon": "database",
+    "desc_ar": "تحليلات BigQuery و Databricks و Looker، وقواعد البيانات MongoDB و Neo4j و Supabase و Aiven.",
+    "skill_count": 152,
+    "plugin_count": 8,
+    "active_count": 0,
+    "plugins": [
+      "adspirer-analytics",
+      "aiven",
+      "dak",
+      "databricks",
+      "looker",
+      "mongodb-atlas",
+      "neo4j",
+      "supabase"
+    ]
+  },
+  {
+    "id": "observability",
+    "name_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
+    "name_en": "Observability, Monitoring & Incidents",
+    "icon": "activity",
+    "desc_ar": "مراقبة الأداء والسجلات وتتبع نماذج الذكاء الاصطناعي والاستجابة للحوادث.",
+    "skill_count": 97,
+    "plugin_count": 7,
+    "active_count": 0,
+    "plugins": [
+      "arize-skills",
+      "betterstack",
+      "datadog",
+      "dynatrace",
+      "grafana-cloud-mcp",
+      "incident-io",
+      "sentry"
+    ]
+  },
+  {
+    "id": "security-iam",
+    "name_ar": "الأمن السيبراني والهوية والصلاحيات",
+    "name_en": "Security, Identity & SOC",
+    "icon": "shield",
+    "desc_ar": "المصادقة والهوية، فحص الثغرات، تحليل التهديدات، وعمليات مركز الأمن السيبراني.",
+    "skill_count": 42,
+    "plugin_count": 6,
+    "active_count": 0,
+    "plugins": [
+      "auth0",
+      "clerk",
+      "endor-labs-agent-kit",
+      "ping-identity-pingone",
+      "soc",
+      "virustotal"
+    ]
+  },
+  {
+    "id": "ai-research",
+    "name_ar": "الذكاء الاصطناعي والبحث الذكي",
+    "name_en": "AI, LLMs, Web Search & Visibility",
+    "icon": "cpu",
+    "desc_ar": "واجهات Gemini API، البحث المعمّق عبر الويب، استخلاص البيانات، ومقارنة آراء النماذج.",
+    "skill_count": 21,
+    "plugin_count": 8,
+    "active_count": 0,
+    "plugins": [
+      "browse",
+      "firecrawl",
+      "gemini-api",
+      "keenable",
+      "keenable-select",
+      "mumo",
+      "tavily",
+      "whywontai"
+    ]
+  },
+  {
+    "id": "design-media",
+    "name_ar": "التصميم والوسائط والفيديو والـ 3D",
+    "name_en": "Design, UI/UX, Video & 3D/CAD",
+    "icon": "palette",
+    "desc_ar": "تصميم الواجهات عبر Figma و Canva، توليد الفيديو، النماذج ثلاثية الأبعاد، والتصميم الهندسي CAD.",
+    "skill_count": 68,
+    "plugin_count": 9,
+    "active_count": 0,
+    "plugins": [
+      "cad",
+      "canva",
+      "designkit",
+      "figma",
+      "invideo",
+      "kling-ai",
+      "meshy",
+      "mobbin",
+      "tripo-3d"
+    ]
+  },
+  {
+    "id": "productivity",
+    "name_ar": "الإنتاجية والمستندات وإدارة المعرفة",
+    "name_en": "Productivity, Office & Knowledge",
+    "icon": "file-text",
+    "desc_ar": "تطبيقات Google Workspace، و Notion و Obsidian و Dropbox والتوقيع الإلكتروني وتفريغ الصوتيات.",
+    "skill_count": 53,
+    "plugin_count": 12,
+    "active_count": 0,
+    "plugins": [
+      "docusign",
+      "dropbox",
+      "gcalendar",
+      "gdocs",
+      "gdrive",
+      "gmail",
+      "gsheets",
+      "gslides",
+      "notion",
+      "obsidian",
+      "pandadoc",
+      "scriptivox"
+    ]
+  },
+  {
+    "id": "project-mgmt",
+    "name_ar": "إدارة المشاريع والتعاون والفعاليات",
+    "name_en": "Project Management & Events",
+    "icon": "kanban",
+    "desc_ar": "إدارة المهام والمشاريع عبر Jira/Atlassian و ClickUp و Monday و Trello و Zoho Projects والفعاليات.",
+    "skill_count": 23,
+    "plugin_count": 6,
+    "active_count": 0,
+    "plugins": [
+      "atlassian-twg-cli",
+      "clickup",
+      "comethru",
+      "monday",
+      "trello",
+      "zoho-projects"
+    ]
+  },
+  {
+    "id": "automation-comms",
+    "name_ar": "الأتمتة والرسائل وخدمة العملاء",
+    "name_en": "Automation, Messaging & Support",
+    "icon": "zap",
+    "desc_ar": "أتمتة سير العمل عبر n8n و Zapier، المراسلات عبر Sinch و Bird، ودعم العملاء.",
+    "skill_count": 94,
+    "plugin_count": 6,
+    "active_count": 0,
+    "plugins": [
+      "bird",
+      "intercom",
+      "n8n-skills",
+      "sinch",
+      "zapier",
+      "zoho-desk-antigravity"
+    ]
+  },
+  {
+    "id": "business-finance",
+    "name_ar": "الأعمال والمبيعات والمالية والتسويق",
+    "name_en": "Business, CRM, Finance & SEO",
+    "icon": "briefcase",
+    "desc_ar": "إدارة علاقات العملاء CRM، المحاسبة والفواتير Zoho Books، وتحليل التسويق والـ SEO.",
+    "skill_count": 36,
+    "plugin_count": 5,
+    "active_count": 0,
+    "plugins": [
+      "levels-fyi",
+      "semrush",
+      "zoho-bigin",
+      "zoho-crm-plugin",
+      "zohobooks-antigravity"
+    ]
+  },
+  {
+    "id": "legal-compliance",
+    "name_ar": "القانون والامتثال والأبحاث القضائية",
+    "name_en": "Legal, Research & Compliance",
+    "icon": "scale",
+    "desc_ar": "البحث القانوني، السوابق القضائية، التشريعات، ومراجعة العقود والامتثال التنظيمي.",
+    "skill_count": 20,
+    "plugin_count": 7,
+    "active_count": 0,
+    "plugins": [
+      "alize",
+      "boardwise",
+      "courtlistener",
+      "courtroom5",
+      "directcase-legal-search",
+      "gc-ai",
+      "legal-data-hunter"
+    ]
+  },
+  {
+    "id": "science-robotics",
+    "name_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "name_en": "Science, Biotech, Robotics & EdTech",
+    "icon": "flask",
+    "desc_ar": "الكيمياء والجينوم والبيولوجيا البنيوية وعلوم الأرض والأبحاث العلمية والروبوتات وتقنيات التعليم.",
+    "skill_count": 135,
+    "plugin_count": 13,
+    "active_count": 0,
+    "plugins": [
+      "chemistry",
+      "earth-science",
+      "genomics",
+      "human-robot-interaction",
+      "learnosity-build-aide",
+      "mass-spectrometry",
+      "robotics-hardware-design",
+      "robotics-overview",
+      "robotics-planning-and-control",
+      "robotics-simulation",
+      "science-overview",
+      "scientific-literature",
+      "structural-biology"
+    ]
+  }
+]

@@ -1,0 +1,2262 @@
+{
+  "category": {
+    "id": "web-mobile",
+    "name_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "name_en": "Web, Mobile & Game Development",
+    "icon": "globe",
+    "desc_ar": "بناء ونشر مواقع الويب، تطبيقات Flutter و Expo و Android، منصات CMS، ومحرك Unity.",
+    "skill_count": 248,
+    "plugin_count": 14,
+    "active_count": 0,
+    "plugins": [
+      "android-cli-plugin",
+      "base44",
+      "cloudflare",
+      "expo",
+      "flutter",
+      "modern-web-guidance-plugin",
+      "netlify",
+      "scandit-sdk",
+      "spacefast",
+      "tiiny-host",
+      "unity",
+      "vercel-plugin",
+      "wix",
+      "wordpress"
+    ]
+  },
+  "skills": [
+    {
+      "id": "android-cli-plugin/android-cli",
+      "plugin": "android-cli-plugin",
+      "name": "android-cli",
+      "description": "Provides instructions for installing and using the `android` CLI. The `android` command-line tool is a critical tool for Android development and helps you create new Android projects, run Android apps on devices, manage and interact with Android virtual devices (including screenshots and UI inspection), manage Android SDK components, look up official Android documentation, and discover and install official Android skills.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "android-cli-plugin/android-device-hub",
+      "plugin": "android-cli-plugin",
+      "name": "android-device-hub",
+      "description": "Instructions for working with the Android Device Hub sidecar, which lists, starts, stops, creates and removes Android Virtual Devices (AVDs), lists physical devices connected to adb, and lets the user mirror and control any of them (video, touch, keyboard, mouse wheel) in the Device Hub pane. Also explains how to inspect and interact with the screen the user is mirroring, with `android layout`, `android screen` and `adb`.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "android-cli-plugin/compose-preview",
+      "plugin": "android-cli-plugin",
+      "name": "compose-preview",
+      "description": "Instructions for the Android Compose Preview sidecar, which renders Jetpack Compose @Preview functions with `android preview render` and shows them in the Android Compose Preview pane. Use it when the user wants to see a Compose preview, or to review the result of UI changes — re-render after changing the code so that the pane shows the result.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "base44/base44-cli",
+      "plugin": "base44",
+      "name": "base44-cli",
+      "description": "The base44 CLI is used for EVERYTHING related to base44 projects: resource configuration (entities, backend functions, realtime actors, ai agents), initialization and actions (resource creation, deployment), and any other operation on an existing app or workspace through the Base44 public API (settings, domains, users, members, source export). This skill is the place for learning about how to configure resources, including actors — the realtime/WebSocket primitive behind multiplayer, collaborative boards, presence and live cursors, in-room chat, and live auctions. When you plan or implement a feature, you must learn this skill",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "base44/base44-sdk",
+      "plugin": "base44",
+      "name": "base44-sdk",
+      "description": "The base44 SDK is the library to communicate with base44 services. In projects, you use it to communicate with remote resources (entities, backend functions, realtime actors, ai agents, and the AI gateway for code agents, image, video, and speech generation, and AI decisions) and to write backend functions and actors. This skill is the place for learning about available modules and types, including actors — the realtime/WebSocket primitive for multiplayer, collaborative boards, presence and live cursors, in-room chat, and live auctions. When you plan or implement a feature, you must learn this skill",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "base44/base44-troubleshooter",
+      "plugin": "base44",
+      "name": "base44-troubleshooter",
+      "description": "Troubleshoot production issues using backend function logs and workflow run history. Use when investigating app errors, debugging function calls, diagnosing why a scheduled job or automation failed, or diagnosing production problems in Base44 apps.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/agents-sdk",
+      "plugin": "cloudflare",
+      "name": "agents-sdk",
+      "description": "Build, debug, or review Cloudflare Agents SDK applications using the agents package.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/artifacts",
+      "plugin": "cloudflare",
+      "name": "artifacts",
+      "description": "Build, debug, or review code that uses Cloudflare Artifacts, Git-compatible versioned storage, from Workers, the REST API, or Git clients. Use for the env.ARTIFACTS binding, creating, forking, or importing repositories, repo-scoped tokens, and pushing commits from a Worker.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/basin",
+      "plugin": "cloudflare",
+      "name": "basin",
+      "description": "Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. Use for streaming data into R2 Iceberg tables, managing catalogs, or querying those tables; also use for requests using the former Data Platform, Pipelines, R2 Data Catalog, or R2 SQL names.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/cf-cli",
+      "plugin": "cloudflare",
+      "name": "cf-cli",
+      "description": "Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. Use for finding and running Cloudflare commands from the terminal — sign-in and profiles, cf cli search, cf schema, cf deploy/dev/build, resource commands for DNS, zones, D1, KV, and R2 — and for choosing between cf and Wrangler in a project.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/cloudflare",
+      "plugin": "cloudflare",
+      "name": "cloudflare",
+      "description": "Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. Use for architecture and product selection, including when the user describes a need without naming a Cloudflare product; then find the relevant skill or documentation. Also use when a Cloudflare-proxied site shows a Cloudflare error page, a `52x` status, a 1xxx error code, or a Cloudflare `403`, to decide whether to fix Cloudflare configuration or the origin.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/cloudflare-app-bootstrap",
+      "plugin": "cloudflare",
+      "name": "cloudflare-app-bootstrap",
+      "description": "Get a Cloudflare Workers app to a working local request by connecting its bindings, secrets, and initial data, then verifying real application behavior. Use for app setup or onboarding after the project exists; use frameworks-on-cloudflare or cf-cli to create or configure the project, and wrangler or cf-cli for isolated commands.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/cloudflare-email-service",
+      "plugin": "cloudflare",
+      "name": "cloudflare-email-service",
+      "description": "Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/cloudflare-one",
+      "plugin": "cloudflare",
+      "name": "cloudflare-one",
+      "description": "Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-migrations for migration planning from other vendors. Also use when an agent, script, crawler, or other non-browser client needs to reach a webpage or API protected by Cloudflare Access.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/cloudflare-one-migrations",
+      "plugin": "cloudflare",
+      "name": "cloudflare-one-migrations",
+      "description": "Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/durable-objects",
+      "plugin": "cloudflare",
+      "name": "durable-objects",
+      "description": "Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/flagship",
+      "plugin": "cloudflare",
+      "name": "flagship",
+      "description": "Build, debug, or review code that uses Cloudflare Flagship feature flags from Workers, OpenFeature SDKs, the evaluation API, or Wrangler. Use for the Flagship binding, targeting rules, percentage rollouts and A/B splits, kill switches, local flag stores, and flag-related API tokens.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/frameworks-on-cloudflare",
+      "plugin": "cloudflare",
+      "name": "frameworks-on-cloudflare",
+      "description": "Build, migrate, and deploy web-framework applications on Cloudflare Workers. Use when a framework project such as Astro, SvelteKit, React Router, TanStack Start, Nuxt, Hono, or a React or Vue SPA targets Cloudflare, or when a framework repository contains Workers deployment configuration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/gateway-workers",
+      "plugin": "cloudflare",
+      "name": "gateway-workers",
+      "description": "Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gateway types, context, and continuation.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/k2",
+      "plugin": "cloudflare",
+      "name": "k2",
+      "description": "Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. Use for stream setup, producing from Workers or HTTP, configuring retention and inputs, and consuming through subscriptions.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/nextjs-on-cloudflare",
+      "plugin": "cloudflare",
+      "name": "nextjs-on-cloudflare",
+      "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudflare, moving an existing app to Workers, choosing between vinext and OpenNext, or setting up vinext for Workers. For setup, migration, or deployment, install vinext's upstream skills with `npx skills add cloudflare/vinext` if missing, then read and follow the applicable skill and docs.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/sandbox-migrate-to-next",
+      "plugin": "cloudflare",
+      "name": "sandbox-migrate-to-next",
+      "description": "Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-next for apps already on the preview.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/sandbox-next",
+      "plugin": "cloudflare",
+      "name": "sandbox-next",
+      "description": "Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-migrate-to-next when porting a stable app.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/sandbox-stable",
+      "plugin": "cloudflare",
+      "name": "sandbox-stable",
+      "description": "Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. Use sandbox-next for preview apps and sandbox-migrate-to-next for stable-to-preview migrations.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/turnstile-spin",
+      "plugin": "cloudflare",
+      "name": "turnstile-spin",
+      "description": "Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/web-perf",
+      "plugin": "cloudflare",
+      "name": "web-perf",
+      "description": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/workers-best-practices",
+      "plugin": "cloudflare",
+      "name": "workers-best-practices",
+      "description": "Cloudflare Workers best practices for production applications. Use when writing, reviewing, or configuring Workers.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/workers-development",
+      "plugin": "cloudflare",
+      "name": "workers-development",
+      "description": "Run, inspect, and debug Cloudflare Workers during local development with cf dev, wrangler dev, or the Cloudflare Vite plugin, using Local Explorer to read and seed binding data and query local traces and logs. Also routes production debugging to Workers observability. Use for debugging requests whether or not the project uses Wrangler.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/workers-profiling",
+      "plugin": "cloudflare",
+      "name": "workers-profiling",
+      "description": "Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. Then use this information to optimize your code.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "cloudflare/wrangler",
+      "plugin": "cloudflare",
+      "name": "wrangler",
+      "description": "Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development, Previews, deployment, and resource management. For new projects and projects without a Wrangler configuration file, use the cf CLI instead.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/eas-app-stores",
+      "plugin": "expo",
+      "name": "eas-app-stores",
+      "description": "Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play. Supports Expo and other React Native projects, plus existing native apps. Use for eas.json setup, release pipelines, signing, app versions and build numbers, store submissions, and listing metadata. For Expo websites and API routes, use eas-hosting; for adding React Native screens to a native app, use expo-brownfield.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/eas-hosting",
+      "plugin": "expo",
+      "name": "eas-hosting",
+      "description": "Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, deploy to production or PR preview URLs, manage environment secrets and custom domains, and work within the Cloudflare Workers runtime. Also covers authoring API routes (+api.ts handlers, HTTP methods, request handling, CORS). Use when deploying an Expo web app or API routes, setting up EAS Hosting, or configuring hosting environments and domains. Not for native builds or store releases - use the eas-app-stores skill for those.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/eas-observe",
+      "plugin": "expo",
+      "name": "eas-observe",
+      "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (ObserveRoot/AppMetricsRoot, markInteractive, useObserve, ObserveInteractiveMarker, the Expo Router / React Navigation integrations for per-route metrics, the expo-image and Reanimated integrations, `Observe.logEvent` events, error reporting via ObserveErrorBoundary and `Observe.reportError`, native crashes, source map and iOS dSYM upload for symbolication, network traces, and config such as sampleRate, errorSampleRate and networkTraces), querying via the EAS CLI (`eas observe:metrics-summary`, `observe:metrics`, `observe:routes`, `observe:events`, `observe:session`, `observe:versions`, `observe:errors`, `observe:traces`, `observe:trace`, `observe:event`) or the Expo MCP `observe_*` tools, interpreting the results (cold/warm launch, TTR, TTI, navigation TTR, update download, and the TTI frameRate/device/network params for slow startups), or shipping an Observe integration inside a third-party package.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/eas-simulator",
+      "plugin": "expo",
+      "name": "eas-simulator",
+      "description": "Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). Read before running any `eas simulator:*` commands - it has the current syntax and workflow. Use whenever the user needs a simulator they can't run locally - 'run my app on a cloud simulator', 'use eas simulator to run/install/screenshot my app', 'I'm on Linux/Cursor and need an iOS device', 'no sim on this box / headless CI', 'let an agent click through my app and screenshot it', 'test my dev build on a remote sim with live reload', 'stream a sim to my browser' - even when they don't say 'Expo Simulators', 'EAS Simulator', or 'cloud'. On a host WITHOUT a local simulator (Linux, CI, cloud sandbox) it's the default; on macOS, do NOT auto-trigger for a plain 'run on the simulator' - use it only for a cloud/remote/shareable sim, an iOS version they lack, or an agent-driven session. NOT for local sims (expo run:ios, Xcode, Android Studio), EAS Build/Update, web preview, or physical devices.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/eas-update",
+      "plugin": "expo",
+      "name": "eas-update",
+      "description": "Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. Use when setting up OTA updates, configuring branches/channels/runtime versions, publishing to preview/staging/production, testing updates, or debugging why an installed build still shows old code. Load for TestFlight, preview, or production updates that do not appear, including questions about cold launches or reopening the app. Not for update health metrics; use eas-update-insights for adoption, crashes, and rollout monitoring.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/eas-update-insights",
+      "plugin": "expo",
+      "name": "eas-update-insights",
+      "description": "Check the health of published EAS Update: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA users per channel. Use when the user asks how an update is performing, whether a rollout is healthy, how many users are on the embedded build vs OTA, or wants to gate CI on update health.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/eas-workflows",
+      "plugin": "expo",
+      "name": "eas-workflows",
+      "description": "Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/, or wants help with EAS build pipelines or deployment automation.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-animation",
+      "plugin": "expo",
+      "name": "expo-animation",
+      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-app-clip",
+      "plugin": "expo",
+      "name": "expo-app-clip",
+      "description": "Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-brownfield",
+      "plugin": "expo",
+      "name": "expo-brownfield",
+      "description": "Integrate Expo and React Native into an existing native iOS or Android app. Use for brownfield, embedding a React Native screen in SwiftUI/UIKit or Kotlin, or AAR/XCFramework packaging. Covers isolated and integrated approaches. For building or distributing a purely native app with EAS, use eas-app-stores.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-data-fetching",
+      "plugin": "expo",
+      "name": "expo-data-fetching",
+      "description": "Implement or debug data fetching in Expo apps. Use for fetch API calls, React Query, SWR, authenticated requests, caching, retries, offline support, loading and error states, or Expo Router data loaders (useLoaderData).",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-design-system",
+      "plugin": "expo",
+      "name": "expo-design-system",
+      "description": "Create or extend an Expo app's theme, design tokens, and reusable component conventions. Use for inconsistent styling, generic or AI-generated screens, component libraries, or audits of hardcoded colors, spacing, and fonts. Works with existing NativeWind, Tamagui, Restyle, and Unistyles systems. For platform styling and native controls, use expo-native-ui; for new app folder layouts, use expo-project-structure.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-dev-client",
+      "plugin": "expo",
+      "name": "expo-dev-client",
+      "description": "Build and distribute Expo development clients locally or via TestFlight for internal testing. For production TestFlight releases and store submission, use the eas-app-stores skill.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-dom",
+      "plugin": "expo",
+      "name": "expo-dom",
+      "description": "Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally. For the end-to-end migration of a whole web app, use the expo-web-to-native skill.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-examples",
+      "plugin": "expo",
+      "name": "expo-examples",
+      "description": "Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, Skia, NativeWind, and more). Use when integrating a third-party library or service into an existing Expo app and you want the canonical, version-matched pattern to adapt, or when scaffolding a new project from one with the agent CLI's `new --example`.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-module",
+      "plugin": "expo",
+      "name": "expo-module",
+      "description": "Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module definition DSL, native views, shared objects, config plugins, lifecycle hooks, autolinking, and type system. Use when building or modifying native modules for Expo. Not for migrating an existing Swift module from the definition DSL to the Expo Modules API 2.0 macros; use expo-migrate-module (from the expo-experiments plugin) for that.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-native-ui",
+      "plugin": "expo",
+      "name": "expo-native-ui",
+      "description": "Build beautiful, native-feeling Expo screens. Covers Apple HIG styling, semantic colors, native controls, SF Symbols, media, visual effects, gradients, storage, and responsive layout. For routing and navigation, use the expo-router skill; for motion and animation, use the expo-animation skill.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-overview",
+      "plugin": "expo",
+      "name": "expo-overview",
+      "description": "Entry point for Expo and EAS tasks. Load first when the request mentions Expo, EAS, Expo Go, or an expo-* package, or the project has an expo dependency. Identify the goal, apply shared SDK and setup rules, and select the relevant skill. Includes fully specified tasks; excludes React Native projects without Expo or EAS signals.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-project-structure",
+      "plugin": "expo",
+      "name": "expo-project-structure",
+      "description": "Folder structure for a new Expo app. Use when scaffolding or laying out a new Expo project with Expo Router, or deciding where a file should live in one. For new projects only — never restructure an existing app to match.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-router",
+      "plugin": "expo",
+      "name": "expo-router",
+      "description": "Navigation and routing for Expo Router. Covers file-based routes, groups and dynamic routes, folder organization, Link with previews and context menus, native Stack, page titles, modals and form sheets, NativeTabs, headers and toolbars, and header search bars.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-ui",
+      "plugin": "expo",
+      "name": "expo-ui",
+      "description": "Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android. Default to @expo/ui for sheets (BottomSheet), pickers, sliders, toggles, menus, and grouped-form sections — do NOT reach for Reanimated, @gorhom/bottom-sheet, or RN built-in Picker/Switch; use @expo/ui instead. Fall back to RN built-ins only when @expo/ui is missing the component. NOTE: @expo/ui List renders native grouped rows like an iOS Settings screen — it is NOT a virtualized list; use FlatList/FlashList for large datasets. Covers universal components (Host, Column, Row, Button, Text, List, BottomSheet, FieldGroup, Switch, Slider, Picker, Menu), drop-in replacements for RN community libraries, and platform-specific SwiftUI/Jetpack Compose trees. Not for Expo Router navigation, Reanimated, or data fetching.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-upgrade",
+      "plugin": "expo",
+      "name": "expo-upgrade",
+      "description": "Guidelines for upgrading Expo SDK versions and fixing dependency issues",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "expo/expo-web-to-native",
+      "plugin": "expo",
+      "name": "expo-web-to-native",
+      "description": "Migrate an existing web React app to a native iOS/Android app with Expo. Use when the user wants to turn a website into a mobile app, port a Next.js/Vite/CRA React codebase to React Native, reuse web code on native incrementally, or asks how web idioms (the DOM, CSS, React Router, localStorage, window) map to native. This is the end-to-end migration guide; use the `expo-dom` skill for the DOM-component mechanism itself.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-add-unit-test",
+      "plugin": "flutter",
+      "name": "dart-add-unit-test",
+      "description": "Write and organize unit tests for functions, methods, and classes using `package:test`. Use when creating new logic or fixing bugs to ensure code remains correct and regression-free.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-build-cli-app",
+      "plugin": "flutter",
+      "name": "dart-build-cli-app",
+      "description": "Architectural patterns, entrypoint structure, exit codes, stream routing, and subprocess spawning for Dart command-line interface (CLI) applications. Use when building CLI tools, console utilities, scripts, argument parsing with `package:args` (ArgParser or CommandRunner), handling exit codes, configuring executables in pubspec.yaml, spawning Dart subprocesses, or compiling native CLI binaries. Don't use for Flutter UI widgets, web applications, or standalone HTTP backend servers.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-collect-coverage",
+      "plugin": "flutter",
+      "name": "dart-collect-coverage",
+      "description": "Collect coverage using the coverage packge and create an LCOV report",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-fix-runtime-errors",
+      "plugin": "flutter",
+      "name": "dart-fix-runtime-errors",
+      "description": "Uses get_runtime_errors and lsp to fetch an active stack trace, locate the failing line, apply a fix, and verify resolution via hot_reload.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-generate-test-mocks",
+      "plugin": "flutter",
+      "name": "dart-generate-test-mocks",
+      "description": "Define and generate mock objects for external dependencies using `package:mockito` and `build_runner`. Use when unit testing classes that depend on complex external services like APIs or databases.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-migrate-to-checks-package",
+      "plugin": "flutter",
+      "name": "dart-migrate-to-checks-package",
+      "description": "Replace the usage of `expect` and similar functions from `package:matcher` to `package:checks` equivalents.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-resolve-package-conflicts",
+      "plugin": "flutter",
+      "name": "dart-resolve-package-conflicts",
+      "description": "Workflow for fixing package version conflicts. Use this when `pub get` fails due to incompatible package versions.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-run-static-analysis",
+      "plugin": "flutter",
+      "name": "dart-run-static-analysis",
+      "description": "Execute `dart analyze` to identify warnings and errors, and use `dart fix --apply` to automatically resolve mechanical lint issues. Use during development to ensure code quality and before committing changes.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-setup-ffi-assets",
+      "plugin": "flutter",
+      "name": "dart-setup-ffi-assets",
+      "description": "Guides agents in compiling and packaging C/C++ source code into dynamic or static libraries (Code Assets) using Dart's Native Assets hook system (via hook/build.dart and hook/link.dart utilizing package:hooks and package:native_toolchain_c). Use when a user asks to: 'setup native assets', 'compile C/C++ source code', 'bundle dynamic libraries', 'build native C code', 'link native assets', 'implement build.dart or link.dart hooks', or 'integrate C/C++ interop in Dart/Flutter'. Helps agents avoid manual toolchain orchestration and configures secure hash-validated binary downloads or advanced linker tree-shaking with package:record_use mapping.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-use-doc-examples",
+      "plugin": "flutter",
+      "name": "dart-use-doc-examples",
+      "description": "How to inject external code examples into Dartdoc using the {@example} directive, and how to filter those files using #hide, #region, and #endregion tags.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-use-ffigen",
+      "plugin": "flutter",
+      "name": "dart-use-ffigen",
+      "description": "Guide agents to use `package:ffigen` to automatically generate FFI bindings instead of writing them manually. Use this skill when a task involves writing new FFI bindings, extending C/Objective-C/Swift integrations, or replacing hand-crafted `dart:ffi` setups.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-use-path-package",
+      "plugin": "flutter",
+      "name": "dart-use-path-package",
+      "description": "Cross-platform file and directory path manipulation, segment splitting, extension extraction, and context conversion using `package:path` and `package:file`. Use when writing, inspecting, joining, splitting, or refactoring file paths, directory names, or extensions, or replacing raw string path operations (`.split('/')`, `'$dir/$file'`, `.endsWith('.ext')`, `.replaceAll('\\\\', '/')`). Don't use for HTTP network URI routing, database query strings, or non-path string processing.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-use-pattern-matching",
+      "plugin": "flutter",
+      "name": "dart-use-pattern-matching",
+      "description": "Applies Dart 3 pattern matching, switch expressions, and destructuring idiomatically to validate data schemas, handle algebraic data types, and decompose control flow. Use when refactoring complex if-else chains, parsing polymorphic JSON or API responses, destructuring Lists, URI/path segments, String.split() tokens, Records, or Maps, or enforcing exhaustiveness on sealed classes. Don't use for simple boolean conditions, single-variable type promotion (use `is`), or basic collection filtering.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-use-primary-constructors",
+      "plugin": "flutter",
+      "name": "dart-use-primary-constructors",
+      "description": "Help users write syntactically and semantically correct primary constructors in Dart, and migrate/use the new constructor syntax, empty-body semicolon syntax, in-body initializer list syntax, and abbreviated concise constructor syntax.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/dart-write-documentation",
+      "plugin": "flutter",
+      "name": "dart-write-documentation",
+      "description": "Rules and formatting guidelines for writing Dart /// API documentation and doc comments. Use when documenting Dart code, writing doc comments for any Dart declaration (libraries, classes, methods, variables, etc.), or when instructed to follow the Effective Dart documentation guidelines.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/flutter-add-integration-test",
+      "plugin": "flutter",
+      "name": "flutter-add-integration-test",
+      "description": "Configures Flutter Driver for app interaction and converts MCP actions into permanent integration tests. Use when adding integration testing to a project, exploring UI components via MCP, or automating user flows with the integration_test package.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/flutter-add-widget-preview",
+      "plugin": "flutter",
+      "name": "flutter-add-widget-preview",
+      "description": "Adds interactive widget previews to the project using the previews.dart system. Use when creating new UI components or updating existing screens to ensure consistent design and interactive testing.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/flutter-add-widget-test",
+      "plugin": "flutter",
+      "name": "flutter-add-widget-test",
+      "description": "Implement a component-level test using `WidgetTester` to verify UI rendering and user interactions (tapping, scrolling, entering text). Use when validating that a specific widget displays correct data and responds to events as expected.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/flutter-apply-architecture-best-practices",
+      "plugin": "flutter",
+      "name": "flutter-apply-architecture-best-practices",
+      "description": "Architects a Flutter application using the recommended layered approach (UI, Logic, Data). Use when structuring a new project or refactoring for scalability.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/flutter-build-responsive-layout",
+      "plugin": "flutter",
+      "name": "flutter-build-responsive-layout",
+      "description": "Use `LayoutBuilder`, `MediaQuery`, or `Expanded/Flexible` to create a layout that adapts to different screen sizes. Use when you need the UI to look good on both mobile and tablet/desktop form factors.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/flutter-fix-layout-issues",
+      "plugin": "flutter",
+      "name": "flutter-fix-layout-issues",
+      "description": "Fixes Flutter layout errors (overflows, unbounded constraints) using Dart and Flutter MCP tools. Use when addressing \"RenderFlex overflowed\", \"Vertical viewport was given unbounded height\", or similar layout issues.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/flutter-implement-json-serialization",
+      "plugin": "flutter",
+      "name": "flutter-implement-json-serialization",
+      "description": "Create model classes with `fromJson` and `toJson` methods using `dart:convert`. Use when manually mapping JSON keys to class properties for simple data structures.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/flutter-setup-declarative-routing",
+      "plugin": "flutter",
+      "name": "flutter-setup-declarative-routing",
+      "description": "Configure `MaterialApp.router` using a package like `go_router` for advanced URL-based navigation. Use when developing web applications or mobile apps that require specific deep linking and browser history support.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/flutter-setup-localization",
+      "plugin": "flutter",
+      "name": "flutter-setup-localization",
+      "description": "Add `flutter_localizations` and `intl` dependencies, enable \"generate true\" in `pubspec.yaml`, and create an `l10n.yaml` configuration file. Use when initializing localization support for a new Flutter project.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "flutter/flutter-use-http-package",
+      "plugin": "flutter",
+      "name": "flutter-use-http-package",
+      "description": "Use the `http` package to execute GET, POST, PUT, or DELETE requests. Use when you need to fetch from or send data to a REST API.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "modern-web-guidance-plugin/chrome-extensions",
+      "plugin": "modern-web-guidance-plugin",
+      "name": "chrome-extensions",
+      "description": "Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to create, modify, debug, or understand Chrome browser extensions, add-ons, or anything involving the Chrome Extensions API. Trigger on mentions of: 'Chrome extension', 'browser extension', 'manifest.json', 'content script', 'service worker' (in browser context), 'popup' (in browser extension context), 'side panel', 'chrome.* API', 'declarativeNetRequest', 'omnibox', 'context menu' (in extension context), 'userScripts', 'user script', 'script manager', or any request to build functionality that integrates with the Chrome browser UI. Also trigger for publishing to the Chrome Web Store: 'publish extension', preparing an extension for publishing, responding to a review rejection, writing permission justifications, or drafting a privacy policy.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "modern-web-guidance-plugin/modern-web-guidance",
+      "plugin": "modern-web-guidance-plugin",
+      "name": "modern-web-guidance",
+      "description": "Search tool for modern web development best practices. MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks. Do NOT skip — web APIs evolve rapidly and training weights contain obsolete patterns. Trigger immediately for: modals/dialogs/popovers, tables, dark mode, anchor positioning, container queries, view transitions, scroll-driven animations, parallax/reveals, forms, validation, autofill, accessibility, custom selects, scrollbars, CWV (LCP, INP, CLS), content-visibility, fetch priority, image optimization, security, passkeys, HTML sanitization, web components, dates/timezones, built-in AI, WebAssembly, standard HTML/CSS/DOM in frameworks, etc. DO NOT trigger for: backend (SQL, ORMs, API routes), infra/scripts (CI/CD, Docker, Actions, Python/Go, Git), or tooling/trivial (Vite, tsconfig, ESLint, tests, copy/renames, 3P docs), etc.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-access-control",
+      "plugin": "netlify",
+      "name": "netlify-access-control",
+      "description": "Picks the right Netlify site-protection layer and disambiguates the three unrelated \"auth\" concepts users conflate — app-user login (Netlify Identity), site-load gating (Password Protection / project visibility), and dashboard SAML SSO. Use it when asked to password-protect a site or Deploy Preview, make a project private/public, restrict a site to your team, require SSO to view a site, set up company-wide or internal-app SSO, invite users to a private project, or know which team member made a request to a private site. Also use it for SSO-session symptoms on protected sites: \"logged out mid-session\", 401s after about an hour, or token expiry/refresh questions. Not for wiring auth code — route app-login setup to netlify-identity.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-agent-runner",
+      "plugin": "netlify",
+      "name": "netlify-agent-runner",
+      "description": "Run AI agent tasks remotely on Netlify using Claude, Codex, or Gemini. Use when the user wants to run an AI agent on their site, get a second opinion from another model, or delegate development tasks to run remotely against their repo.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-ai-gateway",
+      "plugin": "netlify",
+      "name": "netlify-ai-gateway",
+      "description": "Use Netlify AI Gateway to call OpenAI, Anthropic Claude, Google Gemini, Meta, TypeSafe (Jev), or OpenRouter-hosted models (xAI/DeepSeek/Mistral/Qwen) from Netlify Functions or Edge Functions without managing provider accounts or API keys. Reach for this when adding an AI feature to a Netlify app — a chatbot, text summarizer, image generator, joke/content generator, form-submission routing or analysis, or any LLM call — or when wiring the OpenAI/Anthropic/Gemini/TypeSafe/OpenRouter SDK into a Netlify Function, choosing which env vars to use, streaming long generations, or debugging why gateway calls fail at build time or return 401.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-blobs",
+      "plugin": "netlify",
+      "name": "netlify-blobs",
+      "description": "Store and retrieve unstructured objects, files, and cache-like state on Netlify with the @netlify/blobs module. Use when persisting user file uploads (images/documents), caching computed output from functions or Background Functions, serving downloadable assets, storing JSON blobs keyed by ID, or seeding deploy-specific data. Reach for this for key/value or object storage from Functions, Edge Functions, or Build Plugins — not for per-user, transactional, or relational data (use Netlify DB for that). Triggers include \"save an uploaded file\", \"cache API results\", \"store generated site map\", \"key/value store for a function\", or \"file uploads without a database\".",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-caching",
+      "plugin": "netlify",
+      "name": "netlify-caching",
+      "description": "Cache dynamic and static responses on Netlify's CDN from Functions, Edge Functions, Netlify Server, and proxies. Use when you add caching or cache-control headers to a function or server response, tune cache TTL or stale-while-revalidate, set up the durable cache, vary a cache key by query/header/cookie/country/language, purge or invalidate the cache by site or cache tag, use the programmatic Cache API (caches.open/match/put) or @netlify/cache helpers (fetchWithCache/cacheHeaders/getCacheStatus/purgeCache), speed up an expensive API call, add ISR or on-demand revalidation, or debug why a response is or isn't cached via the Cache-Status header.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-config",
+      "plugin": "netlify",
+      "name": "netlify-config",
+      "description": "Configure Netlify builds and routing via netlify.toml, _redirects, and _headers. Use when setting a build command or publish directory, validating netlify.toml against its JSON schema, adding redirects/rewrites/proxies or an SPA fallback rewrite, or setting custom response headers or basic auth. Also use when managing environment variables and secrets, scoping vars per deploy context, marking a var as secret or disabling secret scanning, handling sensitive vars in fork Deploy Previews, configuring functions bundling or the Netlify Server region/size, ignoring builds, or wiring up a monorepo or JavaScript SPA on Netlify.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-database",
+      "plugin": "netlify",
+      "name": "netlify-database",
+      "description": "Use this skill whenever a Netlify project needs a Postgres database. It covers Netlify Database setup, queries from Functions or Edge Functions, schema changes through migrations in netlify/database/migrations, Drizzle ORM wiring, local dev databases and tests, deploy-preview database branches, and moving off Neon, Supabase, RDS or the legacy @netlify/neon extension. Activate it when someone asks to add a database, store users or posts or orders, save form submissions, create or alter a table, add a column, write a migration, set up Drizzle, fix a failing migration deploy, seed or test against a local database, or switch an existing Postgres app onto Netlify. Use it even if the request never says Netlify Database explicitly.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-deploy",
+      "plugin": "netlify",
+      "name": "netlify-deploy",
+      "description": "Create, configure, and manage Netlify deploys from code — reach for this when setting up Git continuous deployment, running netlify deploy or netlify deploy --prod from the CLI, writing netlify.toml deploy contexts, adding a Deploy to Netlify button, wiring build hooks, configuring Deploy Previews or branch deploys, approving fork Deploy Previews on a public repo, locking or skipping deploys, fixing a failed or secrets-scanning deploy, or when someone asks to \"deploy my site\", \"set up preview deploys\", \"add per-branch build config\", \"keep staging out of Google\", or \"add a deploy button to my README\".",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-edge-functions",
+      "plugin": "netlify",
+      "name": "netlify-edge-functions",
+      "description": "Write, route, cache, and debug Netlify Edge Functions, the Deno-based TypeScript or JavaScript handlers in netlify/edge-functions that run at the network edge in front of static files and serverless functions. Activate this skill whenever someone wants to add auth middleware or a login gate, redirect or rewrite visitors by country or cookie, localize or personalize a page with geolocation, run A/B testing, transform or inject HTML into a response, stream server-side rendering at the edge, or cache an edge response. Also use it when an edge function silently does nothing, runs in the wrong order, ignores its Cache-Control headers, or cannot read an environment variable.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-forms",
+      "plugin": "netlify",
+      "name": "netlify-forms",
+      "description": "Use this skill whenever a developer wants to add a contact form, signup form, file upload form, or any HTML form to a Netlify site without a backend, or asks why form submissions are missing, going to spam, or returning 404. It covers data-netlify form markup, AJAX/fetch submission, React/Vue/Next.js/Nuxt/SvelteKit/Astro JS-rendered or SSR forms that need a static skeleton, custom thank-you pages, honeypot or reCAPTCHA spam protection, email/Slack/webhook notifications and subject lines, reading or exporting submissions through the Netlify API, and triggering functions on form submission.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-frameworks",
+      "plugin": "netlify",
+      "name": "netlify-frameworks",
+      "description": "Deploy and configure web frameworks on Netlify — build settings and SSR/edge adapters plus local platform emulation and env vars. Use when setting up or fixing a framework deploy (Next.js / Astro / Nuxt / SvelteKit / Remix / React Router / TanStack Start / SolidStart / Gatsby / Angular / Vite / Express / Hydrogen / Hugo / Eleventy / Vue / React), adding SSR or edge functions or middleware wired to Netlify context, fixing SPA redirect and catch-all rules, setting a build command or publish directory, or debugging \"why isn't my env var updating\" and framework build failures.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-functions",
+      "plugin": "netlify",
+      "name": "netlify-functions",
+      "description": "Write, configure, and deploy Netlify serverless functions in TypeScript, JavaScript, or Go. Use this when adding an API endpoint or backend route, adding a contact form handler, wiring auth or Identity signup/login hooks, identifying which Netlify user is calling a private or team-login-protected app, building streaming or AI-proxy responses, scheduling cron jobs, running long background jobs (batch processing/scraping), reacting to deploy or form events, setting up rate limiting or region/memory config, or reading environment variables and secrets inside a function. Covers file locations, the Request/Context/Response handler shape, path routing, config options, and local testing with netlify dev.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-identity",
+      "plugin": "netlify",
+      "name": "netlify-identity",
+      "description": "Add user authentication to a Netlify site with @netlify/identity, covering signup/login/logout, Google/GitHub/GitLab/Bitbucket OAuth, server-side getUser() checks, role-based access control, and Identity event functions. Use it when a task involves adding a login or signup form, gating content to members or roles, \"auth middleware\" or verifying users in Netlify Functions or Edge Functions, handling OAuth or email-confirmation callbacks, accepting user invites, assigning roles at signup, or customizing Identity emails. For locking a whole site to your company or employees-only access, use netlify-access-control instead.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-image-cdn",
+      "plugin": "netlify",
+      "name": "netlify-image-cdn",
+      "description": "Transform, resize, crop, and convert images on demand through Netlify Image CDN at the /.netlify/images endpoint. Use this skill whenever someone asks to optimize images, generate thumbnails or responsive sizes, serve WebP or AVIF automatically, crop to a square or cover box, add blurred placeholders, allow remote image domains, or create a reusable image preset URL. It also applies to setting cache or CORS headers on transformed images, fixing next/image headers on Netlify, and configuring Angular, Astro, Gatsby, Next.js, or Nuxt image optimization on Netlify.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-mcp-servers",
+      "plugin": "netlify",
+      "name": "netlify-mcp-servers",
+      "description": "Build, deploy, and secure Model Context Protocol (MCP) servers on Netlify. Use whenever the task involves creating an MCP server, exposing an app or API to AI agents as MCP tools, letting Claude / Cursor / Claude Code call a custom remote server, or adding MCP tools to an existing Netlify site. Covers the MCP SDK + Streamable HTTP transport on a Netlify Function, authentication (single shared secret vs per-user API keys with Netlify Identity), read/write safety, file uploads, and connecting clients. Use even when the user just says \"MCP\", \"tool server for an agent\", or \"let an AI use my API\".",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "netlify/netlify-server",
+      "plugin": "netlify",
+      "name": "netlify-server",
+      "description": "Build and deploy a long-lived Node.js backend on Netlify Server (Early Access) from netlify/server/index.ts. Use this skill whenever someone wants to run an Express, Fastify, Hono or Koa app on Netlify as it is, add a backend or REST/GraphQL API that keeps database pools and caches warm, build real-time features such as chat, live dashboards or multiplayer with WebSockets or Server-Sent Events, or stream AI responses and run agent loops. It also covers background work after responding with waitUntil, startup and graceful shutdown hooks, load-aware health checks, edge caching of server responses, region/size/scale settings, local testing with netlify dev, reading server logs with netlify logs or log drains, and debugging a server that gets no requests, fails to start, drops database connections after a minute, or returns 429/500/501/502.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/barcode-capture-android",
+      "plugin": "scandit-sdk",
+      "name": "barcode-capture-android",
+      "description": "Scandit Barcode Capture (`BarcodeCapture`) in native Android (Kotlin/Java) projects — the low-level, full-control single-barcode scanning mode (BarcodeCapture + DataCaptureView + overlay), without the pre-built SparkScan UI. Use for integration, symbology and scan settings, result handling, overlay customization, SDK version migration (v6→v7→v8), replacing third-party scanners (ZXing, ML Kit), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/barcode-capture-capacitor",
+      "plugin": "scandit-sdk",
+      "name": "barcode-capture-capacitor",
+      "description": "Capacitor — Scandit Barcode Capture (`BarcodeCapture`) in Capacitor (Ionic) hybrid apps via the Scandit Capacitor plugins (`ScanditCaptureCorePlugin`), the low-level, full-control single-barcode scanning mode (BarcodeCapture + DataCaptureView + BarcodeCaptureOverlay) without the pre-built SparkScan UI, not the browser-only web SDK. Use for integration, symbology settings, result handling, viewfinder and feedback customization, SDK version migration, replacing a third-party scanner (@capacitor-mlkit/barcode-scanning), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/barcode-capture-cordova",
+      "plugin": "scandit-sdk",
+      "name": "barcode-capture-cordova",
+      "description": "Cordova — Scandit Barcode Capture (`BarcodeCapture`) in Apache Cordova hybrid apps via the `scandit-cordova-datacapture-*` plugins (global `window.Scandit`), the low-level, full-control single-barcode scanning mode (BarcodeCapture + DataCaptureView + BarcodeCaptureOverlay) without the pre-built SparkScan UI, not the browser-only web SDK. Use for integration, scan settings, result handling, overlay wiring, SDK version migration, replacing a third-party scanner (phonegap-plugin-barcodescanner), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/barcode-capture-flutter",
+      "plugin": "scandit-sdk",
+      "name": "barcode-capture-flutter",
+      "description": "Scandit Barcode Capture (`BarcodeCapture`) in Flutter (Dart) projects — the low-level, full-control single-barcode scanning mode (BarcodeCapture + DataCaptureView + BarcodeCaptureOverlay), without the pre-built SparkScan UI. Use for integration, scan settings, result handling, overlay customization, SDK version migration, replacing a third-party scanner (mobile_scanner, ML Kit), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/barcode-capture-ios",
+      "plugin": "scandit-sdk",
+      "name": "barcode-capture-ios",
+      "description": "Scandit Barcode Capture (`BarcodeCapture`) in native iOS (Swift) projects — the low-level, full-control single-barcode scanning mode (BarcodeCapture + DataCaptureView + overlay), without the pre-built SparkScan UI. Use for integration, scan settings, result handling, overlay customization, SDK version migration (v6→v7→v8), replacing a third-party barcode scanner, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/barcode-capture-kmp",
+      "plugin": "scandit-sdk",
+      "name": "barcode-capture-kmp",
+      "description": "Scandit Barcode Capture (`BarcodeCapture`) in Kotlin Multiplatform (KMP) and Compose Multiplatform projects using Scandit's KMP SDK (`com.kmp.datacapture.*` imports) — the low-level, full-control single-barcode scanning mode without the pre-built SparkScan UI. Use for integration, scan settings, shared-code result handling, overlay and viewfinder customization, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/barcode-capture-net-android",
+      "plugin": "scandit-sdk",
+      "name": "barcode-capture-net-android",
+      "description": "Scandit BarcodeCapture in .NET for Android projects (`net*-android` target framework, `Scandit.DataCapture.Barcode` NuGet, non-MAUI — for MAUI apps use barcode-capture-net-maui) — the low-level, full-control barcode scanning mode without the pre-built SparkScan UI. Use for integration, scan settings, listener and event wiring, overlay customization, camera lifecycle, SDK version migration (v6→v7→v8), replacing ZXing.Net or ML Kit bindings, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/barcode-capture-net-ios",
+      "plugin": "scandit-sdk",
+      "name": "barcode-capture-net-ios",
+      "description": "Scandit BarcodeCapture in .NET for iOS projects (`net*-ios` target framework, `Scandit.DataCapture.Barcode` NuGet, non-MAUI — for MAUI apps use barcode-capture-net-maui) — the low-level, full-control barcode scanning mode without the pre-built SparkScan UI. Use for integration, scan settings, listener and event wiring, overlay customization, camera lifecycle, SDK version migration (v6→v7→v8), replacing ZXing.Net.Mobile or AVFoundation scanners, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/barcode-capture-net-maui",
+      "plugin": "scandit-sdk",
+      "name": "barcode-capture-net-maui",
+      "description": "Scandit BarcodeCapture in .NET MAUI projects (`<UseMaui>true</UseMaui>`, `Scandit.DataCapture.Barcode.Maui` NuGet) — the low-level, full-control barcode scanning mode with your own `<scandit:DataCaptureView>` XAML control and overlay in a MAUI page, without the pre-built SparkScan UI (for that use sparkscan-net-maui); for non-MAUI .NET use barcode-capture-net-android or barcode-capture-net-ios. Use for integration, scan settings, result handling, lifecycle wiring, SDK version migration (v6→v7→v8), replacing ZXing.Net.Maui, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/barcode-capture-rn",
+      "plugin": "scandit-sdk",
+      "name": "barcode-capture-rn",
+      "description": "Scandit Barcode Capture (`BarcodeCapture`) in React Native projects — the low-level, full-control single-barcode scanning mode (BarcodeCapture + DataCaptureView + BarcodeCaptureOverlay), without the pre-built SparkScan UI. Use for integration, symbology configuration, result handling, viewfinder and feedback customization, SDK version migration, replacing a third-party scanner (react-native-vision-camera, expo-camera), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/barcode-capture-web",
+      "plugin": "scandit-sdk",
+      "name": "barcode-capture-web",
+      "description": "Scandit Barcode Capture (`BarcodeCapture`) in web/browser (TypeScript/JavaScript) projects — the low-level, full-control single-barcode scanning mode (BarcodeCapture + DataCaptureView + overlay), without the pre-built SparkScan UI; not the Cordova or Capacitor hybrid plugins. Use for integration, scan settings, result handling, overlay and viewfinder customization, Scandit Web SDK version migration (v6→v7→v8), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/barcode-selection-kmp",
+      "plugin": "scandit-sdk",
+      "name": "barcode-selection-kmp",
+      "description": "Barcode Selection (BarcodeSelection) in Kotlin Multiplatform (KMP) projects — com.scandit.datacapture.kmp Maven artifacts, com.kmp.datacapture.barcode.selection imports. Tap-to-select or aim-to-select one barcode among many visible at once in dense scenes, shared across Android/iOS with the Compose Multiplatform DataCaptureView. Use for integration, selection-strategy configuration, result handling, overlay brushes, or troubleshooting selection.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/data-capture-sdk",
+      "plugin": "scandit-sdk",
+      "name": "data-capture-sdk",
+      "description": "Use when a user mentions Scandit, data capture SDK, barcode scanning products, smart data capture, choosing a scanning product, comparing scanning features, supported barcode symbologies, system requirements, device compatibility, or Scandit pricing. Helps choose the right Scandit product (SparkScan, Barcode Capture, MatrixScan, Smart Label Capture, ID Capture, etc.), points to the correct documentation and sample apps for their platform, and hands off to implementation skills.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/id-bolt",
+      "plugin": "scandit-sdk",
+      "name": "id-bolt",
+      "description": "Scandit ID Bolt in web projects (`@scandit/web-id-bolt`) — the hosted, drop-in identity-document scanning pop-up (passports, driver's licenses, ID cards) with built-in handover to the user's phone, for adding ID scanning to a website with minimal code and no camera UI to build. Use for integration (IdBoltSession), document selection, validators, returned-data and anonymization options, theming and workflow customization, or troubleshooting. A different product from ID Capture — for in-page fully-customizable scanning embedded in your own UI use id-capture-web.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/id-capture-android",
+      "plugin": "scandit-sdk",
+      "name": "id-capture-android",
+      "description": "Scandit ID Capture (`IdCapture`) in native Android (Kotlin or Java) projects — scanning passports, driver's licenses, ID cards, residence permits, health-insurance cards, visas via MRZ, VIZ, PDF417 barcode, or mobile documents. Use for integration, accepted-document and scanner configuration, CapturedId result handling, rejection rules, AAMVA verification, anonymization, overlay UI, camera lifecycle, and Scandit Android SDK version migration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/id-capture-capacitor",
+      "plugin": "scandit-sdk",
+      "name": "id-capture-capacitor",
+      "description": "Scandit ID Capture (`IdCapture`) in Capacitor projects — scanning passports, driver's licenses, ID cards, residence permits, visas via MRZ, VIZ, barcode, or mobile documents. Use for integration, accepted-document and scanner configuration, captured-field result handling, anonymization, add-on capabilities (voided-ID detection, European driving-license back decoding, AAMVA barcode verification), and SDK version migration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/id-capture-cordova",
+      "plugin": "scandit-sdk",
+      "name": "id-capture-cordova",
+      "description": "Scandit ID Capture (`IdCapture`) in Cordova / PhoneGap projects (`scandit-cordova-datacapture-id`) — scanning passports, driver's licenses, ID cards, residence permits, visas via MRZ, VIZ, barcode, or mobile documents. Use for integration, accepted-document and scanner configuration, captured-field result handling, anonymization, add-on capabilities (voided-ID detection, European driving-license back decoding, AAMVA barcode verification), and SDK version migration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/id-capture-flutter",
+      "plugin": "scandit-sdk",
+      "name": "id-capture-flutter",
+      "description": "Scandit ID Capture (`IdCapture`) in Flutter projects — scanning passports, driver's licenses, ID cards, residence permits, visas via MRZ, VIZ, barcode, or mobile documents. Use for integration, accepted-document and scanner configuration, captured-field result handling, anonymization, add-on capabilities (voided-ID detection, European driving-license back decoding, AAMVA barcode verification), and SDK version migration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/id-capture-ios",
+      "plugin": "scandit-sdk",
+      "name": "id-capture-ios",
+      "description": "Scandit ID Capture (`IdCapture`) in native iOS Swift projects (UIKit or SwiftUI) — scanning passports, driver's licenses, ID cards, residence permits, health-insurance cards, visas via MRZ, VIZ, PDF417 barcode, or mobile documents on iOS. Use for integration, accepted-document and scanner configuration, CapturedId result handling, rejection rules, AAMVA verification, anonymization, overlay UI, camera lifecycle, and Scandit iOS SDK version migration in Swift, UIKit, or SwiftUI iOS apps.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/id-capture-kmp",
+      "plugin": "scandit-sdk",
+      "name": "id-capture-kmp",
+      "description": "Scandit ID Capture (`IdCapture`) in Kotlin Multiplatform (KMP) / Compose Multiplatform projects (`com.kmp.datacapture.id.*`, shared commonMain targeting Android + iOS) — scanning passports, driver's licenses, ID cards, residence permits, visas via MRZ, VIZ, PDF417 barcode, or mobile documents. Use for integration, accepted-document and scanner configuration, CapturedId result handling, rejection rules, AAMVA verification, anonymization, and shared-view hosting — not the native Android or native iOS skills, whose APIs differ.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/id-capture-net-android",
+      "plugin": "scandit-sdk",
+      "name": "id-capture-net-android",
+      "description": "Scandit ID Capture (`IdCapture`) in .NET for Android projects (`net*-android` target framework, `Scandit.DataCapture.IdCapture` NuGet, C#) — scanning passports, driver's licenses, ID cards, residence permits, visas via MRZ, VIZ, PDF417 barcode, or mobile documents. Use for integration, accepted-document and scanner configuration, CapturedId result handling, rejection rules, AAMVA verification, anonymization, overlay UI, and Scandit .NET SDK version migration — for MAUI apps (`<UseMaui>true</UseMaui>`) use id-capture-net-maui instead.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/id-capture-net-ios",
+      "plugin": "scandit-sdk",
+      "name": "id-capture-net-ios",
+      "description": "Scandit ID Capture (`IdCapture`) in .NET for iOS projects (`net*-ios` target framework, `Scandit.DataCapture.IdCapture` NuGet, C#) — scanning passports, driver's licenses, ID cards, residence permits, visas via MRZ, VIZ, PDF417 barcode, or mobile documents. Use for integration, accepted-document and scanner configuration, CapturedId result handling, rejection rules, AAMVA verification, anonymization, overlay UI, and Scandit .NET SDK version migration — for MAUI apps (`<UseMaui>true</UseMaui>`) use id-capture-net-maui instead.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/id-capture-net-maui",
+      "plugin": "scandit-sdk",
+      "name": "id-capture-net-maui",
+      "description": "Scandit ID Capture (`IdCapture`) in .NET MAUI projects (`<UseMaui>true</UseMaui>`, `Scandit.DataCapture.IdCapture` NuGet) — scanning passports, driver's licenses, ID cards, residence permits, visas via MRZ, VIZ, PDF417 barcode, or mobile documents. Use for integration, accepted-document and scanner configuration, CapturedId result handling, rejection rules, AAMVA verification, MAUI view hosting and lifecycle, and SDK version migration — for non-MAUI .NET projects use `id-capture-net-android` (`net*-android`) or `id-capture-net-ios` (`net*-ios`) instead.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/id-capture-rn",
+      "plugin": "scandit-sdk",
+      "name": "id-capture-rn",
+      "description": "Scandit ID Capture (`IdCapture`) in React Native projects — scanning passports, driver's licenses, ID cards, residence permits, visas via MRZ, VIZ, barcode, or mobile documents. Use for integration, accepted-document and scanner configuration, captured-field result handling, anonymization, add-on capabilities (voided-ID detection, European driving-license back decoding, AAMVA barcode verification), and SDK version migration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/id-capture-web",
+      "plugin": "scandit-sdk",
+      "name": "id-capture-web",
+      "description": "Scandit ID Capture in web/browser projects (`@scandit/web-datacapture-id`) — scanning passports, driver's licenses, ID cards, residence permits, visas via MRZ, VIZ, PDF417 barcode, or mobile documents. Use for integration, accepted-document and scanner configuration, CapturedId result handling, rejection rules, AAMVA verification, overlay UI, and SDK version migration in TypeScript/JavaScript web apps.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/label-capture-android",
+      "plugin": "scandit-sdk",
+      "name": "label-capture-android",
+      "description": "Smart Label Capture (Scandit `LabelCapture`) in native Android projects — extracting multiple fields (price, expiry date, serial or lot number, weight) from a label in one scan, using barcode fields plus text fields with regex patterns and pre-built definitions like price capture. Use for integration, label-definition configuration, captured-session handling, overlay customization (brushes, floating badges), the Validation Flow, and SDK version migration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/label-capture-capacitor",
+      "plugin": "scandit-sdk",
+      "name": "label-capture-capacitor",
+      "description": "Smart Label Capture (Scandit `LabelCapture`) in Capacitor projects — extracting multiple fields (price, expiry date, serial or lot number, weight) from a label in one scan, using barcode fields plus text fields with regex patterns. Use for integration, label-definition configuration, captured-label handling, the Validation Flow, and SDK version migration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/label-capture-cordova",
+      "plugin": "scandit-sdk",
+      "name": "label-capture-cordova",
+      "description": "Smart Label Capture (Scandit `LabelCapture`) in Cordova / PhoneGap projects — extracting multiple fields (price, expiry date, serial or lot number, weight) from a label in one scan, using barcode fields plus text fields with regex patterns. Use for integration, label-definition configuration, captured-label handling, the Validation Flow, and SDK version migration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/label-capture-flutter",
+      "plugin": "scandit-sdk",
+      "name": "label-capture-flutter",
+      "description": "Smart Label Capture (Scandit `LabelCapture`) in Flutter projects — extracting multiple fields (price, expiry date, serial or lot number, weight) from a label in one scan, using barcode fields plus text fields with regex patterns. Use for integration, label-definition configuration, captured-label handling, the Validation Flow, and SDK version migration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/label-capture-ios",
+      "plugin": "scandit-sdk",
+      "name": "label-capture-ios",
+      "description": "Smart Label Capture (Scandit `LabelCapture`) in native iOS projects — extracting multiple fields (price, expiry date, serial or lot number, weight) from a label in one scan, using barcode fields plus text fields with regex patterns. Use for integration, label-definition configuration, captured-session handling, overlay UI, the Validation Flow, and SDK version migration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/label-capture-kmp",
+      "plugin": "scandit-sdk",
+      "name": "label-capture-kmp",
+      "description": "Smart Label Capture (Scandit `LabelCapture`) in Kotlin Multiplatform (KMP) / Compose Multiplatform projects (`com.kmp.datacapture.label.*`, shared commonMain consumed by Android and iOS) — extracting multiple fields (price, expiry date, serial or lot number, weight) from a label in one scan, using barcode fields, regex text fields, or the Kotlin DSL. Use for integration, label-definition configuration, captured-session handling, shared-view hosting, overlay customization, and the Validation Flow — in place of the single-platform Android or iOS skills.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/label-capture-net-android",
+      "plugin": "scandit-sdk",
+      "name": "label-capture-net-android",
+      "description": "Smart Label Capture (Scandit `LabelCapture`) in .NET for Android projects (`net*-android` target framework, `Scandit.DataCapture.Label` NuGet, C#) — extracting multiple fields (price, expiry date, serial or lot number, weight) from a label in one scan via barcode and text fields. Use for integration, label definitions (including prebuilt VIN, price label, 7-segment), captured-session handling, overlays, the Validation Flow, and Scandit .NET SDK version migration — for MAUI apps (`<UseMaui>true</UseMaui>`) use label-capture-net-maui instead.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/label-capture-net-ios",
+      "plugin": "scandit-sdk",
+      "name": "label-capture-net-ios",
+      "description": "Smart Label Capture (Scandit `LabelCapture`) in .NET for iOS projects (`net*-ios` target framework, `Scandit.DataCapture.Label` NuGet, C#) — extracting multiple fields (price, expiry date, serial or lot number, weight) from a label in one scan via barcode and text fields. Use for integration, label definitions (including prebuilt VIN, price label, 7-segment), captured-session handling, overlays, the Validation Flow, and Scandit .NET SDK version migration — for MAUI apps (`<UseMaui>true</UseMaui>`) use label-capture-net-maui instead.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/label-capture-net-maui",
+      "plugin": "scandit-sdk",
+      "name": "label-capture-net-maui",
+      "description": "Smart Label Capture (Scandit `LabelCapture`) in .NET MAUI projects (`<UseMaui>true</UseMaui>`, `Scandit.DataCapture.Label` NuGet) — extracting multiple fields (price, expiry date, serial or lot number, weight) from a label in one scan via barcode and text fields. Use for integration, label definitions (prebuilt VIN, price label, 7-segment), captured-session handling, MAUI view hosting and lifecycle, the Validation Flow, and SDK version migration — for non-MAUI .NET projects use `label-capture-net-android` or `label-capture-net-ios` instead.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/label-capture-rn",
+      "plugin": "scandit-sdk",
+      "name": "label-capture-rn",
+      "description": "Smart Label Capture (Scandit `LabelCapture`) in React Native projects — extracting multiple fields (price, expiry date, serial or lot number, weight) from a label in one scan, using barcode fields plus text fields with regex patterns. Use for integration, label-definition configuration, captured-label handling, the Validation Flow, and SDK version migration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/label-capture-web",
+      "plugin": "scandit-sdk",
+      "name": "label-capture-web",
+      "description": "Smart Label Capture (Scandit `LabelCapture`) in web/browser (TypeScript/JavaScript) projects — extracting multiple fields (price, expiry date, serial or lot number, weight) from a label in one scan, using barcode fields plus text fields with regex patterns. Use for integration, label-definition configuration, captured-session handling, overlay UI, the Validation Flow, and SDK version migration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-ar-android",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-ar-android",
+      "description": "MatrixScan AR (Barcode AR, BarcodeAr) — scanning multiple barcodes at once with AR highlights and annotations over tracked barcodes in Android (Kotlin/Java) projects. Use for integration, scan settings, tracked-barcode handling, highlight and annotation providers, SDK version migration, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-ar-annotation-ios",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-ar-annotation-ios",
+      "description": "MatrixScan AR annotations in native iOS Swift projects (UIKit/SwiftUI — Swift only, not C#/.NET) — info annotations, popovers, status icons, and responsive annotations attached to tracked barcodes. Use for adding annotations, customizing their appearance and content, controlling when they appear, or handling annotation taps — pipeline setup belongs to matrixscan-ar-ios; C#/.NET apps use matrixscan-ar-net-ios or matrixscan-ar-net-maui.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-ar-capacitor",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-ar-capacitor",
+      "description": "Capacitor MatrixScan AR (Barcode AR, BarcodeAr) — scanning multiple barcodes at once with AR highlights and annotations, BarcodeArView attached to a DOM element, in Capacitor iOS/Android apps (not the plain-web sibling). Use for integration, symbology configuration, highlight and annotation providers, session handling, migration from BarcodeBatch/BarcodeTracking, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-ar-cordova",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-ar-cordova",
+      "description": "Cordova MatrixScan AR (Barcode AR, BarcodeAr) via the scandit-cordova-datacapture-* plugins — scanning multiple barcodes at once with AR highlights and annotations (info annotations, popovers, status icons) on tracked barcodes. Use for integration, symbology configuration, highlight and annotation providers, BarcodeArView customization, migration from BarcodeBatch/BarcodeTracking, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-ar-flutter",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-ar-flutter",
+      "description": "MatrixScan AR (Barcode AR, BarcodeAr) in Flutter projects (scandit_flutter_datacapture_barcode_ar) — scanning multiple barcodes at once with AR highlights and annotations over tracked barcodes. Use for integration, scan settings, highlight and annotation providers, migration from BarcodeBatch/BarcodeTracking, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-ar-highlight-ios",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-ar-highlight-ios",
+      "description": "MatrixScan AR highlights in iOS projects (Swift, UIKit/SwiftUI) — the shapes drawn over tracked barcodes. Use for adding highlights, customizing or modifying existing ones, or handling highlight tap interaction — pipeline setup belongs to matrixscan-ar-ios.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-ar-ios",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-ar-ios",
+      "description": "MatrixScan AR scanning pipeline in iOS projects (Swift, UIKit/SwiftUI) — BarcodeAr mode and settings, BarcodeArView, listener, feedback, camera and controls, plus migration from MatrixScan Batch (BarcodeBatch/BarcodeTracking). Use for integration, configuration, or troubleshooting — highlight and annotation work routes to the sibling skills matrixscan-ar-highlight-ios and matrixscan-ar-annotation-ios.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-ar-kmp",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-ar-kmp",
+      "description": "MatrixScan AR (Barcode AR, BarcodeAr, Scandit KMP) in Kotlin Multiplatform (KMP) projects (`com.scandit.datacapture.kmp` packages, `com.kmp.datacapture.*` imports) — scanning multiple barcodes at once with AR highlights and annotations in shared commonMain code with Android/iOS hosts and the Compose Multiplatform BarcodeArView. Use for integration, scan settings, tracked-barcode handling, highlight and annotation providers, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-ar-net-android",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-ar-net-android",
+      "description": "MatrixScan AR (Barcode AR, BarcodeAr) in .NET for Android projects (`net*-android` TFM, `Scandit.DataCapture.Barcode` NuGet, non-MAUI — MAUI apps use matrixscan-ar-net-maui) — scanning multiple barcodes at once with AR highlights and annotations. Use for integration, settings, listeners/events, highlight and annotation providers, lifecycle, SDK version migration, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-ar-net-ios",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-ar-net-ios",
+      "description": "MatrixScan AR (Barcode AR, BarcodeAr) in .NET for iOS projects (`net*-ios` TFM, `Scandit.DataCapture.Barcode` NuGet, non-MAUI — MAUI apps use matrixscan-ar-net-maui) — scanning multiple barcodes at once with AR highlights and annotations (info annotations, popovers, status icons) in C#. Use for integration, settings, listeners/events, highlight and annotation providers, torch/zoom/macro controls, lifecycle, SDK version migration, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-ar-net-maui",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-ar-net-maui",
+      "description": "MatrixScan AR (Barcode AR, BarcodeAr) in .NET MAUI projects (`Scandit.DataCapture.Barcode.Maui` NuGet, XAML BarcodeArView) — scanning multiple barcodes at once with AR highlights and annotations. For non-MAUI .NET projects use matrixscan-ar-net-android or matrixscan-ar-net-ios. Use for integration, settings, listeners/events, highlight and annotation providers, lifecycle, SDK version migration, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-ar-rn",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-ar-rn",
+      "description": "MatrixScan AR (Barcode AR, BarcodeAr) in React Native projects — scanning multiple barcodes at once with AR overlays, highlights, and annotations on tracked barcodes. Use for integration, symbology configuration, highlight and annotation providers, session handling, feedback, migration from BarcodeBatch, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-ar-web",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-ar-web",
+      "description": "MatrixScan AR (Barcode AR, BarcodeAr) in web/browser (TypeScript/JavaScript) projects (@scandit/web-datacapture-barcode) — scanning multiple barcodes at once with AR overlays, highlights, and annotations on tracked barcodes. Use for integration, symbology configuration, highlight and annotation providers, session handling, migration from BarcodeBatch, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-batch-android",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-batch-android",
+      "description": "MatrixScan Batch (MatrixScan, BarcodeBatch, legacy BarcodeTracking) — tracking and scanning multiple barcodes at once in Android (Kotlin/Java) projects. Use for integration, settings and symbologies, tracked-barcode handling, basic/advanced overlay customization, lifecycle, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-batch-capacitor",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-batch-capacitor",
+      "description": "Capacitor MatrixScan Batch (scandit-capacitor-datacapture-barcode) — MatrixScan, BarcodeBatch, legacy BarcodeTracking — tracking and scanning multiple barcodes at once with basic/advanced AR overlays in Capacitor iOS/Android apps (not the plain-web sibling). Use for integration, settings and symbologies, per-barcode brushes, TrackedBarcodeView annotations, lifecycle, SDK version migration, replacing a third-party scanner (@capacitor-mlkit/barcode-scanning), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-batch-cordova",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-batch-cordova",
+      "description": "Cordova MatrixScan Batch (scandit-cordova-datacapture-* plugins) — MatrixScan, BarcodeBatch, legacy BarcodeTracking — tracking and scanning multiple barcodes at once with basic/advanced AR overlays. Use for integration, settings and symbologies, per-barcode brushes, TrackedBarcodeView annotations, lifecycle, SDK version migration, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-batch-flutter",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-batch-flutter",
+      "description": "MatrixScan Batch (MatrixScan, BarcodeBatch, legacy BarcodeTracking) in Flutter projects (scandit_flutter_datacapture_barcode_batch) — tracking and scanning multiple barcodes at once. Use for integration, settings and symbologies, tracked-barcode handling, per-barcode brushes, advanced-overlay AR widgets, lifecycle, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-batch-ios",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-batch-ios",
+      "description": "MatrixScan Batch (MatrixScan, BarcodeBatch, legacy BarcodeTracking) — tracking and scanning multiple barcodes at once in iOS (Swift, UIKit/SwiftUI) projects. Use for integration, settings and symbologies, tracked-barcode handling, basic/advanced overlay customization, lifecycle, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-batch-kmp",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-batch-kmp",
+      "description": "MatrixScan Batch (MatrixScan, BarcodeBatch, Scandit KMP) in Kotlin Multiplatform (KMP) projects (`com.scandit.datacapture.kmp` packages, `com.kmp.datacapture.*` imports) — tracking and scanning multiple barcodes at once in shared commonMain code with Android/iOS hosts and the Compose Multiplatform DataCaptureView. Use for integration, settings and symbologies, tracked-barcode handling, overlay customization, lifecycle, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-batch-net-android",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-batch-net-android",
+      "description": "MatrixScan Batch (MatrixScan, BarcodeBatch, legacy BarcodeTracking) in .NET for Android projects (`net*-android` TFM, `Scandit.DataCapture.Barcode` NuGet, non-MAUI — MAUI apps use matrixscan-batch-net-maui) — tracking and scanning multiple barcodes at once. Use for integration, settings and symbologies, listeners/events, basic/advanced overlay customization, camera lifecycle, SDK version migration, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-batch-net-ios",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-batch-net-ios",
+      "description": "MatrixScan Batch (MatrixScan, BarcodeBatch, legacy BarcodeTracking) in .NET for iOS projects (`net*-ios` TFM, `Scandit.DataCapture.Barcode` NuGet, non-MAUI — MAUI apps use matrixscan-batch-net-maui) — tracking and scanning multiple barcodes at once. Use for integration, settings and symbologies, listeners/events, basic/advanced overlay customization, camera lifecycle, SDK version migration, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-batch-net-maui",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-batch-net-maui",
+      "description": "MatrixScan Batch (MatrixScan, BarcodeBatch, legacy BarcodeTracking) in .NET MAUI projects (`Scandit.DataCapture.Barcode.Maui` NuGet, XAML DataCaptureView) — tracking and scanning multiple barcodes at once with basic/advanced overlays. For non-MAUI .NET projects use matrixscan-batch-net-android or matrixscan-batch-net-ios. Use for integration, settings, listeners/events, overlay customization, lifecycle, SDK version migration, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-batch-rn",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-batch-rn",
+      "description": "MatrixScan Batch (MatrixScan, BarcodeBatch, legacy BarcodeTracking) in React Native projects — tracking and scanning multiple barcodes at once. Use for integration, settings and symbologies, tracked-barcode handling, per-barcode brushes, advanced-overlay AR annotations, tap handling, manual feedback, lifecycle, third-party scanner replacement, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-batch-web",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-batch-web",
+      "description": "MatrixScan Batch (MatrixScan, BarcodeBatch, legacy BarcodeTracking) in web/browser (TypeScript/JavaScript) projects (@scandit/web-datacapture-barcode) — tracking and scanning multiple barcodes at once. Use for integration, settings and symbologies, per-barcode brushes, HTML-element AR overlays, manual feedback, lifecycle, SDK version migration, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-count-android",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-count-android",
+      "description": "MatrixScan Count (BarcodeCount) in native Android projects (Kotlin/Java, `com.scandit.datacapture:barcode`) — counting and receiving barcodes in bulk with the BarcodeCountView UI in an Activity or Fragment, scanning against an expected/receiving list, clustering, status mode, explicitly managed camera. Use for integration, settings and symbology configuration, result handling, UI customization, or troubleshooting counting workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-count-capacitor",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-count-capacitor",
+      "description": "Capacitor MatrixScan Count (BarcodeCount) — plugin scandit-capacitor-datacapture-barcode. Multi-barcode counting and receiving workflows (scan-and-count, inventory count, capture list, status mode) with BarcodeCountView on a DOM element in Capacitor apps, iOS/Android native only. For React Native use matrixscan-count-rn. Use for integration, symbology configuration, result handling, view customization, or troubleshooting counting workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-count-cordova",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-count-cordova",
+      "description": "Cordova MatrixScan Count (BarcodeCount) — plugin scandit-cordova-datacapture-barcode. Counting and receiving workflows (scan-and-count, inventory count, scan against a capture list, status mode, tap-to-uncount) with BarcodeCountView in Cordova apps. For Capacitor use matrixscan-count-capacitor. Use for integration, symbology configuration, view customization, result handling, SDK version migration, or troubleshooting counting workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-count-flutter",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-count-flutter",
+      "description": "MatrixScan Count (BarcodeCount) in Flutter projects — scandit_flutter_datacapture_barcode_count package. Multi-barcode counting and receiving workflows (scan-and-count, counting against a target list, status providers) with the BarcodeCountView widget. Use for integration, scan settings, result handling, UI customization, SDK version migration, or troubleshooting counting workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-count-ios",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-count-ios",
+      "description": "MatrixScan Count (BarcodeCount) in native iOS projects (Swift/Objective-C, ScanditBarcodeCapture) — counting and receiving barcodes in bulk with the BarcodeCountView UI in UIKit or SwiftUI, scanning against an expected/receiving list, spatial map, explicitly managed camera. Use for integration, settings and symbology configuration, result handling, UI customization, status mode, or troubleshooting counting workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-count-kmp",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-count-kmp",
+      "description": "MatrixScan Count (BarcodeCount) in Kotlin Multiplatform (KMP) projects — com.scandit.datacapture.kmp:* Maven artifacts (Scandit/datacapture-kmp-spm on iOS), com.kmp.datacapture.barcode.count imports. Counting and receiving workflows shared across Android/iOS with the Compose composable or base BarcodeCountView. Use for integration, settings configuration, listener wiring, view customization, status mode, or troubleshooting counting workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-count-net-android",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-count-net-android",
+      "description": "MatrixScan Count (BarcodeCount) in .NET for Android projects (net*-android, Scandit.DataCapture.Barcode NuGet, non-MAUI) — counting/receiving barcodes in bulk with BarcodeCountView, capture/receiving lists, spatial map, explicitly managed camera. For MAUI apps use matrixscan-count-net-maui. Use for integration, settings configuration, result handling, UI customization, SDK version migration, or troubleshooting counting workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-count-net-ios",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-count-net-ios",
+      "description": "MatrixScan Count (BarcodeCount) in .NET for iOS projects (net*-ios, Scandit.DataCapture.Barcode NuGet, non-MAUI) — counting/receiving barcodes in bulk with BarcodeCountView in a UIViewController, capture/receiving lists, spatial map, explicitly managed camera. For MAUI apps use matrixscan-count-net-maui. Use for integration, settings configuration, result handling, UI customization, SDK version migration, or troubleshooting counting workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-count-net-maui",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-count-net-maui",
+      "description": "MatrixScan Count (BarcodeCount) in .NET MAUI projects (<UseMaui>true</UseMaui>, Scandit.DataCapture.Barcode.Maui NuGet) — counting/receiving workflows with the BarcodeCountView XAML control and capture/receiving lists. For non-MAUI .NET use matrixscan-count-net-android or matrixscan-count-net-ios. Use for integration, XAML and builder-chain setup, result handling, UI customization, SDK version migration, or troubleshooting counting workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-count-rn",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-count-rn",
+      "description": "MatrixScan Count (BarcodeCount) in React Native projects — scandit-react-native-datacapture-barcode package. Multi-barcode counting workflows (scan-and-count, counting against an expected capture list, status overlays) with BarcodeCountView. For Capacitor use matrixscan-count-capacitor. Use for integration, settings and symbology configuration, result handling, UI customization, or troubleshooting counting workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-find-kmp",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-find-kmp",
+      "description": "MatrixScan Find (BarcodeFind) in Kotlin Multiplatform (KMP) projects — com.scandit.datacapture.kmp Maven artifacts, com.kmp.datacapture.barcode.find imports. Search-and-find workflows shared across Android/iOS — build an item list, find specific barcodes among many, BarcodeFindView UI (Compose or base view). Use for integration, item-list setup, result handling, UI customization, lifecycle wiring, or troubleshooting search-and-find workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-pick-ios",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-pick-ios",
+      "description": "MatrixScan Pick (BarcodePick) in native iOS projects (Swift, ScanditBarcodeCapture) — pick/put verification workflows where the app confirms each item picked, with BarcodePickView, product provider, highlight styles, and auto-pick or tap-to-pick behavior. Use for integration, settings configuration, highlight styling, feedback, finish-button handling, or troubleshooting pick workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/matrixscan-pick-kmp",
+      "plugin": "scandit-sdk",
+      "name": "matrixscan-pick-kmp",
+      "description": "MatrixScan Pick (BarcodePick) in Kotlin Multiplatform (KMP) projects — com.scandit.datacapture.kmp Maven artifacts, com.kmp.datacapture.barcode.pick imports. Pick/put verification workflows shared across Android/iOS — BarcodePickView (Compose composable or platform view), product provider, highlight styles, pick/unpick confirmation. Use for integration, settings configuration, listener wiring, highlight styling, or troubleshooting pick workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/parser-kmp",
+      "plugin": "scandit-sdk",
+      "name": "parser-kmp",
+      "description": "Scandit Parser in Kotlin Multiplatform (KMP) projects — com.scandit.datacapture.kmp:parser artifact, com.kmp.datacapture.parser imports. Parses barcode/RFID data strings (GS1 AI, GS1 Digital Link, HIBC, Swiss QR, VIN, IATA boarding pass, EPC) into ParsedField values in commonMain. AAMVA driver's licenses belong to ID Capture (id-capture-* skills). Use for Parser setup, data-format configuration, parsed-result handling, or troubleshooting parsing.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/scandit-linux-sdk",
+      "plugin": "scandit-sdk",
+      "name": "scandit-linux-sdk",
+      "description": "Scandit Linux SDK (C/C++ API and Python bindings, x86_64/arm64): barcode scanning from images, V4L2 cameras or your own frames (OpenCV, GStreamer), MatrixScan tracking, parser, barcode generator. Use for integration, settings and JSON, troubleshooting status codes, SDK upgrades (7→8), replacing ZBar/pyzbar, ZXing, libdmtx or OpenCV, and why a code doesn't scan (pixels per module, camera/lens/distance, blur, print quality). Linux only.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/scandit-xamarin-to-net-migration",
+      "plugin": "scandit-sdk",
+      "name": "scandit-xamarin-to-net-migration",
+      "description": "Migrate the Scandit Data Capture SDK integration after a Xamarin app is already on the .NET stack (.NET for Android, .NET for iOS, or .NET MAUI) — e.g. after Microsoft's .NET app-modernization tooling. Use when the project builds as .NET/MAUI but Scandit code still references `Scandit.DataCapture.*.Xamarin(.Forms)` packages, `.Unified` namespaces, or legacy `Scandit.BarcodePicker.Xamarin`. Swaps packages, fixes SDK-8 init, namespaces and views, verifies scanning, and hands off to the matching `*-net-android`/`-net-ios`/`-net-maui` skill. Migrates only the Scandit SDK, not the general app.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/sparkscan-android",
+      "plugin": "scandit-sdk",
+      "name": "sparkscan-android",
+      "description": "SparkScan single-barcode scanning with the pre-built scanning UI in native Android (Kotlin/Java) projects. Use for integration, scan settings, result handling, UI customization, SDK version migration, replacing a third-party barcode scanning library, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/sparkscan-capacitor",
+      "plugin": "scandit-sdk",
+      "name": "sparkscan-capacitor",
+      "description": "Capacitor — SparkScan single-barcode scanning with the pre-built scanning UI in Capacitor (Ionic) hybrid mobile apps via the Scandit Capacitor plugins (`ScanditCaptureCorePlugin`), not the browser-only web SDK. Use for integration, scan settings, result handling, UI customization, SDK version migration, replacing a third-party scanner (@capacitor-mlkit/barcode-scanning), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/sparkscan-cordova",
+      "plugin": "scandit-sdk",
+      "name": "sparkscan-cordova",
+      "description": "Cordova — SparkScan single-barcode scanning with the pre-built scanning UI in Apache Cordova hybrid apps via the `scandit-cordova-datacapture-*` plugins (global `window.Scandit`), not the browser-only web SDK. Use for integration, scan settings, result handling, UI customization, SDK version migration, replacing a third-party scanner (phonegap-plugin-barcodescanner), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/sparkscan-flutter",
+      "plugin": "scandit-sdk",
+      "name": "sparkscan-flutter",
+      "description": "SparkScan single-barcode scanning with the pre-built scanning UI (`SparkScanView` widget) in Flutter (Dart) projects. Use for integration, scan settings, result handling, UI customization, SDK version migration, replacing a third-party scanner (mobile_scanner, ML Kit), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/sparkscan-ios",
+      "plugin": "scandit-sdk",
+      "name": "sparkscan-ios",
+      "description": "SparkScan single-barcode scanning with the pre-built scanning UI in native iOS (Swift) projects. Use for integration, scan settings, result handling, UI customization, SDK version migration, replacing a third-party barcode scanning library, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/sparkscan-kmp",
+      "plugin": "scandit-sdk",
+      "name": "sparkscan-kmp",
+      "description": "SparkScan single-barcode scanning with the pre-built scanning UI in Kotlin Multiplatform (KMP) and Compose Multiplatform projects using Scandit's KMP SDK (`com.kmp.datacapture.*` imports). Use for integration, scan settings, result handling, feedback and UI customization, embedding `SparkScanView` in shared code, or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/sparkscan-net-android",
+      "plugin": "scandit-sdk",
+      "name": "sparkscan-net-android",
+      "description": "SparkScan single-barcode scanning with the pre-built `SparkScanView` UI in .NET for Android projects (`net*-android` target framework, `Scandit.DataCapture.Barcode` NuGet, non-MAUI — for MAUI apps use sparkscan-net-maui). Use for integration, scan settings, result handling, feedback customization, lifecycle wiring, SDK version migration (v6→v7→v8), replacing third-party scanners (ZXing.Net), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/sparkscan-net-ios",
+      "plugin": "scandit-sdk",
+      "name": "sparkscan-net-ios",
+      "description": "SparkScan single-barcode scanning with the pre-built `SparkScanView` UI in .NET for iOS projects (`net*-ios` target framework, `Scandit.DataCapture.Barcode` NuGet, non-MAUI — for MAUI apps use sparkscan-net-maui). Use for integration, scan settings, result handling, feedback customization, scanning lifecycle, SDK version migration (v6→v7→v8), replacing third-party scanners (ZXing.Net.Mobile), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/sparkscan-net-maui",
+      "plugin": "scandit-sdk",
+      "name": "sparkscan-net-maui",
+      "description": "SparkScan single-barcode scanning with the pre-built `SparkScanView` UI in .NET MAUI projects (`<UseMaui>true</UseMaui>`, `Scandit.DataCapture.Barcode.Maui` NuGet) — for non-MAUI .NET projects use sparkscan-net-android or sparkscan-net-ios. Use for integration, scan settings, result handling, feedback and UI customization, SDK version migration (v6→v7→v8), replacing third-party MAUI scanners (ZXing.Net.Maui), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/sparkscan-rn",
+      "plugin": "scandit-sdk",
+      "name": "sparkscan-rn",
+      "description": "SparkScan single-barcode scanning with the pre-built scanning UI (`SparkScanView` component) in React Native projects. Use for integration, scan settings, result handling, UI customization, SDK version migration, replacing a third-party scanner (expo-camera, react-native-vision-camera), or troubleshooting.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "scandit-sdk/sparkscan-web",
+      "plugin": "scandit-sdk",
+      "name": "sparkscan-web",
+      "description": "SparkScan single-barcode scanning with the pre-built scanning UI (floating trigger button, `<spark-scan-view>`) in web/browser projects (`@scandit/web-datacapture-barcode`), including React/Vite/Next.js apps. Use for integration, scan settings, result handling, trigger-button customization, React-specific issues (StrictMode, React 18 vs 19 binding), camera/HTTPS/COOP-COEP troubleshooting, SDK version migration, or replacing a third-party scanner (ZXing-js, html5-qrcode, BarcodeDetector) — not for SparkScan on native or hybrid platforms.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "spacefast/apply-design-system",
+      "plugin": "spacefast",
+      "name": "apply-design-system",
+      "description": "Apply a Spacefast team's saved design system to a new build or an explicitly requested source edit. Use its standards and brand assets in the real project, then verify the result.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "spacefast/build-website",
+      "plugin": "spacefast",
+      "name": "build-website",
+      "description": "Create and publish a new Spacefast website from a brief, such as a landing page, portfolio, report, or dashboard. Use when the user wants a new site. For an existing Space, use edit-space.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "spacefast/custom-domain",
+      "plugin": "spacefast",
+      "name": "custom-domain",
+      "description": "Find, check, and register domains through Spacefast forms. Connect a domain the user owns to a Space, check DNS and HTTPS, or move its website to Spacefast. Preserve the existing site until the new destination works.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "spacefast/edit-space",
+      "plugin": "spacefast",
+      "name": "edit-space",
+      "description": "Change the content, design, or source files of an existing Spacefast Space and apply visual review notes. Use for page text, styles, layout, or file edits. Do not use for unrelated local editing.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "spacefast/fix-deployment",
+      "plugin": "spacefast",
+      "name": "fix-deployment",
+      "description": "Diagnose a failed Spacefast build, publish, or live page. Apply a fix supported by logs, or restore a known-good version when requested. Use when a deployment fails, stalls, or breaks existing behavior.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "spacefast/import-design-system",
+      "plugin": "spacefast",
+      "name": "import-design-system",
+      "description": "Save branding, design tokens, component standards, writing guidelines, and asset references from user-provided material into a Spacefast team's design system.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "spacefast/moderate-show-and-tell",
+      "plugin": "spacefast",
+      "name": "moderate-show-and-tell",
+      "description": "Review Show & Tell submissions as an authorized moderator. Edit, approve, decline, or unlist entries.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "spacefast/setup",
+      "plugin": "spacefast",
+      "name": "setup",
+      "description": "Check the Spacefast connection and continue the user's task. Ask one short question when they have not said what they want to do.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "spacefast/share-space",
+      "plugin": "spacefast",
+      "name": "share-space",
+      "description": "Change who can access a Spacefast Space or path. Use to make it public, keep it private, invite specific people, or create or revoke a share link. Publishing content is a separate task.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "spacefast/show-and-tell",
+      "plugin": "spacefast",
+      "name": "show-and-tell",
+      "description": "Submit a public Space to Show & Tell, read feedback, withdraw an entry, or browse approved work.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "spacefast/spacefast",
+      "plugin": "spacefast",
+      "name": "spacefast",
+      "description": "Publish an existing website, app, report, or other artifact to Spacefast and verify its live link. Also use to read or manage team Memories and inspect team Skills. For changes to an existing Space's content or design, use edit-space.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "spacefast/update-design",
+      "plugin": "spacefast",
+      "name": "update-design",
+      "description": "Bring a named existing Spacefast Space or linked project into alignment with the team's current saved design system. Update affected source and assets, verify the result, and follow the request's deployment intent.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "spacefast/verify-design-system",
+      "plugin": "spacefast",
+      "name": "verify-design-system",
+      "description": "Check a Spacefast source build or preview against its saved team design system, including visual and editorial results. Report deviations and fix them when the task includes corrections.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "tiiny-host/tiiny-host",
+      "plugin": "tiiny-host",
+      "name": "tiiny-host",
+      "description": "Publish files or pages made in the conversation as live websites on Tiiny Host, and manage the user's existing Tiiny Host sites. Use when the user asks to publish, host, deploy or share something on the web, or to list, update or delete their Tiiny Host sites.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "unity/using-unity",
+      "plugin": "unity",
+      "name": "using-unity",
+      "description": "Index of Unity's full library of skills and guides, with every skill's description and file. Make sure to use this skill for any Unity game development task, from gameplay, graphics and UI to multiplayer, live services, monetization, user acquisition, builds and performance, including advice questions, before writing code or answering.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/access-protected-vercel-deployment",
+      "plugin": "vercel-plugin",
+      "name": "access-protected-vercel-deployment",
+      "description": "Access and test Vercel deployments protected by Vercel Authentication, SSO, or Deployment Protection. Use when curl, agent-browser, Playwright, or another automated request reaches a Vercel login or protection page; when a protected preview or production URL returns 401 or 403; when TRUSTED_SOURCES_ENVIRONMENT_MISMATCH appears; or when choosing between `vercel curl` and the `x-vercel-trusted-oidc-idp-token` header.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/ai-gateway",
+      "plugin": "vercel-plugin",
+      "name": "ai-gateway",
+      "description": "Vercel AI Gateway guidance for setup, model discovery, authentication, routing, fallbacks, virtual models, evaluation models, BYOK, budgets, spend reporting, observability, compatible APIs, and coding-agent configuration. Use when adding AI Gateway to an app, migrating provider calls, choosing models or providers, centralizing model configuration, evaluating application state, debugging gateway requests, or running `vercel ai-gateway` commands.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/ai-sdk",
+      "plugin": "vercel-plugin",
+      "name": "ai-sdk",
+      "description": "",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/auth",
+      "plugin": "vercel-plugin",
+      "name": "auth",
+      "description": "Authentication integration guidance — Clerk (native Vercel Marketplace), Better Auth, Descope, and Auth0 setup for Next.js applications, plus Sign in with Vercel, Vercel Passport, and Vercel KMS. Covers server config, route handlers, proxy.ts auth patterns, sign-in/sign-up flows, and Marketplace provisioning. Use when implementing user authentication, sessions, protected routes, or protecting deployments.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/bootstrap",
+      "plugin": "vercel-plugin",
+      "name": "bootstrap",
+      "description": "Project bootstrapping orchestrator for repos that depend on Vercel-linked resources (databases, auth, and managed integrations). Use when setting up or repairing a repository so linking, environment provisioning, env pulls, and first-run db/dev commands happen in the correct safe order.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/botid",
+      "plugin": "vercel-plugin",
+      "name": "botid",
+      "description": "Protect specific routes and server actions from bots in code with Vercel BotID (`botid` npm package). Use when installing BotID, calling `initBotId()` or `checkBotId()`, mounting `<BotIdClient />`, gating signup, login, checkout or AI inference endpoints, allowing verified bots such as ChatGPT agents through, enabling Deep Analysis, or debugging a route that always reports a bot. For site-wide bot rules (Bot Protection, AI Bots, custom rules on bot name or category), use the `vercel-firewall` skill.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/build-agents",
+      "plugin": "vercel-plugin",
+      "name": "build-agents",
+      "description": "Default guidance for building AI agents. Use for generic requests to build, create, scaffold, design, architect, or implement an AI agent, agent app, tool-calling agent, durable agent, multi-agent system, or scheduled agent.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/cdn-caching",
+      "plugin": "vercel-plugin",
+      "name": "cdn-caching",
+      "description": "Debug Vercel CDN caching — cache hit rate, stale content, revalidation behavior, ISR + PPR, per-request cache reasons (cacheReason) and PPR state (ppr_state), and costs.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/chat-sdk",
+      "plugin": "vercel-plugin",
+      "name": "chat-sdk",
+      "description": "Vercel Chat SDK expert guidance. Use when building multi-platform chat bots — Slack, Telegram, Microsoft Teams, Discord, Google Chat, GitHub, Linear — with a single codebase. Covers the Chat class, adapters, threads, messages, cards, modals, streaming, state management, and webhook setup.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/client-side-security",
+      "plugin": "vercel-plugin",
+      "name": "client-side-security",
+      "description": "Protect what runs in your users' browsers on Vercel with a Content-Security-Policy header and Page Integrity script monitoring. Use when adding or debugging a CSP, choosing where to set it (Next.js proxy.ts or next.config.js, vercel.json, Project Routes), allowing Vercel Toolbar under CSP, monitoring third-party scripts or tag managers, or meeting PCI DSS script requirements. For WAF rules and rate limits use `vercel-firewall`; for bots use `botid`.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/create-a-backend",
+      "plugin": "vercel-plugin",
+      "name": "create-a-backend",
+      "description": "Backend architecture guidance. Use when planning, building, or migrating an API or backend; choosing between Functions, Services, containers, Daemons, Workflow, Queues, and Marketplace databases; or selecting a supported backend framework or runtime.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/custom-metrics",
+      "plugin": "vercel-plugin",
+      "name": "custom-metrics",
+      "description": "Emit and query Vercel Custom Metrics. Use proactively whenever you write or change server code that runs as a Vercel Function (route handlers, API routes, server actions, webhooks, scheduled jobs, queue consumers, AI or external API calls) to record outcomes and latency with metric() from @vercel/functions, even when the user did not ask for metrics. Also use when choosing metric names and attributes or querying emitted values with vc metrics.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/daemons",
+      "plugin": "vercel-plugin",
+      "name": "daemons",
+      "description": "Vercel Daemons guidance — long-running background workers built from a Dockerfile and declared under the `daemons` key in vercel.json. Use when running queue consumers, Celery/Sidekiq/BullMQ workers, workflow workers, or job runners next to an app on Vercel; configuring daemon instances per region, memory, or command; handling SIGTERM; or choosing between Daemons, Functions, Queues, and Workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/deployments-cicd",
+      "plugin": "vercel-plugin",
+      "name": "deployments-cicd",
+      "description": "Vercel deployment and CI/CD expert guidance. Use when deploying, promoting, rolling back, inspecting deployments, building with --prebuilt, or configuring CI workflow files for Vercel.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/domains",
+      "plugin": "vercel-plugin",
+      "name": "domains",
+      "description": "Search, register, connect, transfer, and renew domain names on Vercel using the CLI or Domains Registrar API. Use for domain availability and pricing, custom domains, DNS records, nameservers, ownership verification, and domain orders.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/env-vars",
+      "plugin": "vercel-plugin",
+      "name": "env-vars",
+      "description": "Vercel environment variable expert guidance. Use when working with .env files, vercel env commands, Secret or Config variable types, OIDC tokens, or managing environment-specific configuration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/eve",
+      "plugin": "vercel-plugin",
+      "name": "eve",
+      "description": "eve framework guidance for durable AI agents and agent-powered applications. Use when creating, editing, or debugging an eve project, when the user explicitly asks for eve, or when the build-agents skill has selected eve as the default framework. Covers eve's filesystem-first runtime, durable sessions, tools, skills, connections, channels, sandboxes, subagents, schedules, evals, frontend clients, and Agent Runs observability. Do not use for incidental agent mentions, generic agent-building prompts, or established non-eve stacks unless the user asks for comparison or migration.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/flags-sdk",
+      "plugin": "vercel-plugin",
+      "name": "flags-sdk",
+      "description": "Implement feature flags in Next.js or SvelteKit code with the Flags SDK (`flags` npm package). Use when installing or configuring the SDK, declaring flags with `flag()`, reading a connected same-team project's flags through Project Connections (`createVercelAdapter({ projectId })`), wiring a provider adapter (`@flags-sdk/vercel`, Statsig, LaunchDarkly, PostHog, GrowthBook, Global Config, OpenFeature, and others), using `identify`, `dedupe`, or `evaluate`, keeping pages static with precompute, setting up Flags Explorer, or encrypting flag values. For planning a flag, Vercel Flags rollouts and experiments, the `vercel flags` CLI, or other frameworks, use the `vercel-flags` skill.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/is-agentic",
+      "plugin": "vercel-plugin",
+      "name": "is-agentic",
+      "description": "Score how ready a website, domain, or public MCP endpoint is for AI agents using Is Agentic, and read or act on the resulting report. Use when asked to check a site's agent readiness, get its Is Agentic score, fetch a scored report as JSON, or fix the issues that lower a site's score.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/knowledge-update",
+      "plugin": "vercel-plugin",
+      "name": "knowledge-update",
+      "description": "Corrects outdated LLM knowledge about the Vercel platform and introduces new products. Injected at session start.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/marketplace",
+      "plugin": "vercel-plugin",
+      "name": "marketplace",
+      "description": "Vercel Marketplace expert guidance — discovering, installing, and managing third-party integrations via the `vercel integration` CLI. Use when building any app that needs an external capability without a dedicated skill — commerce (stores, storefronts, selling products), payments (checkout, subscriptions, billing), observability/monitoring, messaging/email, search, or CMS — or when discovering, installing, or managing integrations.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/microfrontends",
+      "plugin": "vercel-plugin",
+      "name": "microfrontends",
+      "description": "Guide for building, configuring, and deploying microfrontends on Vercel. Use this skill when the user mentions microfrontends, multi-zones, splitting an app across teams, independent deployments, cross-app routing, incremental migration, composing multiple frontends under one domain, microfrontends.json, @vercel/microfrontends, the microfrontends local proxy, or path-based routing between Vercel projects. Also use when the user asks about shared layouts across projects, navigation between microfrontends, fallback environments, asset prefixes, or feature flag controlled routing.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/offload-to-sandbox",
+      "plugin": "vercel-plugin",
+      "name": "offload-to-sandbox",
+      "description": "Offload heavy builds, full test suites and parallel experiments from the local machine to Vercel Sandboxes with the `vercel sandbox` CLI. Use when a local machine is overloaded or shared by several agents, when a test suite should be sharded, or when many tasks should run side by side without consuming local CPU, memory or disk.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/queues",
+      "plugin": "vercel-plugin",
+      "name": "queues",
+      "description": "Vercel Queues guidance — durable topics with at-least-once delivery, independent consumer groups, retries, delays, and idempotency keys via @vercel/queue (JS) or vercel-queue (Python). Use when deferring background work, buffering traffic, fanning out events, or choosing between Queues and Workflows.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/react-best-practices",
+      "plugin": "vercel-plugin",
+      "name": "react-best-practices",
+      "description": "Vercel's React and Next.js performance rules (70 rules in 8 categories ordered by impact - eliminating waterfalls, bundle size, server-side performance, client-side data fetching, re-renders, rendering performance, JavaScript performance, and advanced patterns). Use when writing, reviewing, or refactoring React components, Next.js pages, or data fetching for performance. Not an accessibility or TypeScript style guide.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/routing-middleware",
+      "plugin": "vercel-plugin",
+      "name": "routing-middleware",
+      "description": "Vercel Routing Middleware guidance — request interception before cache, rewrites, redirects, personalization. Works with any framework. Supports Edge, Node.js, Bun, and Python runtimes. Use when intercepting requests at the platform level.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/runtime-cache",
+      "plugin": "vercel-plugin",
+      "name": "runtime-cache",
+      "description": "Vercel Runtime Cache API guidance — ephemeral per-region key-value cache with tag-based invalidation. Shared across Functions, Routing Middleware, and Builds. Use when implementing caching strategies beyond framework-level caching.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/vercel-agent",
+      "plugin": "vercel-plugin",
+      "name": "vercel-agent",
+      "description": "Vercel Agent guidance — dashboard and Slack chat, code review, Security Review, production investigation, approved actions, and product installation. Use when configuring or working with Vercel's AI assistant.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/vercel-cli",
+      "plugin": "vercel-plugin",
+      "name": "vercel-cli",
+      "description": "Vercel CLI expert guidance. Use when deploying, managing environment variables, linking projects, viewing logs, querying metrics, debugging a deployed app on Vercel (errors, 5xx responses, timeouts, slow routes, or a single failing request), managing domains, managing feature flags with vercel flags, reviewing security checks or Security Review vulnerabilities with vercel security, or interacting with the Vercel platform from the command line. Use the vercel-tracing skill instead for `vercel traces` span search, trace inspection, and sampling rules, or for OpenTelemetry setup.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/vercel-connect",
+      "plugin": "vercel-plugin",
+      "name": "vercel-connect",
+      "description": "Vercel Connect expert guidance for securely obtaining scoped credentials for third-party services on behalf of apps or users. Use when wiring up provider API access, OAuth, API-key services, MCP servers, triggers, framework adapters, eve agent connections, or provider tokens for Passport-authenticated users.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/vercel-firewall",
+      "plugin": "vercel-plugin",
+      "name": "vercel-firewall",
+      "description": "Vercel Firewall expert guidance — automatic DDoS mitigation, the Vercel WAF (custom rules, IP blocking, managed rulesets, rate limiting), Attack Mode, system bypass, bot management, and the `vercel firewall` CLI. Use when configuring platform-level security, responding to attacks, or staging firewall rules.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/vercel-flags",
+      "plugin": "vercel-plugin",
+      "name": "vercel-flags",
+      "description": "Feature flags, A/B tests, and gradual rollouts with Vercel Flags, in any app or framework. Use whenever the user is planning, adding, changing, or cleaning up a feature flag, toggle, kill switch, experiment, percentage rollout, or targeting rule, or wants to gate or hide a feature for some users, even before a library or provider is chosen. Covers choosing an integration (Flags SDK, `@vercel/flags-core`, OpenFeature), the Vercel dashboard, the `vercel flags` CLI (create, inspect, set, split, rollout, rules, segments, evaluations, archive, connections), Project Connections, OIDC vs SDK keys, `FLAGS_SECRET`, and Flags Explorer overrides. For `flag()` declarations, adapters, precompute, and the Flags Explorer endpoint in Next.js or SvelteKit code, load the `flags-sdk` skill.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/vercel-functions",
+      "plugin": "vercel-plugin",
+      "name": "vercel-functions",
+      "description": "",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/vercel-sandbox",
+      "plugin": "vercel-plugin",
+      "name": "vercel-sandbox",
+      "description": "Vercel Sandbox guidance — ephemeral Firecracker microVMs for running untrusted code safely. Supports AI agents, code generation, and experimentation. Use when executing user-generated or AI-generated code in isolation, or when streaming a sandbox desktop for graphical applications and computer-use agents.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/vercel-schedules",
+      "plugin": "vercel-plugin",
+      "name": "vercel-schedules",
+      "description": "Vercel Schedules guidance — run a private function, route, or Vercel Queues topic on a cron cadence or once at a set time. Covers static schedules in vercel.json, dynamic per-user schedules with @vercel/schedules, handleSchedule, the vercel schedules CLI, environments, jitter, and migrating from Cron Jobs. Use when adding scheduled or recurring work, one-time reminders, or replacing `crons`.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/vercel-services",
+      "plugin": "vercel-plugin",
+      "name": "vercel-services",
+      "description": "Configure and troubleshoot Vercel Services for multiple frontends and backends in one project. Use when composing a polyglot or multi-service application on one Vercel deployment; defining the `services` key, service-targeted rewrites, or service bindings in `vercel.json`; or running all services with `vercel dev`.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/vercel-storage",
+      "plugin": "vercel-plugin",
+      "name": "vercel-storage",
+      "description": "",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/vercel-tracing",
+      "plugin": "vercel-plugin",
+      "name": "vercel-tracing",
+      "description": "Set up OpenTelemetry instrumentation for Vercel Tracing and query the resulting spans. Use when adding or fixing `@vercel/otel`, wiring a framework's server startup hook (Next.js, SvelteKit, and others), adding custom spans, turning on spans from libraries such as the AI SDK, Flags SDK, or database clients, propagating trace context between services, configuring always-on tracing sampling, searching or inspecting spans with `vercel traces`, or debugging failed or slow server requests.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/verification",
+      "plugin": "vercel-plugin",
+      "name": "verification",
+      "description": "Full-story verification — infers what the user is building, then verifies the complete flow end-to-end: browser → API → data → response. Triggers on dev server start and 'why isn't this working' signals.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "vercel-plugin/workflow",
+      "plugin": "vercel-plugin",
+      "name": "workflow",
+      "description": "",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "wix/wix-app",
+      "plugin": "wix",
+      "name": "wix-app",
+      "description": "Build and review Wix CLI app extensions — dashboard pages, modals, plugins, menu plugins, custom element widgets, Editor React components, site plugins, embedded scripts, context providers, function libraries, lightbox (popup) behavior, page onLoad contexts, backend APIs, backend events, service plugins, data collections, and App Market readiness. Use when building ANY feature or extension for a Wix CLI app or preparing a Wix app for App Market review. Triggers on: add, build, create, implement, help me, dashboard, widget, plugin, backend, API, event, collection, embedded script, service plugin, Editor React component, context provider, function library, onLoad, on page load, checkout, shipping, tax, discount, SPI, CMS, schema, tracking, popup, lightbox, admin panel, menu item, modal, validate, test, verify, register extension, App Market, app review, submission readiness.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "wix/wix-design-system",
+      "plugin": "wix",
+      "name": "wix-design-system",
+      "description": "Wix Design System component reference. Use when building UI with @wix/design-system, choosing components, checking props and examples, or writing tests with component testkits. Triggers on \"what component\", \"how do I make\", \"WDS\", \"show me props\", \"testkit\", \"driver\", or component names like Button, Card, Modal, Box, Text.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "wix/wix-docs",
+      "plugin": "wix",
+      "name": "wix-docs",
+      "description": "Look up the Wix API/SDK documentation to confirm an exact endpoint, HTTP method, request/response shape, field, enum, or error before writing Wix code — never guess a Wix API from memory. A lookup is a short flow: find the right page, then read it. Two ways: (1) plain `curl` (zero dependencies) — find a page by **semantic search** (`POST /mcp-docs-search/v1/docs/search`, natural-language `{ search_term, document_type(s) }`, incl. the SKILLS recipe corpus for multi-step workflows) **or by browsing** a docs portal as a menu — a structured, typed, counted browse of the REST, SDK, CLI, Build Apps, and Headless portals (`POST /mcp-docs-search/v1/docs/menu/browse`), or the `.md` menu tree from the `llms.txt` root for any surface — then read the page by appending `.md` to its URL; (2) the Wix MCP doc tools when present. Triggers: look up a Wix API, find the Wix endpoint/method, confirm a Wix request body or field, verify a Wix API shape, explore Wix docs, which Wix API do I call, read a Wix method schema.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "wix/wix-headless-kit",
+      "plugin": "wix",
+      "name": "wix-headless-kit",
+      "description": "Builds new Wix sites or puts the user's own site online, with or without a Wix account. The pages are code in any web technology, and Wix runs the backend. Adds working business features from ready-made Wix code: a store, bookings, a blog, members and more. Use when the user wants a site on Wix or wants their site online, or asks for Wix Headless. Managing an existing site's products, bookings or other data belongs to wix-manage.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "wix/wix-manage",
+      "plugin": "wix",
+      "name": "wix-manage",
+      "description": "REST recipes to configure and manage a Wix site's business solutions — stores, bookings, donations, payments, CMS, and more — and to publish HTML, CSS and JavaScript files as a live Wix site, with or without a Wix account. Open the matching recipe for the exact endpoint, method, and payload before calling — never guess a Wix API, never write Wix dashboard URL from memory. Routes to: automations, stores, bookings, donations, get-paid, CMS, contacts, forms, media, app-installation, custom-apps, pricing-plans, restaurants, ricos rich-content, sites, studio-workspace, blog, calendar, domains, events, site-properties, ecommerce, marketing, online-programs, google-ads, google-business-profile, analytics, accessibility, seo, dashboard-navigation.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "wix/wix-readme",
+      "plugin": "wix",
+      "name": "wix-readme",
+      "description": "What the Wix plugin holds and how to work with Wix through it: the flow the Wix MCP README returns, an index of the plugin's skills with what each does, and the Wix MCP tools with what each does. Use when the plugin was just installed or when the user asks what the Wix plugin can do or which skill or tool fits a task.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "wix/wix-studio-two",
+      "plugin": "wix",
+      "name": "wix-studio-two",
+      "description": "Create a Wix Studio Two site, including a new site the user calls Wix Studio, Studio Two or Studio 2, or build on an existing one by chat, with no local setup - its pages, sections, text, images, colors or layout - or import, copy or move a Studio Two site or another project's pages into a new or existing one. The site's code is exported to a remote machine, edited and previewed there, and saved to Wix when the user asks. Not for existing sites built in the Wix Editor or Studio 1, not for headless sites, which belong to wix-headless-kit, and not for products, bookings, blog posts or other business data, which belong to wix-manage, and not for publishing HTML files or a static build the user already has, which belongs to wix-headless-kit. Never publishes.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "wordpress/edit-wordpress-block-content",
+      "plugin": "wordpress",
+      "name": "edit-wordpress-block-content",
+      "description": "Create and edit serialized WordPress block content for posts, pages, patterns, templates, and template parts. Use when a task creates, edits, or transforms content containing WordPress block markup.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "wordpress/manage-wordpress-com-sites",
+      "plugin": "wordpress",
+      "name": "manage-wordpress-com-sites",
+      "description": "Discover, provision, and administer WordPress.com and Jetpack-connected sites. Use when listing sites, creating a new site, checking traffic statistics, updating site settings, managing plugins or users, or configuring domains and DNS.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    },
+    {
+      "id": "wordpress/publish-wordpress-content",
+      "plugin": "wordpress",
+      "name": "publish-wordpress-content",
+      "description": "Draft, edit, schedule, and manage posts, pages, custom post types, media, comments, taxonomies, templates, and navigation on WordPress.com sites. Use when creating or updating site content or site structure.",
+      "source": "plugin",
+      "status": "catalog",
+      "category": "web-mobile"
+    }
+  ]
+}

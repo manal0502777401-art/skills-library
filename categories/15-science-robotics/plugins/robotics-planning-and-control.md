@@ -1,0 +1,31 @@
+# 📦 `robotics-planning-and-control`
+
+- **التصنيف:** 🔬 [العلوم والأبحاث الحيوية والروبوتات والتعليم](../README.md) (`Science, Biotech, Robotics & EdTech`)
+- **عدد المهارات:** 13
+- **الحالة:** 📦 متاحة بالكتالوج
+
+[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+
+## قائمة المهارات
+
+| المهارة | الحالة | الوصف |
+| :--- | :---: | :--- |
+| **`charuco-calibration`** | 📦 إضافة | Calibrates robot workcells (intrinsics, eye-in-hand and world extrinsics, table plane, latency, and joint offsets) from one printed ChArUco sheet. Use only when the user asks for ChArUco or printed-board robot/camera calibration. Don't use for boardless workspace-calibration, quick tabletop probing before manipulation, or non-robot cameras. |
+| **`fr3-duo-control`** | 📦 إضافة | Franka Duo robot only (Franka Research 3 / FR3 Duo dual-arm cell with Robotiq 2F-85 grippers, ZED Mini and RealSense D405 cameras). Brings up, calibrates, homes, and controls it via pylibfranka on hardware or in MuJoCo sim. Use only when the user names Franka Duo, FR3 Duo, or fr3_duo. |
+| **`i2rt-yam-bringup`** | 📦 إضافة | Checks and installs the I2RT YAM SDK (i2rt), configures Linux socketcan or macOS/Windows gs_usb CAN bringup for I2RT YAM robot arms, and provides a wave smoke test (wave.py). Use only before bringing up or programming a physical or simulated I2RT YAM robot arm, or when asked to run a wave gesture on an I2RT YAM robot. Don't use for non-YAM CAN bus debugging (e.g. automotive OBD-II or industrial PLC CAN networks) or non-robotics tasks. |
+| **`i2rt-yam-ik`** | 📦 إضافة | Solves 6-DOF inverse kinematics for the I2RT YAM and YAM Pro robot arm using Mink + DAQP on combined YAM + gripper MJCF. Use only when computing joint targets or local Cartesian moves on an I2RT YAM or YAM Pro robot arm. Don't use for non-YAM inverse kinematics, general quadratic programming (QP) solvers, or non-robotics tasks. |
+| **`iteration`** | 📦 إضافة | Staged execution and video-based debugging workflow for physical or MuJoCo simulated robots: splitting a robot manipulation task into stages, testing each stage with one script, reviewing rollout videos, and verifying physical completion after release and settle. Use only when writing code that makes a physical or simulated robot act and move. Don't use for non-robotics software engineering, UI/WebGL testing, or general scripting. |
+| **`motion-planning`** | 📦 إضافة | Plans collision-free 6-DoF grasped-object paths, coupled robot arm+object joint trajectories, and Cartesian contact strokes for manipulation arms (SO-101, I2RT YAM, ALOHA, or MuJoCo robots) with stereo triangulation, clearance diagnostics, and camera overlay checks. Use when planning robot arm trajectories near tabletop obstacles, containers, doors, or apertures. Don't use for eye-in-hand servoing (use visual-servoing) or non-robot pathfinding. |
+| **`pick-and-place`** | 📦 إضافة | Cross-embodiment robotic pick-and-place guide and gripper/wrist helpers for grasping, moving, rotating, stacking, binning, or placing objects in simulation or on hardware. Use when authoring or debugging robotic manipulation tasks. Don't use for pure robot bring-up, non-manipulation navigation, or non-robotics tasks. |
+| **`rgb-object-localization`** | 📦 إضافة | Localizes metric 3D object coordinates and principal orientation axes of manipulation targets for robot arms (SO-101, I2RT YAM, ALOHA, or MuJoCo tabletop scenes) from RGB-only workspace cameras using gemini-4-hydrogen (or VLM + segmentation fallback), plane projection, or two-view stereo. Use when localizing graspable objects for a robot arm without a depth sensor. Don't use for non-robotics computer vision, CCTV, or AR apps. |
+| **`robot-repl`** | 📦 إضافة | Persistent live Python REPL daemon for perceive-nudge robot control, live camera snaps, and safe park-before-close teardown. Use by default when driving physical or simulated robots (interactive or pre-script probing). Don't use for non-robotics REPLs, general servers, or pure offline code. |
+| **`so101-bringup`** | 📦 إضافة | Guides physical SO-101 6-DOF robot arm bring-up (LeRobot and MuJoCo Playground compatible) from environment setup through Hello World wave: environment check with lightweight Feetech SDK fallback (Stage 0), arm discovery and STS3215 joint calibration (Stage 1), optional camera discovery (Stage 2), and Hello World wave smoke test (Stage 3). Use only when setting up, calibrating, checking, or operating a physical SO-101 robot arm. Don't use for non-SO-101 webcam, CNC, or 3D printer tasks. |
+| **`visual-servoing`** | 📦 إضافة | Aligns an eye-in-hand physical or simulated robot arm end-effector (SO-101, I2RT YAM, or MuJoCo robot grippers) and grasp orientation to sub-millimeter precision using robot IBVS (analytical hover-plane ray alignment or CPU OpenCV feature-matching IBVS). Use only for closed-loop eye-in-hand robot gripper visual servoing before grasping or manipulation. Don't use for non-robot microscope, telescope/PTZ, AR glasses, or homography tasks. |
+| **`workspace-calibration`** | 📦 إضافة | Lazy cross-session robot workspace calibration (.robot_calibration.json) and tested helpers for surface-height probing, wrist hand-eye checks or local Jacobians, camera staleness, and on-demand interactive 3D fixed-camera PnP. Use when calibrating, verifying, or reusing spatial, camera, surface-height, or gripper calibration for robotic manipulation. Don't use for non-robot camera calibration or non-robotics tasks. |
+| **`xlerobot-bringup`** | 📦 إضافة | Guides physical XLeRobot (dual SO-101 arms, optional 2-DOF pan/tilt head, and optional mobile wheel base) bring-up: Feetech SDK check, dual-bus Left/Right and module discovery, 3-step calibration, optional camera discovery and wrist-camera matching, and safe dual-arm/head/wheel smoke testing. Use only when setting up, calibrating, checking, or bringing up a physical XLeRobot. Don't use for single-arm SO-101 only (use so101-bringup) or non-XLeRobot tasks. |
+
+## طريقة الاستعانة بها في المحادثة
+
+```text
+أريد الاستعانة بمهارات إضافة robotics-planning-and-control ضمن تصنيف العلوم والأبحاث الحيوية والروبوتات والتعليم لمساعدتي في: [اكتب وصف مهمتك هنا]
+```

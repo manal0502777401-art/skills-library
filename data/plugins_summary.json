@@ -1,0 +1,2418 @@
+[
+  {
+    "plugin": "adspirer-analytics",
+    "category_id": "data-db",
+    "category_ar": "البيانات وقواعد البيانات والتحليلات",
+    "category_folder": "categories/05-data-db",
+    "skill_count": 14,
+    "active_count": 0,
+    "skills": [
+      "adspirer-analytics-attribution",
+      "adspirer-analytics-competitor-research",
+      "adspirer-analytics-conversion-tracking",
+      "adspirer-analytics-cross-channel",
+      "adspirer-analytics-performance-review",
+      "adspirer-analytics-platform-reports",
+      "adspirer-analytics-product-help",
+      "adspirer-analytics-setup",
+      "adspirer-analytics-status",
+      "adspirer-analytics-strategy",
+      "adspirer-analytics-tools",
+      "adspirer-analytics-tracking-audit",
+      "adspirer-analytics-wasted-spend",
+      "adspirer-analytics-web-analytics"
+    ]
+  },
+  {
+    "plugin": "aiven",
+    "category_id": "data-db",
+    "category_ar": "البيانات وقواعد البيانات والتحليلات",
+    "category_folder": "categories/05-data-db",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "aiven-getting-started"
+    ]
+  },
+  {
+    "plugin": "algolia-docsearch",
+    "category_id": "swe-dev",
+    "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
+    "category_folder": "categories/02-swe-dev",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "algolia-docsearch-mcp"
+    ]
+  },
+  {
+    "plugin": "alize",
+    "category_id": "legal-compliance",
+    "category_ar": "القانون والامتثال والأبحاث القضائية",
+    "category_folder": "categories/14-legal-compliance",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "alize-legal-research"
+    ]
+  },
+  {
+    "plugin": "android-cli-plugin",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 3,
+    "active_count": 0,
+    "skills": [
+      "android-cli",
+      "android-device-hub",
+      "compose-preview"
+    ]
+  },
+  {
+    "plugin": "antigravity-apps",
+    "category_id": "core-agy",
+    "category_ar": "المهارات الأساسية وتخصيص Antigravity",
+    "category_folder": "categories/01-core-agy",
+    "skill_count": 2,
+    "active_count": 0,
+    "skills": [
+      "deploy-app",
+      "manage-project"
+    ]
+  },
+  {
+    "plugin": "arize-skills",
+    "category_id": "observability",
+    "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
+    "category_folder": "categories/06-observability",
+    "skill_count": 18,
+    "active_count": 0,
+    "skills": [
+      "arize-admin",
+      "arize-ai-provider-integration",
+      "arize-annotation",
+      "arize-compliance-audit",
+      "arize-dataset",
+      "arize-evaluator",
+      "arize-experiment",
+      "arize-instrumentation",
+      "arize-instrumentation-health",
+      "arize-link",
+      "arize-migrate-braintrust",
+      "arize-migrate-langfuse",
+      "arize-migrate-langsmith",
+      "arize-phoenix-migration",
+      "arize-prompt-optimization",
+      "arize-prompts",
+      "arize-span-routing",
+      "arize-trace"
+    ]
+  },
+  {
+    "plugin": "atlassian-twg-cli",
+    "category_id": "project-mgmt",
+    "category_ar": "إدارة المشاريع والتعاون والفعاليات",
+    "category_folder": "categories/11-project-mgmt",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "twg-setup"
+    ]
+  },
+  {
+    "plugin": "auth0",
+    "category_id": "security-iam",
+    "category_ar": "الأمن السيبراني والهوية والصلاحيات",
+    "category_folder": "categories/07-security-iam",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "auth0"
+    ]
+  },
+  {
+    "plugin": "base44",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 3,
+    "active_count": 0,
+    "skills": [
+      "base44-cli",
+      "base44-sdk",
+      "base44-troubleshooter"
+    ]
+  },
+  {
+    "plugin": "betterstack",
+    "category_id": "observability",
+    "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
+    "category_folder": "categories/06-observability",
+    "skill_count": 16,
+    "active_count": 0,
+    "skills": [
+      "chart-alerts",
+      "chart-generation",
+      "chart-styling",
+      "collector-queries",
+      "connect-betterstack",
+      "dashboard-builder",
+      "dashboard-layout",
+      "errors-query",
+      "grafana-import",
+      "health-check",
+      "investigate-incident",
+      "logs-query",
+      "map-hierarchy-charts",
+      "metrics-query",
+      "spans-query",
+      "uptime-monitors"
+    ]
+  },
+  {
+    "plugin": "bird",
+    "category_id": "automation-comms",
+    "category_ar": "الأتمتة والرسائل وخدمة العملاء",
+    "category_folder": "categories/12-automation-comms",
+    "skill_count": 2,
+    "active_count": 0,
+    "skills": [
+      "bird-cli",
+      "email-audit"
+    ]
+  },
+  {
+    "plugin": "boardwise",
+    "category_id": "legal-compliance",
+    "category_ar": "القانون والامتثال والأبحاث القضائية",
+    "category_folder": "categories/14-legal-compliance",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "boardwise-matter-navigator"
+    ]
+  },
+  {
+    "plugin": "browse",
+    "category_id": "ai-research",
+    "category_ar": "الذكاء الاصطناعي والبحث الذكي",
+    "category_folder": "categories/08-ai-research",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "browse"
+    ]
+  },
+  {
+    "plugin": "builtin",
+    "category_id": "core-agy",
+    "category_ar": "المهارات الأساسية وتخصيص Antigravity",
+    "category_folder": "categories/01-core-agy",
+    "skill_count": 7,
+    "active_count": 6,
+    "skills": [
+      "agy-customizations",
+      "antigravity-guide",
+      "env-setup",
+      "generative_ui",
+      "migrate-workflows",
+      "web-app-development",
+      "run-workflow"
+    ]
+  },
+  {
+    "plugin": "cad",
+    "category_id": "design-media",
+    "category_ar": "التصميم والوسائط والفيديو والـ 3D",
+    "category_folder": "categories/09-design-media",
+    "skill_count": 8,
+    "active_count": 0,
+    "skills": [
+      "cad-ecad",
+      "cad-mcad",
+      "cad-simulation",
+      "gemcad-cots",
+      "gemcad-integrations",
+      "gemcad-opensource",
+      "gemcad-plm",
+      "gemcad-spice-power"
+    ]
+  },
+  {
+    "plugin": "canva",
+    "category_id": "design-media",
+    "category_ar": "التصميم والوسائط والفيديو والـ 3D",
+    "category_folder": "categories/09-design-media",
+    "skill_count": 15,
+    "active_count": 0,
+    "skills": [
+      "canva-agent-guide",
+      "canva-autofill",
+      "canva-brand-check",
+      "canva-bulk-create",
+      "canva-cli",
+      "canva-create-flyer",
+      "canva-design-feedback",
+      "canva-edit-design",
+      "canva-implement-feedback",
+      "canva-instagram-post",
+      "canva-product-ad",
+      "canva-resize-for-social-media",
+      "canva-social-media-campaign",
+      "canva-template-autofill-setup",
+      "canva-thumbnail-maker"
+    ]
+  },
+  {
+    "plugin": "chemistry",
+    "category_id": "science-robotics",
+    "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "category_folder": "categories/15-science-robotics",
+    "skill_count": 14,
+    "active_count": 0,
+    "skills": [
+      "chembl-database",
+      "cheminformatics-cofolding",
+      "cheminformatics-core",
+      "cheminformatics-doc2mol",
+      "cheminformatics-ml",
+      "cheminformatics-physics",
+      "cheminformatics-reactions",
+      "credentials",
+      "literature-search-openalex",
+      "pubchem-database",
+      "pubmed-database",
+      "rdkit-general",
+      "uv",
+      "workflow-skill-creator"
+    ]
+  },
+  {
+    "plugin": "chrome-devtools-plugin",
+    "category_id": "swe-dev",
+    "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
+    "category_folder": "categories/02-swe-dev",
+    "skill_count": 7,
+    "active_count": 0,
+    "skills": [
+      "a11y-debugging",
+      "chrome-devtools",
+      "cookie-debugging",
+      "debug-optimize-lcp",
+      "inspect-in-devtools",
+      "memory-leak-debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "plugin": "clerk",
+    "category_id": "security-iam",
+    "category_ar": "الأمن السيبراني والهوية والصلاحيات",
+    "category_folder": "categories/07-security-iam",
+    "skill_count": 21,
+    "active_count": 0,
+    "skills": [
+      "clerk",
+      "clerk-android",
+      "clerk-astro-patterns",
+      "clerk-backend-api",
+      "clerk-billing",
+      "clerk-chrome-extension-patterns",
+      "clerk-cli",
+      "clerk-custom-ui",
+      "clerk-expo",
+      "clerk-migrate",
+      "clerk-nextjs-patterns",
+      "clerk-nuxt-patterns",
+      "clerk-orgs",
+      "clerk-react-patterns",
+      "clerk-react-router-patterns",
+      "clerk-setup",
+      "clerk-swift",
+      "clerk-tanstack-patterns",
+      "clerk-testing",
+      "clerk-vue-patterns",
+      "clerk-webhooks"
+    ]
+  },
+  {
+    "plugin": "clickup",
+    "category_id": "project-mgmt",
+    "category_ar": "إدارة المشاريع والتعاون والفعاليات",
+    "category_folder": "categories/11-project-mgmt",
+    "skill_count": 3,
+    "active_count": 0,
+    "skills": [
+      "daily-standup",
+      "repeat-project",
+      "task-decomposition"
+    ]
+  },
+  {
+    "plugin": "cloudflare",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 24,
+    "active_count": 0,
+    "skills": [
+      "agents-sdk",
+      "artifacts",
+      "basin",
+      "cf-cli",
+      "cloudflare",
+      "cloudflare-app-bootstrap",
+      "cloudflare-email-service",
+      "cloudflare-one",
+      "cloudflare-one-migrations",
+      "durable-objects",
+      "flagship",
+      "frameworks-on-cloudflare",
+      "gateway-workers",
+      "k2",
+      "nextjs-on-cloudflare",
+      "sandbox-migrate-to-next",
+      "sandbox-next",
+      "sandbox-stable",
+      "turnstile-spin",
+      "web-perf",
+      "workers-best-practices",
+      "workers-development",
+      "workers-profiling",
+      "wrangler"
+    ]
+  },
+  {
+    "plugin": "coderabbit",
+    "category_id": "swe-dev",
+    "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
+    "category_folder": "categories/02-swe-dev",
+    "skill_count": 5,
+    "active_count": 0,
+    "skills": [
+      "autofix",
+      "code-review",
+      "coderabbit-config",
+      "coderabbit-secure",
+      "coderabbit-setup"
+    ]
+  },
+  {
+    "plugin": "comethru",
+    "category_id": "project-mgmt",
+    "category_ar": "إدارة المشاريع والتعاون والفعاليات",
+    "category_folder": "categories/11-project-mgmt",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "comethru-events"
+    ]
+  },
+  {
+    "plugin": "context7",
+    "category_id": "swe-dev",
+    "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
+    "category_folder": "categories/02-swe-dev",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "context7-mcp"
+    ]
+  },
+  {
+    "plugin": "courtlistener",
+    "category_id": "legal-compliance",
+    "category_ar": "القانون والامتثال والأبحاث القضائية",
+    "category_folder": "categories/14-legal-compliance",
+    "skill_count": 4,
+    "active_count": 0,
+    "skills": [
+      "courtlistener",
+      "courtlistener-docket-research",
+      "courtlistener-judge-research",
+      "courtlistener-verify-citations"
+    ]
+  },
+  {
+    "plugin": "courtroom5",
+    "category_id": "legal-compliance",
+    "category_ar": "القانون والامتثال والأبحاث القضائية",
+    "category_folder": "categories/14-legal-compliance",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "courtroom5-civil-case-guidance"
+    ]
+  },
+  {
+    "plugin": "dak",
+    "category_id": "data-db",
+    "category_ar": "البيانات وقواعد البيانات والتحليلات",
+    "category_folder": "categories/05-data-db",
+    "skill_count": 44,
+    "active_count": 0,
+    "skills": [
+      "accidental-data-loss-prevention",
+      "bigquery-ai-ml",
+      "bigquery-bigframes",
+      "bigquery-data-transfer-service",
+      "bigquery-entity-resolution",
+      "bigquery-graph-author",
+      "bigquery-graph-query",
+      "bigquery-observability",
+      "bigquery-optimization",
+      "bigquery-troubleshooting",
+      "bigtable-basics",
+      "building-data-apps",
+      "cloud-databases-onboarding",
+      "curate-context",
+      "dak-setup",
+      "data-autocleaning",
+      "dataform-bigquery",
+      "dbt-bigquery",
+      "discover-assets",
+      "enforcing-resource-attribution",
+      "federate-lakehouse-catalog",
+      "gcp-composer-troubleshooting",
+      "gcp-data-pipelines",
+      "gcp-dataflow",
+      "gcp-managed-airflow-dag-authoring",
+      "gcp-managed-airflow-migrations",
+      "gcp-managed-airflow-recommendations",
+      "gcp-managed-spark-upgrades",
+      "gcp-pipeline-orchestration",
+      "gcp-pipeline-provisioning",
+      "gcp-spark",
+      "gcp-spark-observability",
+      "gcp-spark-troubleshooting",
+      "gcs-security-assessment",
+      "google-cloud-storage-basics",
+      "google-cloud-storage-bucket-architect",
+      "google-cloud-storage-fuse",
+      "managed-mlflow-cli",
+      "managed-mlflow-notebook",
+      "managing-python-dependencies",
+      "ml-best-practices",
+      "notebook-guidance",
+      "resolving-mcp-region-configs",
+      "schema-mapping"
+    ]
+  },
+  {
+    "plugin": "databricks",
+    "category_id": "data-db",
+    "category_ar": "البيانات وقواعد البيانات والتحليلات",
+    "category_folder": "categories/05-data-db",
+    "skill_count": 37,
+    "active_count": 0,
+    "skills": [
+      "databricks-ai-functions",
+      "databricks-ai-runtime",
+      "databricks-aibi-dashboards",
+      "databricks-app-design",
+      "databricks-apps",
+      "databricks-apps-python",
+      "databricks-core",
+      "databricks-dabs",
+      "databricks-data-discovery",
+      "databricks-dbsql",
+      "databricks-docs",
+      "databricks-execution-compute",
+      "databricks-genie-agents",
+      "databricks-iceberg",
+      "databricks-jobs",
+      "databricks-lakebase",
+      "databricks-lakeflow-connect",
+      "databricks-lakeflow-connect-saas",
+      "databricks-metric-views",
+      "databricks-ml-training",
+      "databricks-mlflow-evaluation",
+      "databricks-mlflow-tracing",
+      "databricks-model-serving",
+      "databricks-pipelines",
+      "databricks-python-sdk",
+      "databricks-sandbox",
+      "databricks-serverless",
+      "databricks-serverless-migration",
+      "databricks-serverless-migration-api",
+      "databricks-setup-local",
+      "databricks-spark-structured-streaming",
+      "databricks-synthetic-data-gen",
+      "databricks-unity-catalog",
+      "databricks-unity-gateway",
+      "databricks-unstructured-pdf-generation",
+      "databricks-vector-search",
+      "databricks-zerobus-ingest"
+    ]
+  },
+  {
+    "plugin": "datadog",
+    "category_id": "observability",
+    "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
+    "category_folder": "categories/06-observability",
+    "skill_count": 5,
+    "active_count": 0,
+    "skills": [
+      "datadog-app",
+      "ddconfig",
+      "ddsetup",
+      "ddtoolsets",
+      "visualizations"
+    ]
+  },
+  {
+    "plugin": "designkit",
+    "category_id": "design-media",
+    "category_ar": "التصميم والوسائط والفيديو والـ 3D",
+    "category_folder": "categories/09-design-media",
+    "skill_count": 7,
+    "active_count": 0,
+    "skills": [
+      "brand-visual-design",
+      "design-revision",
+      "designkit-presentations",
+      "ecommerce-design",
+      "get-started",
+      "social-campaign-design",
+      "video-creation"
+    ]
+  },
+  {
+    "plugin": "directcase-legal-search",
+    "category_id": "legal-compliance",
+    "category_ar": "القانون والامتثال والأبحاث القضائية",
+    "category_folder": "categories/14-legal-compliance",
+    "skill_count": 3,
+    "active_count": 0,
+    "skills": [
+      "citation-check",
+      "legal-memo",
+      "legal-question"
+    ]
+  },
+  {
+    "plugin": "docusign",
+    "category_id": "productivity",
+    "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
+    "category_folder": "categories/10-productivity",
+    "skill_count": 3,
+    "active_count": 0,
+    "skills": [
+      "docusign-build",
+      "docusign-debug",
+      "docusign-test"
+    ]
+  },
+  {
+    "plugin": "dropbox",
+    "category_id": "productivity",
+    "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
+    "category_folder": "categories/10-productivity",
+    "skill_count": 6,
+    "active_count": 0,
+    "skills": [
+      "clean-up-dropbox-content",
+      "collect-files-with-request",
+      "find-dropbox-content",
+      "inspect-dropbox-file",
+      "organize-dropbox-folder",
+      "share-dropbox-content"
+    ]
+  },
+  {
+    "plugin": "dynatrace",
+    "category_id": "observability",
+    "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
+    "category_folder": "categories/06-observability",
+    "skill_count": 38,
+    "active_count": 0,
+    "skills": [
+      "dt-alerting",
+      "dt-app-dashboards",
+      "dt-app-notebooks",
+      "dt-dql-essentials",
+      "dt-js-runtime",
+      "dt-migration",
+      "dt-obs-analytics",
+      "dt-obs-aws",
+      "dt-obs-azure",
+      "dt-obs-compliance-assistant",
+      "dt-obs-ext-monitors",
+      "dt-obs-extensions",
+      "dt-obs-frontends",
+      "dt-obs-gcp",
+      "dt-obs-genai",
+      "dt-obs-hosts",
+      "dt-obs-kubernetes",
+      "dt-obs-log-semantic-mapping",
+      "dt-obs-logs",
+      "dt-obs-network-devices",
+      "dt-obs-network-flows",
+      "dt-obs-predictive-analytics",
+      "dt-obs-problems",
+      "dt-obs-services",
+      "dt-obs-tracing",
+      "dt-platform-costs",
+      "dt-sec-contextualization",
+      "dt-sec-insights",
+      "dt-sec-ioc-hunting",
+      "dt-sec-semantic-mapping",
+      "dt-setup-android",
+      "dt-setup-flutter",
+      "dt-setup-genai",
+      "dt-setup-ios",
+      "dt-setup-oneagent",
+      "dt-setup-openinference-migration",
+      "dt-setup-react-native",
+      "dt-upgrade"
+    ]
+  },
+  {
+    "plugin": "earth-science",
+    "category_id": "science-robotics",
+    "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "category_folder": "categories/15-science-robotics",
+    "skill_count": 9,
+    "active_count": 0,
+    "skills": [
+      "aef-embedding-projector",
+      "aef-false-color-visualizer",
+      "aef-supervised-inference",
+      "aef-vector-sampler",
+      "alphaearth-viewer",
+      "credentials",
+      "ee-install-and-authenticate",
+      "uv",
+      "workflow-skill-creator"
+    ]
+  },
+  {
+    "plugin": "egm",
+    "category_id": "swe-dev",
+    "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
+    "category_folder": "categories/02-swe-dev",
+    "skill_count": 7,
+    "active_count": 0,
+    "skills": [
+      "egm-bootstrap",
+      "egm-brainstorm",
+      "egm-draft",
+      "egm-drift-report",
+      "egm-resolve",
+      "egm-review",
+      "egm-review-loop"
+    ]
+  },
+  {
+    "plugin": "endor-labs-agent-kit",
+    "category_id": "security-iam",
+    "category_ar": "الأمن السيبراني والهوية والصلاحيات",
+    "category_folder": "categories/07-security-iam",
+    "skill_count": 12,
+    "active_count": 0,
+    "skills": [
+      "ai-sast-remediation",
+      "cicd-posture",
+      "configuration-automation",
+      "dependency-reviewer",
+      "endor-agent-kit-setup",
+      "findings-browser",
+      "malware-responder",
+      "oss-upgrade-investigator",
+      "remediation-planning",
+      "sca-remediation",
+      "troubleshooting",
+      "vulnerability-explainer"
+    ]
+  },
+  {
+    "plugin": "expo",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 23,
+    "active_count": 0,
+    "skills": [
+      "eas-app-stores",
+      "eas-hosting",
+      "eas-observe",
+      "eas-simulator",
+      "eas-update",
+      "eas-update-insights",
+      "eas-workflows",
+      "expo-animation",
+      "expo-app-clip",
+      "expo-brownfield",
+      "expo-data-fetching",
+      "expo-design-system",
+      "expo-dev-client",
+      "expo-dom",
+      "expo-examples",
+      "expo-module",
+      "expo-native-ui",
+      "expo-overview",
+      "expo-project-structure",
+      "expo-router",
+      "expo-ui",
+      "expo-upgrade",
+      "expo-web-to-native"
+    ]
+  },
+  {
+    "plugin": "figma",
+    "category_id": "design-media",
+    "category_ar": "التصميم والوسائط والفيديو والـ 3D",
+    "category_folder": "categories/09-design-media",
+    "skill_count": 18,
+    "active_count": 0,
+    "skills": [
+      "figma-3d-transforms",
+      "figma-code-connect",
+      "figma-code-workflows",
+      "figma-create-new-file",
+      "figma-design-to-code",
+      "figma-generate-design",
+      "figma-generate-diagram",
+      "figma-generate-library",
+      "figma-generative-plugins",
+      "figma-implement-motion",
+      "figma-shaders",
+      "figma-spec",
+      "figma-swiftui",
+      "figma-use",
+      "figma-use-figjam",
+      "figma-use-motion",
+      "figma-use-slides",
+      "figma-weave-workflows"
+    ]
+  },
+  {
+    "plugin": "firebase",
+    "category_id": "cloud-devops",
+    "category_ar": "السحابة والبنية التحتية و DevOps",
+    "category_folder": "categories/04-cloud-devops",
+    "skill_count": 13,
+    "active_count": 0,
+    "skills": [
+      "extension-to-functions-codebase",
+      "firebase-ai-logic-basics",
+      "firebase-app-hosting-basics",
+      "firebase-auth-basics",
+      "firebase-basics",
+      "firebase-crashlytics",
+      "firebase-data-connect",
+      "firebase-firestore",
+      "firebase-hosting-basics",
+      "firebase-remote-config-basics",
+      "firebase-security-rules-auditor",
+      "firestore-rules-creation",
+      "xcode-project-setup"
+    ]
+  },
+  {
+    "plugin": "firecrawl",
+    "category_id": "ai-research",
+    "category_ar": "الذكاء الاصطناعي والبحث الذكي",
+    "category_folder": "categories/08-ai-research",
+    "skill_count": 2,
+    "active_count": 0,
+    "skills": [
+      "firecrawl",
+      "firecrawl-deep-research"
+    ]
+  },
+  {
+    "plugin": "flutter",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 25,
+    "active_count": 0,
+    "skills": [
+      "dart-add-unit-test",
+      "dart-build-cli-app",
+      "dart-collect-coverage",
+      "dart-fix-runtime-errors",
+      "dart-generate-test-mocks",
+      "dart-migrate-to-checks-package",
+      "dart-resolve-package-conflicts",
+      "dart-run-static-analysis",
+      "dart-setup-ffi-assets",
+      "dart-use-doc-examples",
+      "dart-use-ffigen",
+      "dart-use-path-package",
+      "dart-use-pattern-matching",
+      "dart-use-primary-constructors",
+      "dart-write-documentation",
+      "flutter-add-integration-test",
+      "flutter-add-widget-preview",
+      "flutter-add-widget-test",
+      "flutter-apply-architecture-best-practices",
+      "flutter-build-responsive-layout",
+      "flutter-fix-layout-issues",
+      "flutter-implement-json-serialization",
+      "flutter-setup-declarative-routing",
+      "flutter-setup-localization",
+      "flutter-use-http-package"
+    ]
+  },
+  {
+    "plugin": "forge-agent-lens",
+    "category_id": "core-agy",
+    "category_ar": "المهارات الأساسية وتخصيص Antigravity",
+    "category_folder": "categories/01-core-agy",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "agent-lens-setup"
+    ]
+  },
+  {
+    "plugin": "gc-ai",
+    "category_id": "legal-compliance",
+    "category_ar": "القانون والامتثال والأبحاث القضائية",
+    "category_folder": "categories/14-legal-compliance",
+    "skill_count": 4,
+    "active_count": 0,
+    "skills": [
+      "analyze-vault",
+      "ask",
+      "organize-matter",
+      "review-document"
+    ]
+  },
+  {
+    "plugin": "gcalendar",
+    "category_id": "productivity",
+    "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
+    "category_folder": "categories/10-productivity",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "gcalendar"
+    ]
+  },
+  {
+    "plugin": "gdocs",
+    "category_id": "productivity",
+    "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
+    "category_folder": "categories/10-productivity",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "gdocs"
+    ]
+  },
+  {
+    "plugin": "gdrive",
+    "category_id": "productivity",
+    "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
+    "category_folder": "categories/10-productivity",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "gdrive"
+    ]
+  },
+  {
+    "plugin": "gemini-api",
+    "category_id": "ai-research",
+    "category_ar": "الذكاء الاصطناعي والبحث الذكي",
+    "category_folder": "categories/08-ai-research",
+    "skill_count": 5,
+    "active_count": 0,
+    "skills": [
+      "gemini-api-cli",
+      "gemini-api-dev",
+      "gemini-live-api-dev",
+      "gemini-omni-flash-api",
+      "genie-4-live-world"
+    ]
+  },
+  {
+    "plugin": "genomics",
+    "category_id": "science-robotics",
+    "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "category_folder": "categories/15-science-robotics",
+    "skill_count": 18,
+    "active_count": 0,
+    "skills": [
+      "alphagenome-atlas-website-links",
+      "alphagenome-model",
+      "alphagenome-variant-impact-score",
+      "clinvar-database",
+      "credentials",
+      "dbsnp-database",
+      "embl-ebi-ols",
+      "encode-ccres-database",
+      "ensembl-database",
+      "gnomad-database",
+      "gtex-database",
+      "jaspar-database",
+      "opentargets-database",
+      "quickgo-database",
+      "ucsc-conservation-and-tfbs",
+      "unibind-database",
+      "uv",
+      "workflow-skill-creator"
+    ]
+  },
+  {
+    "plugin": "github",
+    "category_id": "swe-dev",
+    "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
+    "category_folder": "categories/02-swe-dev",
+    "skill_count": 1,
+    "active_count": 1,
+    "skills": [
+      "github"
+    ]
+  },
+  {
+    "plugin": "gmail",
+    "category_id": "productivity",
+    "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
+    "category_folder": "categories/10-productivity",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "gmail"
+    ]
+  },
+  {
+    "plugin": "google-antigravity-sdk",
+    "category_id": "core-agy",
+    "category_ar": "المهارات الأساسية وتخصيص Antigravity",
+    "category_folder": "categories/01-core-agy",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "google-antigravity-sdk"
+    ]
+  },
+  {
+    "plugin": "google-cloud-agy-remote-beta",
+    "category_id": "cloud-devops",
+    "category_ar": "السحابة والبنية التحتية و DevOps",
+    "category_folder": "categories/04-cloud-devops",
+    "skill_count": 17,
+    "active_count": 0,
+    "skills": [
+      "add-billing",
+      "build-application",
+      "canonical-location",
+      "cloud-run-deploy",
+      "finding-google-skills",
+      "firebase-integration",
+      "firebase-rules-deploy",
+      "firebase-score-rules",
+      "firebase-sql",
+      "firebase-write-rules",
+      "gcloud",
+      "get-project",
+      "google-cloud-onboarding",
+      "google-cloud-recipe-auth",
+      "google-maps-platform",
+      "starter-tier-state",
+      "workspace-integration"
+    ]
+  },
+  {
+    "plugin": "google-cloud-developer",
+    "category_id": "cloud-devops",
+    "category_ar": "السحابة والبنية التحتية و DevOps",
+    "category_folder": "categories/04-cloud-devops",
+    "skill_count": 5,
+    "active_count": 0,
+    "skills": [
+      "finding-google-skills",
+      "gcloud",
+      "google-cloud-recipe-auth",
+      "google-cloud-recipe-onboarding",
+      "retrieving-developer-knowledge"
+    ]
+  },
+  {
+    "plugin": "google-developer-knowledge",
+    "category_id": "swe-dev",
+    "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
+    "category_folder": "categories/02-swe-dev",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "retrieving-developer-knowledge"
+    ]
+  },
+  {
+    "plugin": "google_maps_platform",
+    "category_id": "cloud-devops",
+    "category_ar": "السحابة والبنية التحتية و DevOps",
+    "category_folder": "categories/04-cloud-devops",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "google-maps-platform"
+    ]
+  },
+  {
+    "plugin": "grafana-cloud-mcp",
+    "category_id": "observability",
+    "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
+    "category_folder": "categories/06-observability",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "grafana-cloud-mcp-tools"
+    ]
+  },
+  {
+    "plugin": "gsheets",
+    "category_id": "productivity",
+    "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
+    "category_folder": "categories/10-productivity",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "gsheets"
+    ]
+  },
+  {
+    "plugin": "gslides",
+    "category_id": "productivity",
+    "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
+    "category_folder": "categories/10-productivity",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "gslides"
+    ]
+  },
+  {
+    "plugin": "harness-antigravity",
+    "category_id": "cloud-devops",
+    "category_ar": "السحابة والبنية التحتية و DevOps",
+    "category_folder": "categories/04-cloud-devops",
+    "skill_count": 71,
+    "active_count": 0,
+    "skills": [
+      "ai-operations",
+      "analyze-costs",
+      "approve-exempt",
+      "audit-report",
+      "chaos-dr-test",
+      "chaos-experiment",
+      "choose-metric",
+      "cleanup-feature-flags",
+      "configure-agent-pr-attestation",
+      "configure-container-scan",
+      "configure-dast-scan",
+      "configure-repo-scan",
+      "configure-secret-scan",
+      "create-agent",
+      "create-agent-template",
+      "create-connector",
+      "create-environment",
+      "create-experiment",
+      "create-feature-flag",
+      "create-infrastructure",
+      "create-metric",
+      "create-pipeline",
+      "create-pipeline-v1",
+      "create-policy",
+      "create-sbom",
+      "create-secret",
+      "create-service",
+      "create-template",
+      "create-trigger",
+      "dbops-changeset",
+      "debug-pipeline",
+      "deployment-readiness",
+      "discover-feature-flags",
+      "dora-metrics",
+      "enforce-sbom",
+      "enforce-slsa",
+      "exempt-vuln",
+      "explain-flag",
+      "feature-flag-onboarding",
+      "fme-pipeline",
+      "generate-slsa",
+      "gitops-status",
+      "incident-response",
+      "instrument-feature-flag",
+      "instrument-metric",
+      "manage-artifacts",
+      "manage-cde",
+      "manage-delegates",
+      "manage-experiments",
+      "manage-flag-lifecycle",
+      "manage-freeze-windows",
+      "manage-iacm",
+      "manage-idp",
+      "manage-pull-requests",
+      "manage-roles",
+      "manage-segments",
+      "manage-slos",
+      "manage-supply-chain",
+      "manage-users",
+      "migrate-pipeline",
+      "optimize-pipeline",
+      "pr-analysis",
+      "review-experiment-results",
+      "run-pipeline",
+      "scorecard-review",
+      "security-report",
+      "sei-analytics",
+      "sign-artifact",
+      "template-usage",
+      "update-flag-targeting",
+      "verify-sign"
+    ]
+  },
+  {
+    "plugin": "human-robot-interaction",
+    "category_id": "science-robotics",
+    "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "category_folder": "categories/15-science-robotics",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "gesture-refinement"
+    ]
+  },
+  {
+    "plugin": "incident-io",
+    "category_id": "observability",
+    "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
+    "category_folder": "categories/06-observability",
+    "skill_count": 11,
+    "active_count": 0,
+    "skills": [
+      "architecture",
+      "architecture-author",
+      "catalog",
+      "doctor",
+      "extensions",
+      "incidents",
+      "on-call",
+      "postmortem",
+      "skill-authoring",
+      "talking-to-the-user",
+      "telemetry"
+    ]
+  },
+  {
+    "plugin": "intercom",
+    "category_id": "automation-comms",
+    "category_ar": "الأتمتة والرسائل وخدمة العملاء",
+    "category_folder": "categories/12-automation-comms",
+    "skill_count": 4,
+    "active_count": 0,
+    "skills": [
+      "customer-360",
+      "install-cli",
+      "install-messenger",
+      "intercom-analysis"
+    ]
+  },
+  {
+    "plugin": "invideo",
+    "category_id": "design-media",
+    "category_ar": "التصميم والوسائط والفيديو والـ 3D",
+    "category_folder": "categories/09-design-media",
+    "skill_count": 11,
+    "active_count": 0,
+    "skills": [
+      "higgsfield-to-invideo",
+      "hyperframes-to-invideo",
+      "invideo",
+      "invideo-generate",
+      "invideo-media",
+      "invideo-pipeline",
+      "invideo-timeline",
+      "magnific-to-invideo",
+      "openedit-to-invideo",
+      "remotion-to-invideo",
+      "runway-to-invideo"
+    ]
+  },
+  {
+    "plugin": "keenable",
+    "category_id": "ai-research",
+    "category_ar": "الذكاء الاصطناعي والبحث الذكي",
+    "category_folder": "categories/08-ai-research",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "keenable-web"
+    ]
+  },
+  {
+    "plugin": "keenable-select",
+    "category_id": "ai-research",
+    "category_ar": "الذكاء الاصطناعي والبحث الذكي",
+    "category_folder": "categories/08-ai-research",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "keenable-select"
+    ]
+  },
+  {
+    "plugin": "kling-ai",
+    "category_id": "design-media",
+    "category_ar": "التصميم والوسائط والفيديو والـ 3D",
+    "category_folder": "categories/09-design-media",
+    "skill_count": 3,
+    "active_count": 0,
+    "skills": [
+      "kling-ai",
+      "kling-ai-generate-image",
+      "kling-ai-generate-video"
+    ]
+  },
+  {
+    "plugin": "learnosity-build-aide",
+    "category_id": "science-robotics",
+    "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "category_folder": "categories/15-science-robotics",
+    "skill_count": 8,
+    "active_count": 0,
+    "skills": [
+      "build-custom-questions-and-features",
+      "content-migration",
+      "customize-assessment-ui-regions",
+      "generate-and-troubleshoot-request-signatures",
+      "golden-path-author-items-reports",
+      "install-and-set-up-the-sdk",
+      "lts-upgrade-paths",
+      "multi-tenancy"
+    ]
+  },
+  {
+    "plugin": "legal-data-hunter",
+    "category_id": "legal-compliance",
+    "category_ar": "القانون والامتثال والأبحاث القضائية",
+    "category_folder": "categories/14-legal-compliance",
+    "skill_count": 6,
+    "active_count": 0,
+    "skills": [
+      "cross-border-comparison",
+      "legal-citations",
+      "legal-research",
+      "legal-risk-assessment",
+      "multi-issue-memo",
+      "resolve-citation"
+    ]
+  },
+  {
+    "plugin": "levels-fyi",
+    "category_id": "business-finance",
+    "category_ar": "الأعمال والمبيعات والمالية والتسويق",
+    "category_folder": "categories/13-business-finance",
+    "skill_count": 6,
+    "active_count": 0,
+    "skills": [
+      "benchmark-my-pay",
+      "compare-offers",
+      "contribute-salary",
+      "evaluate-offer",
+      "get-started",
+      "levels-fyi"
+    ]
+  },
+  {
+    "plugin": "looker",
+    "category_id": "data-db",
+    "category_ar": "البيانات وقواعد البيانات والتحليلات",
+    "category_folder": "categories/05-data-db",
+    "skill_count": 17,
+    "active_count": 0,
+    "skills": [
+      "connecting-looker-to-bigquery",
+      "creating-looker-dashboard",
+      "creating-lookml-model",
+      "exploring-data-for-looker",
+      "looker-mcp-skill",
+      "looker-performance-optimizer",
+      "lookml-access-grants",
+      "lookml-explore",
+      "lookml-fields",
+      "lookml-liquid",
+      "lookml-model",
+      "lookml-modeling-guidelines",
+      "lookml-refinements",
+      "lookml-sets",
+      "lookml-tests",
+      "lookml-view",
+      "setting-up-looker-project"
+    ]
+  },
+  {
+    "plugin": "mass-spectrometry",
+    "category_id": "science-robotics",
+    "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "category_folder": "categories/15-science-robotics",
+    "skill_count": 13,
+    "active_count": 0,
+    "skills": [
+      "adduct-mass",
+      "credentials",
+      "gnps-spectral-search",
+      "magma",
+      "metfrag",
+      "mona-spectral-search",
+      "neutral-loss-lookup",
+      "rdkit-smiles-validation",
+      "sirius",
+      "spectral-coverage",
+      "spectrum-preprocessing",
+      "uv",
+      "workflow-skill-creator"
+    ]
+  },
+  {
+    "plugin": "meshy",
+    "category_id": "design-media",
+    "category_ar": "التصميم والوسائط والفيديو والـ 3D",
+    "category_folder": "categories/09-design-media",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "meshy"
+    ]
+  },
+  {
+    "plugin": "mobbin",
+    "category_id": "design-media",
+    "category_ar": "التصميم والوسائط والفيديو والـ 3D",
+    "category_folder": "categories/09-design-media",
+    "skill_count": 4,
+    "active_count": 0,
+    "skills": [
+      "best-practices",
+      "plain-writing",
+      "redesign-screen",
+      "search"
+    ]
+  },
+  {
+    "plugin": "modern-web-guidance-plugin",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 2,
+    "active_count": 0,
+    "skills": [
+      "chrome-extensions",
+      "modern-web-guidance"
+    ]
+  },
+  {
+    "plugin": "monday",
+    "category_id": "project-mgmt",
+    "category_ar": "إدارة المشاريع والتعاون والفعاليات",
+    "category_folder": "categories/11-project-mgmt",
+    "skill_count": 4,
+    "active_count": 0,
+    "skills": [
+      "docs-collaborator",
+      "forms-builder",
+      "onboard-to-monday",
+      "task-management"
+    ]
+  },
+  {
+    "plugin": "mongodb-atlas",
+    "category_id": "data-db",
+    "category_ar": "البيانات وقواعد البيانات والتحليلات",
+    "category_folder": "categories/05-data-db",
+    "skill_count": 7,
+    "active_count": 0,
+    "skills": [
+      "mongodb-atlas-stream-processing",
+      "mongodb-connection",
+      "mongodb-natural-language-querying",
+      "mongodb-qe-size-estimation",
+      "mongodb-query-optimizer",
+      "mongodb-schema-design",
+      "mongodb-search-and-ai"
+    ]
+  },
+  {
+    "plugin": "mumo",
+    "category_id": "ai-research",
+    "category_ar": "الذكاء الاصطناعي والبحث الذكي",
+    "category_folder": "categories/08-ai-research",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "mumo"
+    ]
+  },
+  {
+    "plugin": "n8n-skills",
+    "category_id": "automation-comms",
+    "category_ar": "الأتمتة والرسائل وخدمة العملاء",
+    "category_folder": "categories/12-automation-comms",
+    "skill_count": 15,
+    "active_count": 0,
+    "skills": [
+      "n8n-agents-official",
+      "n8n-ai-nodes-official",
+      "n8n-binary-and-data-official",
+      "n8n-code-nodes-official",
+      "n8n-credentials-and-security-official",
+      "n8n-data-tables-official",
+      "n8n-debugging-official",
+      "n8n-error-handling-official",
+      "n8n-expressions-official",
+      "n8n-extending-mcp-official",
+      "n8n-loops-official",
+      "n8n-node-configuration-official",
+      "n8n-subworkflows-official",
+      "n8n-workflow-lifecycle-official",
+      "using-n8n-skills-official"
+    ]
+  },
+  {
+    "plugin": "neo4j",
+    "category_id": "data-db",
+    "category_ar": "البيانات وقواعد البيانات والتحليلات",
+    "category_folder": "categories/05-data-db",
+    "skill_count": 30,
+    "active_count": 0,
+    "skills": [
+      "neo4j-agent-memory-skill",
+      "neo4j-aura-agent-skill",
+      "neo4j-aura-graph-analytics-skill",
+      "neo4j-aura-provisioning-skill",
+      "neo4j-cli-tools-skill",
+      "neo4j-cypher-skill",
+      "neo4j-document-import-skill",
+      "neo4j-driver-dotnet-skill",
+      "neo4j-driver-go-skill",
+      "neo4j-driver-java-skill",
+      "neo4j-driver-javascript-skill",
+      "neo4j-driver-python-skill",
+      "neo4j-gds-skill",
+      "neo4j-genai-plugin-skill",
+      "neo4j-getting-started-skill",
+      "neo4j-graphql-skill",
+      "neo4j-graphrag-skill",
+      "neo4j-import-skill",
+      "neo4j-kafka-skill",
+      "neo4j-mcp-skill",
+      "neo4j-migration-skill",
+      "neo4j-modeling-skill",
+      "neo4j-nvl-skill",
+      "neo4j-ontology-skill",
+      "neo4j-query-tuning-skill",
+      "neo4j-security-skill",
+      "neo4j-snowflake-graph-analytics-skill",
+      "neo4j-spark-skill",
+      "neo4j-spring-data-skill",
+      "neo4j-vector-index-skill"
+    ]
+  },
+  {
+    "plugin": "netlify",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 16,
+    "active_count": 0,
+    "skills": [
+      "netlify-access-control",
+      "netlify-agent-runner",
+      "netlify-ai-gateway",
+      "netlify-blobs",
+      "netlify-caching",
+      "netlify-config",
+      "netlify-database",
+      "netlify-deploy",
+      "netlify-edge-functions",
+      "netlify-forms",
+      "netlify-frameworks",
+      "netlify-functions",
+      "netlify-identity",
+      "netlify-image-cdn",
+      "netlify-mcp-servers",
+      "netlify-server"
+    ]
+  },
+  {
+    "plugin": "notion",
+    "category_id": "productivity",
+    "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
+    "category_folder": "categories/10-productivity",
+    "skill_count": 12,
+    "active_count": 0,
+    "skills": [
+      "notion-build-my-engineering-wiki",
+      "notion-create-my-team-handbook",
+      "notion-database-designer",
+      "notion-knowledge-capture",
+      "notion-meeting-prep",
+      "notion-organize-my-semester",
+      "notion-plan-marketing-campaigns",
+      "notion-research-documentation",
+      "notion-set-up-my-project",
+      "notion-setup",
+      "notion-spec-to-implementation",
+      "notion-weekly-project-digest"
+    ]
+  },
+  {
+    "plugin": "obsidian",
+    "category_id": "productivity",
+    "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
+    "category_folder": "categories/10-productivity",
+    "skill_count": 7,
+    "active_count": 0,
+    "skills": [
+      "defuddle",
+      "json-canvas",
+      "knap",
+      "obsidian-bases",
+      "obsidian-cli",
+      "obsidian-headless",
+      "obsidian-markdown"
+    ]
+  },
+  {
+    "plugin": "pandadoc",
+    "category_id": "productivity",
+    "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
+    "category_folder": "categories/10-productivity",
+    "skill_count": 12,
+    "active_count": 0,
+    "skills": [
+      "pandadoc-approval-send",
+      "pandadoc-contract-register",
+      "pandadoc-docs",
+      "pandadoc-engagement-tracker",
+      "pandadoc-followup-list",
+      "pandadoc-invoice-handoff",
+      "pandadoc-nda-fast-send",
+      "pandadoc-onboarding-agreement",
+      "pandadoc-quote-builder",
+      "pandadoc-renewal-radar",
+      "pandadoc-signing-velocity",
+      "pandadoc-transcript-proposal"
+    ]
+  },
+  {
+    "plugin": "ping-identity-pingone",
+    "category_id": "security-iam",
+    "category_ar": "الأمن السيبراني والهوية والصلاحيات",
+    "category_folder": "categories/07-security-iam",
+    "skill_count": 4,
+    "active_count": 0,
+    "skills": [
+      "davinci-flow-design",
+      "davinci-flow-engineering",
+      "pingone-app-integration",
+      "pingone-platform-ops"
+    ]
+  },
+  {
+    "plugin": "postman",
+    "category_id": "swe-dev",
+    "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
+    "category_folder": "categories/02-swe-dev",
+    "skill_count": 20,
+    "active_count": 0,
+    "skills": [
+      "ai-readiness",
+      "api-discovery",
+      "api-documentation",
+      "api-engineer",
+      "api-mocking",
+      "api-monitoring",
+      "api-simulation",
+      "api-testing",
+      "application-testing",
+      "ci-integration",
+      "cli-install",
+      "collection-schema-v3",
+      "datasets",
+      "flows",
+      "mcp-testing",
+      "performance-testing",
+      "postman-mcp-server",
+      "variables",
+      "webhook-testing",
+      "workspaces"
+    ]
+  },
+  {
+    "plugin": "qodo",
+    "category_id": "swe-dev",
+    "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
+    "category_folder": "categories/02-swe-dev",
+    "skill_count": 5,
+    "active_count": 0,
+    "skills": [
+      "qodo-codebase-wisdom",
+      "qodo-review",
+      "qodo-review-notes",
+      "qodo-review-resolver",
+      "qodo-setup"
+    ]
+  },
+  {
+    "plugin": "railway",
+    "category_id": "cloud-devops",
+    "category_ar": "السحابة والبنية التحتية و DevOps",
+    "category_folder": "categories/04-cloud-devops",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "use-railway"
+    ]
+  },
+  {
+    "plugin": "robotics-hardware-design",
+    "category_id": "science-robotics",
+    "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "category_folder": "categories/15-science-robotics",
+    "skill_count": 2,
+    "active_count": 0,
+    "skills": [
+      "hardware-skill-codesign",
+      "printable-cad-to-mujoco"
+    ]
+  },
+  {
+    "plugin": "robotics-overview",
+    "category_id": "science-robotics",
+    "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "category_folder": "categories/15-science-robotics",
+    "skill_count": 2,
+    "active_count": 0,
+    "skills": [
+      "robotics-overview",
+      "share-example"
+    ]
+  },
+  {
+    "plugin": "robotics-planning-and-control",
+    "category_id": "science-robotics",
+    "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "category_folder": "categories/15-science-robotics",
+    "skill_count": 13,
+    "active_count": 0,
+    "skills": [
+      "charuco-calibration",
+      "fr3-duo-control",
+      "i2rt-yam-bringup",
+      "i2rt-yam-ik",
+      "iteration",
+      "motion-planning",
+      "pick-and-place",
+      "rgb-object-localization",
+      "robot-repl",
+      "so101-bringup",
+      "visual-servoing",
+      "workspace-calibration",
+      "xlerobot-bringup"
+    ]
+  },
+  {
+    "plugin": "robotics-simulation",
+    "category_id": "science-robotics",
+    "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "category_folder": "categories/15-science-robotics",
+    "skill_count": 17,
+    "active_count": 0,
+    "skills": [
+      "blender-creation",
+      "mujoco-accelerated",
+      "mujoco-audit",
+      "mujoco-gui",
+      "mujoco-parity",
+      "mujoco-playground",
+      "mujoco-playground-rl",
+      "mujoco-python",
+      "mujoco-rendering",
+      "mujoco-showcase-shot",
+      "mujoco-spec-editing",
+      "mujoco-studio",
+      "mujoco-studio-sidecar",
+      "sim2real-gauntlet",
+      "sim2real-iteration",
+      "sysid-excitation",
+      "task-studio"
+    ]
+  },
+  {
+    "plugin": "scandit-sdk",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 87,
+    "active_count": 0,
+    "skills": [
+      "barcode-capture-android",
+      "barcode-capture-capacitor",
+      "barcode-capture-cordova",
+      "barcode-capture-flutter",
+      "barcode-capture-ios",
+      "barcode-capture-kmp",
+      "barcode-capture-net-android",
+      "barcode-capture-net-ios",
+      "barcode-capture-net-maui",
+      "barcode-capture-rn",
+      "barcode-capture-web",
+      "barcode-selection-kmp",
+      "data-capture-sdk",
+      "id-bolt",
+      "id-capture-android",
+      "id-capture-capacitor",
+      "id-capture-cordova",
+      "id-capture-flutter",
+      "id-capture-ios",
+      "id-capture-kmp",
+      "id-capture-net-android",
+      "id-capture-net-ios",
+      "id-capture-net-maui",
+      "id-capture-rn",
+      "id-capture-web",
+      "label-capture-android",
+      "label-capture-capacitor",
+      "label-capture-cordova",
+      "label-capture-flutter",
+      "label-capture-ios",
+      "label-capture-kmp",
+      "label-capture-net-android",
+      "label-capture-net-ios",
+      "label-capture-net-maui",
+      "label-capture-rn",
+      "label-capture-web",
+      "matrixscan-ar-android",
+      "matrixscan-ar-annotation-ios",
+      "matrixscan-ar-capacitor",
+      "matrixscan-ar-cordova",
+      "matrixscan-ar-flutter",
+      "matrixscan-ar-highlight-ios",
+      "matrixscan-ar-ios",
+      "matrixscan-ar-kmp",
+      "matrixscan-ar-net-android",
+      "matrixscan-ar-net-ios",
+      "matrixscan-ar-net-maui",
+      "matrixscan-ar-rn",
+      "matrixscan-ar-web",
+      "matrixscan-batch-android",
+      "matrixscan-batch-capacitor",
+      "matrixscan-batch-cordova",
+      "matrixscan-batch-flutter",
+      "matrixscan-batch-ios",
+      "matrixscan-batch-kmp",
+      "matrixscan-batch-net-android",
+      "matrixscan-batch-net-ios",
+      "matrixscan-batch-net-maui",
+      "matrixscan-batch-rn",
+      "matrixscan-batch-web",
+      "matrixscan-count-android",
+      "matrixscan-count-capacitor",
+      "matrixscan-count-cordova",
+      "matrixscan-count-flutter",
+      "matrixscan-count-ios",
+      "matrixscan-count-kmp",
+      "matrixscan-count-net-android",
+      "matrixscan-count-net-ios",
+      "matrixscan-count-net-maui",
+      "matrixscan-count-rn",
+      "matrixscan-find-kmp",
+      "matrixscan-pick-ios",
+      "matrixscan-pick-kmp",
+      "parser-kmp",
+      "scandit-linux-sdk",
+      "scandit-xamarin-to-net-migration",
+      "sparkscan-android",
+      "sparkscan-capacitor",
+      "sparkscan-cordova",
+      "sparkscan-flutter",
+      "sparkscan-ios",
+      "sparkscan-kmp",
+      "sparkscan-net-android",
+      "sparkscan-net-ios",
+      "sparkscan-net-maui",
+      "sparkscan-rn",
+      "sparkscan-web"
+    ]
+  },
+  {
+    "plugin": "science-overview",
+    "category_id": "science-robotics",
+    "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "category_folder": "categories/15-science-robotics",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "science-overview"
+    ]
+  },
+  {
+    "plugin": "scientific-literature",
+    "category_id": "science-robotics",
+    "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "category_folder": "categories/15-science-robotics",
+    "skill_count": 19,
+    "active_count": 0,
+    "skills": [
+      "citation-check-viewer",
+      "citation-checker",
+      "clinical-trials-database",
+      "credentials",
+      "curated-dataset-viewer",
+      "dataset-curator",
+      "literature-search-arxiv",
+      "literature-search-biorxiv",
+      "literature-search-europepmc",
+      "literature-search-openalex",
+      "map-ncbi-taxonomy",
+      "map-uberon",
+      "openfda-database",
+      "paper-finder",
+      "paper-processing",
+      "predictingthepast",
+      "pubmed-database",
+      "uv",
+      "workflow-skill-creator"
+    ]
+  },
+  {
+    "plugin": "scriptivox",
+    "category_id": "productivity",
+    "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
+    "category_folder": "categories/10-productivity",
+    "skill_count": 7,
+    "active_count": 0,
+    "skills": [
+      "interview-analysis",
+      "lecture-notes",
+      "meeting-minutes",
+      "podcast-show-notes",
+      "subtitles",
+      "translated-captions",
+      "upload-from-computer"
+    ]
+  },
+  {
+    "plugin": "semrush",
+    "category_id": "business-finance",
+    "category_ar": "الأعمال والمبيعات والمالية والتسويق",
+    "category_folder": "categories/13-business-finance",
+    "skill_count": 8,
+    "active_count": 0,
+    "skills": [
+      "backlink-audit",
+      "competitor-gap",
+      "content-brief",
+      "internal-link-audit",
+      "keyword-research",
+      "schema-markup",
+      "serp-analysis",
+      "technical-seo-audit"
+    ]
+  },
+  {
+    "plugin": "sentry",
+    "category_id": "observability",
+    "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
+    "category_folder": "categories/06-observability",
+    "skill_count": 8,
+    "active_count": 0,
+    "skills": [
+      "sentry-create-alert",
+      "sentry-debug-issue",
+      "sentry-fix-stack-traces",
+      "sentry-get-started",
+      "sentry-instrument",
+      "sentry-otel-exporter-setup",
+      "sentry-setup-releases",
+      "sentry-snapshots-cocoa"
+    ]
+  },
+  {
+    "plugin": "sinch",
+    "category_id": "automation-comms",
+    "category_ar": "الأتمتة والرسائل وخدمة العملاء",
+    "category_folder": "categories/12-automation-comms",
+    "skill_count": 66,
+    "active_count": 0,
+    "skills": [
+      "sinch-10dlc",
+      "sinch-api-10dlc-brands",
+      "sinch-api-10dlc-campaigns",
+      "sinch-api-batch-send",
+      "sinch-api-batch-status",
+      "sinch-api-contacts-list",
+      "sinch-api-fax-list",
+      "sinch-api-fax-send",
+      "sinch-api-messages-list",
+      "sinch-api-messages-send",
+      "sinch-api-messages-send-card",
+      "sinch-api-messages-send-carousel",
+      "sinch-api-messages-send-choice",
+      "sinch-api-messages-send-location",
+      "sinch-api-messages-send-media",
+      "sinch-api-numbers-lookup",
+      "sinch-api-numbers-search",
+      "sinch-api-provisioning-setup",
+      "sinch-api-senders-list",
+      "sinch-api-sip-trunks",
+      "sinch-api-templates-create",
+      "sinch-api-templates-delete",
+      "sinch-api-templates-list",
+      "sinch-api-verification-check",
+      "sinch-api-verification-start",
+      "sinch-api-voice-callout",
+      "sinch-api-voice-calls",
+      "sinch-api-webhooks-create",
+      "sinch-api-webhooks-delete",
+      "sinch-api-webhooks-list",
+      "sinch-api-webhooks-triggers",
+      "sinch-api-webhooks-update",
+      "sinch-authentication",
+      "sinch-cli",
+      "sinch-config-auth",
+      "sinch-conversation-api",
+      "sinch-elastic-sip-trunking",
+      "sinch-email-mailgun-inspect",
+      "sinch-email-mailgun-optimize",
+      "sinch-email-mailgun-send",
+      "sinch-email-mailgun-validate",
+      "sinch-email-mailjet-send",
+      "sinch-fax-api",
+      "sinch-functions",
+      "sinch-functions-dotnet",
+      "sinch-functions-node",
+      "sinch-help",
+      "sinch-imported-numbers-hosting-orders",
+      "sinch-in-app-calling",
+      "sinch-mailgun",
+      "sinch-mailgun-inspect",
+      "sinch-mailgun-optimize",
+      "sinch-mailgun-validate",
+      "sinch-mms",
+      "sinch-number-lookup-api",
+      "sinch-number-order-api",
+      "sinch-numbers-api",
+      "sinch-porting-api",
+      "sinch-provisioning-api",
+      "sinch-rcs",
+      "sinch-sdks",
+      "sinch-sms",
+      "sinch-verification-api",
+      "sinch-voice-api",
+      "sinch-voice-api-v2",
+      "sinch-whatsapp"
+    ]
+  },
+  {
+    "plugin": "soc",
+    "category_id": "security-iam",
+    "category_ar": "الأمن السيبراني والهوية والصلاحيات",
+    "category_folder": "categories/07-security-iam",
+    "skill_count": 3,
+    "active_count": 0,
+    "skills": [
+      "rule-tuning",
+      "soc-investigate",
+      "triage-cases"
+    ]
+  },
+  {
+    "plugin": "sonarqube",
+    "category_id": "swe-dev",
+    "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
+    "category_folder": "categories/02-swe-dev",
+    "skill_count": 13,
+    "active_count": 0,
+    "skills": [
+      "sonar-analyze",
+      "sonar-coverage",
+      "sonar-dependency-risks",
+      "sonar-duplication",
+      "sonar-fix-issue",
+      "sonar-install-cli",
+      "sonar-integrate",
+      "sonar-list-issues",
+      "sonar-list-projects",
+      "sonar-login",
+      "sonar-onboard",
+      "sonar-quality-gate",
+      "sonar-triage-dependency-risks"
+    ]
+  },
+  {
+    "plugin": "spacefast",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 13,
+    "active_count": 0,
+    "skills": [
+      "apply-design-system",
+      "build-website",
+      "custom-domain",
+      "edit-space",
+      "fix-deployment",
+      "import-design-system",
+      "moderate-show-and-tell",
+      "setup",
+      "share-space",
+      "show-and-tell",
+      "spacefast",
+      "update-design",
+      "verify-design-system"
+    ]
+  },
+  {
+    "plugin": "structural-biology",
+    "category_id": "science-robotics",
+    "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
+    "category_folder": "categories/15-science-robotics",
+    "skill_count": 18,
+    "active_count": 0,
+    "skills": [
+      "alphafold-database-fetch-and-analyze",
+      "alphafold-kinome",
+      "alphafold3",
+      "biomolecular-structure-viewer",
+      "credentials",
+      "foldseek-structural-search",
+      "human-protein-atlas-database",
+      "interpro-database",
+      "ncbi-sequence-fetch",
+      "pdb-database",
+      "protein-sequence-msa",
+      "protein-sequence-similarity-search",
+      "pymol",
+      "reactome-database",
+      "string-database",
+      "uniprot-database",
+      "uv",
+      "workflow-skill-creator"
+    ]
+  },
+  {
+    "plugin": "supabase",
+    "category_id": "data-db",
+    "category_ar": "البيانات وقواعد البيانات والتحليلات",
+    "category_folder": "categories/05-data-db",
+    "skill_count": 2,
+    "active_count": 0,
+    "skills": [
+      "supabase",
+      "supabase-postgres-best-practices"
+    ]
+  },
+  {
+    "plugin": "superpowers",
+    "category_id": "swe-dev",
+    "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
+    "category_folder": "categories/02-swe-dev",
+    "skill_count": 15,
+    "active_count": 0,
+    "skills": [
+      "brainstorming",
+      "diagnosing-superpowers",
+      "dispatching-parallel-agents",
+      "executing-plans",
+      "finishing-a-development-branch",
+      "receiving-code-review",
+      "requesting-code-review",
+      "subagent-driven-development",
+      "systematic-debugging",
+      "test-driven-development",
+      "using-git-worktrees",
+      "using-superpowers",
+      "verification-before-completion",
+      "writing-plans",
+      "writing-skills"
+    ]
+  },
+  {
+    "plugin": "tavily",
+    "category_id": "ai-research",
+    "category_ar": "الذكاء الاصطناعي والبحث الذكي",
+    "category_folder": "categories/08-ai-research",
+    "skill_count": 6,
+    "active_count": 0,
+    "skills": [
+      "tavily-entity",
+      "tavily-list",
+      "tavily-monitor",
+      "tavily-research",
+      "tavily-sdk",
+      "tavily-search"
+    ]
+  },
+  {
+    "plugin": "testmu-ai",
+    "category_id": "swe-dev",
+    "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
+    "category_folder": "categories/02-swe-dev",
+    "skill_count": 2,
+    "active_count": 0,
+    "skills": [
+      "kanecli-skill",
+      "rook-skill"
+    ]
+  },
+  {
+    "plugin": "tiiny-host",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "tiiny-host"
+    ]
+  },
+  {
+    "plugin": "trello",
+    "category_id": "project-mgmt",
+    "category_ar": "إدارة المشاريع والتعاون والفعاليات",
+    "category_folder": "categories/11-project-mgmt",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "trello-use"
+    ]
+  },
+  {
+    "plugin": "tripo-3d",
+    "category_id": "design-media",
+    "category_ar": "التصميم والوسائط والفيديو والـ 3D",
+    "category_folder": "categories/09-design-media",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "tripo-3d"
+    ]
+  },
+  {
+    "plugin": "unity",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "using-unity"
+    ]
+  },
+  {
+    "plugin": "vercel-plugin",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 40,
+    "active_count": 0,
+    "skills": [
+      "access-protected-vercel-deployment",
+      "ai-gateway",
+      "ai-sdk",
+      "auth",
+      "bootstrap",
+      "botid",
+      "build-agents",
+      "cdn-caching",
+      "chat-sdk",
+      "client-side-security",
+      "create-a-backend",
+      "custom-metrics",
+      "daemons",
+      "deployments-cicd",
+      "domains",
+      "env-vars",
+      "eve",
+      "flags-sdk",
+      "is-agentic",
+      "knowledge-update",
+      "marketplace",
+      "microfrontends",
+      "offload-to-sandbox",
+      "queues",
+      "react-best-practices",
+      "routing-middleware",
+      "runtime-cache",
+      "vercel-agent",
+      "vercel-cli",
+      "vercel-connect",
+      "vercel-firewall",
+      "vercel-flags",
+      "vercel-functions",
+      "vercel-sandbox",
+      "vercel-schedules",
+      "vercel-services",
+      "vercel-storage",
+      "vercel-tracing",
+      "verification",
+      "workflow"
+    ]
+  },
+  {
+    "plugin": "virustotal",
+    "category_id": "security-iam",
+    "category_ar": "الأمن السيبراني والهوية والصلاحيات",
+    "category_folder": "categories/07-security-iam",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "threat-intelligence"
+    ]
+  },
+  {
+    "plugin": "whywontai",
+    "category_id": "ai-research",
+    "category_ar": "الذكاء الاصطناعي والبحث الذكي",
+    "category_folder": "categories/08-ai-research",
+    "skill_count": 4,
+    "active_count": 0,
+    "skills": [
+      "agent-directory-listing",
+      "ai-visibility-scan",
+      "check-ai-crawler-access",
+      "whywontai"
+    ]
+  },
+  {
+    "plugin": "wix",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 7,
+    "active_count": 0,
+    "skills": [
+      "wix-app",
+      "wix-design-system",
+      "wix-docs",
+      "wix-headless-kit",
+      "wix-manage",
+      "wix-readme",
+      "wix-studio-two"
+    ]
+  },
+  {
+    "plugin": "wordpress",
+    "category_id": "web-mobile",
+    "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
+    "category_folder": "categories/03-web-mobile",
+    "skill_count": 3,
+    "active_count": 0,
+    "skills": [
+      "edit-wordpress-block-content",
+      "manage-wordpress-com-sites",
+      "publish-wordpress-content"
+    ]
+  },
+  {
+    "plugin": "zapier",
+    "category_id": "automation-comms",
+    "category_ar": "الأتمتة والرسائل وخدمة العملاء",
+    "category_folder": "categories/12-automation-comms",
+    "skill_count": 4,
+    "active_count": 0,
+    "skills": [
+      "zapier-connect",
+      "zapier-detect-workflows",
+      "zapier-quickstart",
+      "zapier-status"
+    ]
+  },
+  {
+    "plugin": "zoho-bigin",
+    "category_id": "business-finance",
+    "category_ar": "الأعمال والمبيعات والمالية والتسويق",
+    "category_folder": "categories/13-business-finance",
+    "skill_count": 4,
+    "active_count": 0,
+    "skills": [
+      "bigin-email",
+      "bigin-help",
+      "bigin-read",
+      "bigin-write"
+    ]
+  },
+  {
+    "plugin": "zoho-crm-plugin",
+    "category_id": "business-finance",
+    "category_ar": "الأعمال والمبيعات والمالية والتسويق",
+    "category_folder": "categories/13-business-finance",
+    "skill_count": 1,
+    "active_count": 0,
+    "skills": [
+      "zoho-crm"
+    ]
+  },
+  {
+    "plugin": "zoho-desk-antigravity",
+    "category_id": "automation-comms",
+    "category_ar": "الأتمتة والرسائل وخدمة العملاء",
+    "category_folder": "categories/12-automation-comms",
+    "skill_count": 3,
+    "active_count": 0,
+    "skills": [
+      "support-specialist",
+      "ticket-prioritization",
+      "zoho-desk-followup-sla"
+    ]
+  },
+  {
+    "plugin": "zoho-projects",
+    "category_id": "project-mgmt",
+    "category_ar": "إدارة المشاريع والتعاون والفعاليات",
+    "category_folder": "categories/11-project-mgmt",
+    "skill_count": 13,
+    "active_count": 0,
+    "skills": [
+      "zoho-projects",
+      "zoho-projects-blueprints",
+      "zoho-projects-custom-modules",
+      "zoho-projects-custom-views",
+      "zoho-projects-issues",
+      "zoho-projects-layouts-fields",
+      "zoho-projects-phases",
+      "zoho-projects-projects",
+      "zoho-projects-tags",
+      "zoho-projects-tasklists",
+      "zoho-projects-tasks",
+      "zoho-projects-timelogs",
+      "zoho-projects-users-groups"
+    ]
+  },
+  {
+    "plugin": "zohobooks-antigravity",
+    "category_id": "business-finance",
+    "category_ar": "الأعمال والمبيعات والمالية والتسويق",
+    "category_folder": "categories/13-business-finance",
+    "skill_count": 17,
+    "active_count": 0,
+    "skills": [
+      "books-account-overview",
+      "books-automation",
+      "books-banking",
+      "books-bills",
+      "books-contacts",
+      "books-credit-notes",
+      "books-currencies",
+      "books-customization",
+      "books-expenses",
+      "books-fixed-assets",
+      "books-invoicing",
+      "books-items-taxes",
+      "books-journals",
+      "books-projects",
+      "books-purchases",
+      "books-sales-orders",
+      "books-vendor-settlements"
+    ]
+  }
+]
