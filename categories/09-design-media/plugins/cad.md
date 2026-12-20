@@ -1,26 +1,26 @@
-# 📦 `cad`
+# 📦 `cad` — التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD
 
-- **التصنيف:** 🎨 [التصميم والوسائط والفيديو والـ 3D](../README.md) (`Design, UI/UX, Video & 3D/CAD`)
-- **عدد المهارات:** 8
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 🎨 [التصميم والوسائط والفيديو والـ 3D](../README.md) (`Design, UI/UX, Video & 3D/CAD`)
+- **عدد المهارات:** 8 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `cad` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=cad)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`cad-ecad`** | 📦 إضافة | Commercial desktop PCB layout, schematics, ECAD-MCAD co-design, DRC/DFM, fabrication exports (STEP, Gerber, ODB++, IPC-2581, BOM), and desktop analog SPICE. Don't use when open-source PCB or SPICE tools are explicitly requested. |
-| **`cad-mcad`** | 📦 إضافة | Commercial desktop and cloud mechanical 3D CAD: parametric parts, assemblies, drawings, sheet metal, CAM, FEA, and PDM workflows. Use for native MCAD files, live desktop sessions, or cloud CAD documents; don't use when open-source CAD is explicitly requested. |
-| **`cad-simulation`** | 📦 إضافة | Enterprise CAE (FEA, CFD, thermal, multiphysics), EM/SI/PI/RF simulation, Touchstone S-parameter/TDR analysis (.s1p/.s2p/.s4p/.s8p), datacenter BIM, and industrial design. Don't use when open-source FEA/SPICE is requested. |
-| **`gemcad-cots`** | 📦 إضافة | Sources COTS 3D STEP/STL models, KiCad footprints, mating specs, and datasheets from built-in maker_cots (servos, motors, bearings, sensors), ISO/DIN/JEDEC fasteners, local KiCad/FreeCAD libraries, official distributor APIs/links, and local STEP/PDF ingest. Don't use for custom CAD modeling. |
-| **`gemcad-integrations`** | 📦 إضافة | Configures and queries external CAD, PLM, BOM, distributor, and SCM REST/GraphQL connectors (`gemcad_service_connectors`) and manages API keys/tokens in the local OS keychain (`gemcad_manage_secrets`). Don't use for local desktop CAD sessions or zero-key COTS lookups (use `gemcad-cots`). |
-| **`gemcad-opensource`** | 📦 إضافة | Open-source CAD, 3D printing, PCB, FEA, SPICE, physics, and 3D rendering (Build123d, CadQuery, FreeCAD, OpenSCAD, KiCad, CalculiX/Gmsh, Ngspice, MuJoCo, Blender Cycles/EEVEE/bpy/blender-mcp, maker_cots; .FCStd, .scad, .kicad_pcb, .cir, .inp, .blend, .fbx, .usd). Use when open-source tools are requested or no Pro suite is available; don't silently replace Pro CAD/ECAD. |
-| **`gemcad-plm`** | 📦 إضافة | Read-only, vault-safe enterprise PLM queries: part/CAD document search, multi-level BOM, where-used, AML/AVL sourcing, ECO status, and neutral STEP/PDF/PVZ downloads. Don't use for vault writes or local CAD edits. |
-| **`gemcad-spice-power`** | 📦 إضافة | Analog SPICE verification (`ngspice_run_simulation`), Buck/Boost/Buck-Boost/LDO power-stage sizing (`gemcad_power_and_spice_calc`), schematic-to-SPICE transcription, and KiCad electrical review (rails, decoupling, ESD/TVS, I2C, ERC/DRC). Don't use for commercial desktop PCB layout. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`cad-ecad`** | إنشاء وبناء التصميم الهندسي CAD عبر cad (ecad). | عند الحاجة إلى إنشاء وبناء التصميم الهندسي CAD | Commercial desktop PCB layout, schematics, ECAD-MCAD co-design, DRC/DFM, fabrication exports (STEP, Gerber, ODB++, IPC-2581, BOM), and deskt... |
+| **`cad-mcad`** | تشغيل وإدارة التصميم الهندسي CAD عبر cad (mcad). | عند الحاجة إلى تشغيل وإدارة التصميم الهندسي CAD | Commercial desktop and cloud mechanical 3D CAD: parametric parts, assemblies, drawings, sheet metal, CAM, FEA, and PDM workflows. Use for na... |
+| **`cad-simulation`** | إنشاء وبناء التصميم الهندسي CAD والمحاكاة والنمذجة عبر cad (simulation). | عند الحاجة إلى إنشاء وبناء التصميم الهندسي CAD والمحاكاة والنمذجة | Enterprise CAE (FEA, CFD, thermal, multiphysics), EM/SI/PI/RF simulation, Touchstone S-parameter/TDR analysis (.s1p/.s2p/.s4p/.s8p), datacen... |
+| **`gemcad-cots`** | تشغيل وإدارة النماذج ثلاثية الأبعاد عبر cad (gemcad cots). | عند الحاجة إلى تشغيل وإدارة النماذج ثلاثية الأبعاد | Sources COTS 3D STEP/STL models, KiCad footprints, mating specs, and datasheets from built-in maker_cots (servos, motors, bearings, sensors)... |
+| **`gemcad-integrations`** | تشغيل وإدارة التصميم الهندسي CAD عبر cad (gemcad integrations). | عند الحاجة إلى تشغيل وإدارة التصميم الهندسي CAD | Configures and queries external CAD, PLM, BOM, distributor, and SCM REST/GraphQL connectors (`gemcad_service_connectors`) and manages API ke... |
+| **`gemcad-opensource`** | تشغيل وإدارة النماذج ثلاثية الأبعاد عبر cad (gemcad opensource). | عند الحاجة إلى تشغيل وإدارة النماذج ثلاثية الأبعاد | Open-source CAD, 3D printing, PCB, FEA, SPICE, physics, and 3D rendering (Build123d, CadQuery, FreeCAD, OpenSCAD, KiCad, CalculiX/Gmsh, Ngsp... |
+| **`gemcad-plm`** | بحث واستخراج التصميم الهندسي CAD عبر cad (gemcad plm). | عند الحاجة إلى بحث واستخراج التصميم الهندسي CAD | Read-only, vault-safe enterprise PLM queries: part/CAD document search, multi-level BOM, where-used, AML/AVL sourcing, ECO status, and neutr... |
+| **`gemcad-spice-power`** | إرشاد ومراجعة «gemcad spice power» ضمن التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD. | عند العمل على gemcad spice power في cad | Analog SPICE verification (`ngspice_run_simulation`), Buck/Boost/Buck-Boost/LDO power-stage sizing (`gemcad_power_and_spice_calc`), schemati... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة cad ضمن تصنيف التصميم والوسائط والفيديو والـ 3D لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة cad (التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD) ضمن قسم التصميم والوسائط والفيديو والـ 3D لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

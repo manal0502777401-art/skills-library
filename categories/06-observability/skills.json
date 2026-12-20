@@ -16,7 +16,15 @@
       "grafana-cloud-mcp",
       "incident-io",
       "sentry"
-    ]
+    ],
+    "folder": "categories/06-observability",
+    "guide_ar": "مراقبة الأنظمة الحية، تتبع الأخطاء والأداء (APM)، مراقبة نماذج الذكاء الاصطناعي، وإدارة الحوادث والإنذارات الفورية عبر Datadog و Dynatrace و Sentry و Grafana.",
+    "when_to_use_ar": [
+      "عند تتبع الأعطال الإنتاجية واستكشاف الأخطاء في الخوادم والتطبيقات عبر Sentry أو Datadog.",
+      "عند بناء لوحات مراقبة وقياسات الأداء والسجلات في Grafana أو Dynatrace أو BetterStack.",
+      "عند إدارة حوادث التشغيل الحرجة (Incident.io) أو تقييم ومراقبة مخرجات الذكاء الاصطناعي (Arize)."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/06-observability"
   },
   "skills": [
     {
@@ -26,7 +34,11 @@
       "description": "Manages Arize users, organizations, spaces, projects, roles, role bindings, resource restrictions, and API keys via the ax CLI. Use for enterprise admin workflows: inviting and offboarding users, onboarding new teams, creating custom roles for SAML/SSO mappings, assigning roles to users, restricting project-level access, and managing service keys for multi-tenant architectures. Covers ax users, ax organizations, ax spaces, ax projects, ax roles, ax role-bindings, and ax api-keys.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر arize (admin).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-ai-provider-integration",
@@ -35,7 +47,11 @@
       "description": "Creates, reads, updates, and deletes Arize AI integrations that store LLM provider credentials used by evaluators and other Arize features. Supports any LLM provider (e.g. OpenAI, Anthropic, Azure OpenAI, AWS Bedrock, Vertex AI, Gemini, NVIDIA NIM, Fireworks AI, Together AI, DeepSeek). Use when the user mentions AI integration, LLM provider credentials, create integration, list integrations, update credentials, delete integration, or connecting an LLM provider to Arize.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إنشاء وبناء الذكاء الاصطناعي والنماذج اللغوية عبر arize (ai provider integration).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-annotation",
@@ -44,7 +60,11 @@
       "description": "Creates and manages annotation configs (categorical, continuous, freeform label schemas) and annotation queues (human review workflows) on Arize. Applies human annotations to project spans via the Python SDK. Use when the user mentions annotation config, annotation queue, label schema, human feedback, bulk annotate spans, update_annotations, labeling queue, annotate record, or human review.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إرشاد ومراجعة قوائم الانتظار Queues عبر arize (annotation).",
+      "use_case_ar": "عند الحاجة إلى إرشاد ومراجعة قوائم الانتظار Queues",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-compliance-audit",
@@ -53,7 +73,11 @@
       "description": "INVOKE THIS SKILL when auditing an AI agent or LLM app for regulatory compliance. Covers EU AI Act, GPAI Code of Practice, GDPR, NIST AI RMF, Colorado AI Act, HIPAA, and ISO 42001. Scans the codebase for compliance gaps, cross-references Arize instrumentation for audit trail coverage, and produces an actionable remediation checklist tailored to the selected frameworks.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق الذكاء الاصطناعي والنماذج اللغوية عبر arize (compliance audit).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-dataset",
@@ -62,7 +86,11 @@
       "description": "Creates, manages, and queries Arize datasets and examples. Covers dataset CRUD, appending examples, exporting data, and file-based dataset creation using the ax CLI. Use when the user needs test data, evaluation examples, or mentions create dataset, list datasets, export dataset, append examples, dataset version, golden dataset, or test set.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إنشاء وبناء الاستعلامات وSQL عبر arize (dataset).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الاستعلامات وSQL",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-evaluator",
@@ -71,7 +99,11 @@
       "description": "Handles LLM-as-judge and code evaluator workflows on Arize including creating/updating evaluators, running evaluations on spans or experiments, managing tasks, trigger-run operations, column mapping, and continuous monitoring. Use when the user mentions create evaluator, LLM judge, code evaluator, hallucination, faithfulness, correctness, relevance, run eval, score spans, score experiment, trigger-run, column mapping, continuous monitoring, or improve evaluator prompt.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إنشاء وبناء الذكاء الاصطناعي والنماذج اللغوية عبر arize (evaluator).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-experiment",
@@ -80,7 +112,11 @@
       "description": "Creates, runs, and analyzes Arize experiments for evaluating and comparing model performance. Covers experiment CRUD, exporting runs, comparing results, and evaluation workflows using the ax CLI. Use when the user mentions create experiment, run experiment, compare models, model performance, evaluate AI, experiment results, benchmark, A/B test models, or measure accuracy.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إنشاء وبناء تحسين الأداء والسرعة عبر arize (experiment).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء تحسين الأداء والسرعة",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-instrumentation",
@@ -89,7 +125,11 @@
       "description": "Adds Arize AX tracing to an LLM application for the first time. Detects the stack, routes to the single matching integration doc, wires auto-instrumentation after user confirmation, and verifies traces land. Use when the user wants to instrument their app, add tracing from scratch, set up LLM observability, integrate OpenTelemetry or openinference, or get started with Arize tracing.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية عبر arize (instrumentation).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-instrumentation-health",
@@ -98,7 +138,11 @@
       "description": "Audits instrumentation health of existing Arize traces. Runs deterministic checks over a bounded span sample (orphaned/uncategorized/duplicate spans, flat structure, blank root I/O, unset status, missing token counts or children) and returns a ranked report. Use when the user asks why traces look empty/flat/broken, wants to verify instrumentation is healthy, find instrumentation issues, or why evals or token/cost dashboards show n/a or zero. To debug app behavior or errors, use arize-trace.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق التتبع والأداء Tracing عبر arize (instrumentation health).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق التتبع والأداء Tracing",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-link",
@@ -107,7 +151,11 @@
       "description": "Generates deep links to the Arize UI for projects, traces, spans, sessions, datasets, experiments, labeling queues, evaluators, and annotation configs. Discovers organization and project IDs with the ax CLI and produces clickable URLs for sharing Arize resources with team members. Use when the user wants to link to or open a project, trace, span, session, dataset, experiment, evaluator, or annotation config in the Arize UI.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تحليل ومراقبة قوائم الانتظار Queues عبر arize (link).",
+      "use_case_ar": "عند الحاجة إلى تحليل ومراقبة قوائم الانتظار Queues",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-migrate-braintrust",
@@ -116,7 +164,11 @@
       "description": "Migrates LLM observability from Braintrust into Arize AX — historical trace import via OTLP (BT output→output.value, span_parents, one AX trace per turn + session.id), datasets, and prompts (latest or versions). Use when migrating from Braintrust to Arize or importing Braintrust logs into AX.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية عبر arize (migrate braintrust).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-migrate-langfuse",
@@ -125,7 +177,11 @@
       "description": "Migrates LLM observability from Langfuse into Arize AX — historical trace import via OTLP (LF output→output.value, sessionId→session.id), datasets, and prompts (latest or versions + labels). Use when migrating from Langfuse to Arize or importing Langfuse observations into AX.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية عبر arize (migrate langfuse).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-migrate-langsmith",
@@ -134,7 +190,11 @@
       "description": "Migrates LLM observability from LangSmith into Arize AX — historical trace import via OTLP (LS outputs→output.value, session/thread→session.id), datasets, and Prompt Hub prompts (latest or versions). Use when migrating from LangSmith to Arize, importing LangSmith runs into AX, or replacing LangSmith with Arize.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية عبر arize (migrate langsmith).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-phoenix-migration",
@@ -143,7 +203,11 @@
       "description": "Migrate existing Phoenix (PX) traces, datasets, experiments, and stored evaluation results into Arize AX and verify the imported records. Use when users ask to move or copy historical Phoenix data to AX; not for adding live instrumentation or exporting AX data alone.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق التتبع والأداء Tracing عبر arize (phoenix migration).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق التتبع والأداء Tracing",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-prompt-optimization",
@@ -152,7 +216,11 @@
       "description": "Optimizes, improves, and debugs LLM prompts using production trace data, evaluations, and annotations. Extracts prompts from spans, gathers performance signal, and runs a data-driven optimization loop using the ax CLI. Use when the user mentions optimize prompt, improve prompt, make AI respond better, improve output quality, prompt engineering, prompt tuning, or system prompt improvement.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تحليل ومراقبة تحسين الأداء والسرعة عبر arize (prompt optimization).",
+      "use_case_ar": "عند الحاجة إلى تحليل ومراقبة تحسين الأداء والسرعة",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-prompts",
@@ -161,7 +229,11 @@
       "description": "INVOKE THIS SKILL for Arize Prompt Hub and `ax prompts` workflows: author or import templates and save (Workflows A–B), label/promote (C), or list/get/edit/delete/duplicate (D). Use when the user mentions ax prompts, Prompt Hub, creating/editing/saving a prompt, `{variable}` placeholders, or production/staging labels. For improving prompt text using traces or eval scores, use arize-prompt-optimization. For running experiments, use arize-experiment.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إنشاء وبناء خطوط المعالجة وسير العمل عبر arize (prompts).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء خطوط المعالجة وسير العمل",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-span-routing",
@@ -170,7 +242,11 @@
       "description": "Use when one Python service must send each agent's, tenant's, team's, or request's spans to its correct Arize space and project using application metadata. Covers dynamic OpenTelemetry routing for custom agent builders and multi-tenant applications, including register_with_routing, set_routing_context, multi-space tracing, and custom span routing.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشغيل وإدارة التتبع والأداء Tracing والتنقل وتوجيه المسارات عبر arize (span routing).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة التتبع والأداء Tracing والتنقل وتوجيه المسارات",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "arize-skills/arize-trace",
@@ -179,7 +255,11 @@
       "description": "Downloads, exports, and inspects existing Arize traces and spans to understand what an LLM app is doing or debug runtime issues. Covers exporting traces by ID, spans by ID, sessions by ID, and root-cause investigation using the ax CLI. Use when the user wants to look at existing trace data, see what their LLM app is doing, export traces, download spans, investigate errors, or analyze behavior regressions.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تحليل ومراقبة التتبع والأداء Tracing عبر arize (trace).",
+      "use_case_ar": "عند الحاجة إلى تحليل ومراقبة التتبع والأداء Tracing",
+      "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
+      "github_file": "categories/06-observability/plugins/arize-skills.md"
     },
     {
       "id": "betterstack/chart-alerts",
@@ -188,7 +268,11 @@
       "description": "Guide for creating and managing Better Stack chart alerts. Load when asked to set up alerting, create alerts on charts, or configure monitoring thresholds.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إنشاء وبناء المقاييس واللوحات والتحليلات والتنبيهات والمراقبة عبر betterstack (chart alerts).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء المقاييس واللوحات والتحليلات والتنبيهات والمراقبة",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/chart-generation",
@@ -197,7 +281,11 @@
       "description": "Complete reference for chart types, units, and settings on Better Stack dashboards. Load right before creating charts - after the queries are built with the query skills.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "بحث واستخراج المقاييس واللوحات والتحليلات عبر betterstack (chart generation).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج المقاييس واللوحات والتحليلات",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/chart-styling",
@@ -206,7 +294,11 @@
       "description": "Better Stack chart styling and advanced settings reference - series colors and order, number chart coloring thresholds, heatmap color categories, gauge bounds, y-axis tuning, custom units, and the per-key settings table with cross-setting gotchas. Load when configuring how a chart looks beyond defaults, or when unsure which settings key applies to a chart type.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشغيل وإدارة المقاييس واللوحات والتحليلات عبر betterstack (chart styling).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة المقاييس واللوحات والتحليلات",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/collector-queries",
@@ -215,7 +307,11 @@
       "description": "Proven metrics queries for Better Stack Collector sources (the source tool's Platform \"Collector\") - per-host node_* metrics, per-container and per-service container_resources_*, requests and errors by destination, TCP health, and the container-level saturation checks that host averages hide. Load after metrics-query when the source platform is Collector, for health checks, resource questions and service dashboards.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "نشر وإطلاق الاستعلامات وSQL عبر betterstack (collector queries).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق الاستعلامات وSQL",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/connect-betterstack",
@@ -224,7 +320,11 @@
       "description": "Connect the Better Stack MCP server and check that it works. Use when the user installs the Better Stack plugin or asks to set it up, when a Better Stack request comes in but no Better Stack tools (such as `incidents`, `monitors`, `query`, `documentation`) are available, or when a Better Stack tool fails with \"unauthorized\", 401 or \"needs authentication\". Tells the user exactly how to connect in the app they are using (ChatGPT, Codex, Cursor, Antigravity, Claude Code, Claude chat and Cowork, Claude Tag in Slack). Once connected, suggests what to set up next from what the account has, such as Claude investigating every new incident or fixing errors on a schedule. Also use when the user asks what Better Stack can do for them.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "أتمتة وربط وكلاء الذكاء الاصطناعي عبر betterstack (connect betterstack).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/dashboard-builder",
@@ -233,7 +333,11 @@
       "description": "Guide for building Better Stack dashboards. Load when asked to create a dashboard or add multiple charts in Better Stack.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إنشاء وبناء المقاييس واللوحات والتحليلات عبر betterstack (dashboard builder).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء المقاييس واللوحات والتحليلات",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/dashboard-layout",
@@ -242,7 +346,11 @@
       "description": "Definitive guide for Better Stack dashboard layout — grid system, layout rules, row templates, planning process, coordinate math, section manipulation. Load when creating or modifying dashboard layouts.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إرشاد ومراجعة المقاييس واللوحات والتحليلات وتخطيط الصفحات والتنسيق عبر betterstack (dashboard layout).",
+      "use_case_ar": "عند الحاجة إلى إرشاد ومراجعة المقاييس واللوحات والتحليلات وتخطيط الصفحات والتنسيق",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/errors-query",
@@ -251,7 +359,11 @@
       "description": "Load BEFORE querying Better Stack exception or error-pattern data with SQL - exception counts, trends, first/last occurrence, affected users, raw stack traces. Contains instructions for querying errors/exceptions.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "بحث واستخراج الاستعلامات وSQL عبر betterstack (errors query).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج الاستعلامات وSQL",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/grafana-import",
@@ -260,7 +372,11 @@
       "description": "Import Grafana dashboards from grafana.com templates. Translates PromQL to ClickHouse. Load when user asks to import, convert, or recreate a Grafana dashboard in Better Stack.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تحويل ومعالجة المقاييس واللوحات والتحليلات عبر betterstack (grafana import).",
+      "use_case_ar": "عند الحاجة إلى تحويل ومعالجة المقاييس واللوحات والتحليلات",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/health-check",
@@ -269,7 +385,11 @@
       "description": "Quick health assessment of servers or services (databases, webservers) from their Better Stack telemetry. Checks metrics, logs, dependencies for anomalies. Use for \"how is Nginx and Redis doing?\" questions, not incident diagnosis.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق قواعد البيانات عبر betterstack (health check).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق قواعد البيانات",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/investigate-incident",
@@ -278,7 +398,11 @@
       "description": "Investigate a Better Stack incident, alert or outage report end to end. Find the incident, check who is on call, drill into the metrics, logs, traces and errors around it, correlate with recent releases, and post a short situation report. Use when someone asks why something is down, slow or erroring, mentions a Better Stack incident, monitor or alert, or when Claude is working as an on-call first responder in an incident channel (for example in Claude Tag).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشخيص وحل مشكلات الحوادث والاستجابة للأعطال عبر betterstack (investigate incident).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات الحوادث والاستجابة للأعطال",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/logs-query",
@@ -287,7 +411,11 @@
       "description": "MUST load BEFORE writing any Better Stack logs or web-events SQL query. Contains required syntax for raw-event queries - without this, queries will fail. Compatible with Explore. Also load when the user asks how raw-event queries look.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "بحث واستخراج الاستعلامات وSQL والسجلات Logs عبر betterstack (logs query).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج الاستعلامات وSQL والسجلات Logs",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/map-hierarchy-charts",
@@ -296,7 +424,11 @@
       "description": "Query shapes and settings for Better Stack map_chart (geographic map) and hierarchy_chart (host map hexagons). MUST load before creating either chart type — on dashboards or in Explore.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "نشر وإطلاق المقاييس واللوحات والتحليلات والخرائط والمواقع عبر betterstack (map hierarchy charts).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق المقاييس واللوحات والتحليلات والخرائط والمواقع",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/metrics-query",
@@ -305,7 +437,11 @@
       "description": "MUST load BEFORE writing any Better Stack metrics SQL query. Better Stack's pre-aggregated metrics dialect (Merge functions, template variables, storage layouts, the ways a query silently blends series) - without it queries fail or return wrong numbers. Also load when the user asks how metrics queries look.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "بحث واستخراج الاستعلامات وSQL والمقاييس واللوحات والتحليلات عبر betterstack (metrics query).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج الاستعلامات وSQL والمقاييس واللوحات والتحليلات",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/spans-query",
@@ -314,7 +450,11 @@
       "description": "MUST load BEFORE writing any Better Stack spans/traces SQL query. Contains required syntax for span queries - without this, queries will fail.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "بحث واستخراج الاستعلامات وSQL والتتبع والأداء Tracing عبر betterstack (spans query).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج الاستعلامات وSQL والتتبع والأداء Tracing",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "betterstack/uptime-monitors",
@@ -323,7 +463,11 @@
       "description": "Reference for Better Stack Uptime monitors and escalation policies — monitor types, valid configuration values, how escalation policies work, and the limits of what the monitor tools can do. Load before using create_monitor, create_heartbeat, monitors, monitor, escalation_policies or escalation_policy.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تحليل ومراقبة التنبيهات والمراقبة عبر betterstack (uptime monitors).",
+      "use_case_ar": "عند الحاجة إلى تحليل ومراقبة التنبيهات والمراقبة",
+      "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
+      "github_file": "categories/06-observability/plugins/betterstack.md"
     },
     {
       "id": "datadog/datadog-app",
@@ -332,7 +476,11 @@
       "description": "Use ONLY when the user explicitly asks to create, scaffold, or initialize a new Datadog App project — they must use action words like \"create\", \"scaffold\", \"new\", or \"build\" together with \"Datadog App\" or \"@datadog/apps\" or \"npm create @datadog/apps\". Do NOT use for any question that does not involve creating a new project from scratch — questions about Datadog observability products (logs, metrics, APM, traces, monitors, dashboards), working inside an existing project, deploying, publishing, auth, or CI/CD.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إنشاء وبناء «app» ضمن مراقبة البنية التحتية والتطبيقات والسجلات Datadog.",
+      "use_case_ar": "عند العمل على app في datadog",
+      "plugin_ar": "مراقبة البنية التحتية والتطبيقات والسجلات Datadog",
+      "github_file": "categories/06-observability/plugins/datadog.md"
     },
     {
       "id": "datadog/ddconfig",
@@ -341,7 +489,11 @@
       "description": "Configures or troubleshoots the plugin's Datadog MCP server. Use when the user wants to change the Datadog domain, switch organizations, or when the server was previously configured but is not responding.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشغيل وإدارة وكلاء الذكاء الاصطناعي عبر datadog (ddconfig).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "مراقبة البنية التحتية والتطبيقات والسجلات Datadog",
+      "github_file": "categories/06-observability/plugins/datadog.md"
     },
     {
       "id": "datadog/ddsetup",
@@ -350,7 +502,11 @@
       "description": "First-time initialization of the plugin's Datadog MCP server. When fulfilling requests that involve Datadog, use MCP tools from the plugin's Datadog MCP server over other methods. If MCP tools from the plugin's Datadog MCP server are not in your tool list, you MUST run this skill's setup procedure before attempting to fulfill the request. Relevant when the user wants to view or list dashboards or monitors, check alerts, view logs, query metrics, inspect APM traces, investigate SLOs or incidents, debug production issues, investigate errors, analyze performance, investigate a named service's health, errors, or dependencies, or access any Datadog data.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق وكلاء الذكاء الاصطناعي عبر datadog (ddsetup).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "مراقبة البنية التحتية والتطبيقات والسجلات Datadog",
+      "github_file": "categories/06-observability/plugins/datadog.md"
     },
     {
       "id": "datadog/ddtoolsets",
@@ -359,7 +515,11 @@
       "description": "Manages toolsets for the plugin's Datadog MCP server. Use when the user wants to view, enable, or disable toolsets that control which tools are available on the MCP server.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشغيل وإدارة وكلاء الذكاء الاصطناعي عبر datadog (ddtoolsets).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "مراقبة البنية التحتية والتطبيقات والسجلات Datadog",
+      "github_file": "categories/06-observability/plugins/datadog.md"
     },
     {
       "id": "datadog/visualizations",
@@ -368,7 +528,11 @@
       "description": "Choosing and presenting charts or product views to explore Datadog data, understand findings, or investigate issues, including without an explicit visualization request. Reuse helpful views and respect text/data-only requests. This is the plugin's local copy of the `datadog/visualizations` server skill; prefer it over fetching the server version.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشخيص وحل مشكلات المقاييس واللوحات والتحليلات عبر datadog (visualizations).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات المقاييس واللوحات والتحليلات",
+      "plugin_ar": "مراقبة البنية التحتية والتطبيقات والسجلات Datadog",
+      "github_file": "categories/06-observability/plugins/datadog.md"
     },
     {
       "id": "dynatrace/dt-alerting",
@@ -377,7 +541,11 @@
       "description": "End-to-end Dynatrace alerting lifecycle — anomaly detector setup and model selection (static threshold, adaptive baseline, seasonal baseline), alert event storage in Grail, problem grouping and denoising by root cause analysis, and workflow-based notification routing (email, Slack, ServiceNow, webhook). Use when configuring alerting, choosing between detector types, querying alert event history, understanding why alerts merged into a problem, or setting up problem-triggered notifications.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص «dt alerting» ضمن المراقبة الذكية وتحليل الأداء والأعطال Dynatrace.",
+      "use_case_ar": "عند العمل على dt alerting في dynatrace",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-app-dashboards",
@@ -386,7 +554,11 @@
       "description": "Work with Dynatrace dashboards - create, modify, query, and analyze dashboard JSON including tiles, layouts, DQL queries, variables, and visualizations.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إنشاء وبناء المقاييس واللوحات والتحليلات عبر dynatrace (dt app dashboards).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء المقاييس واللوحات والتحليلات",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-app-notebooks",
@@ -395,7 +567,11 @@
       "description": "Work with Dynatrace notebooks - create, modify, query, and analyze notebook JSON including sections, DQL queries, and visualizations.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إنشاء وبناء الاستعلامات وSQL عبر dynatrace (dt app notebooks).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الاستعلامات وSQL",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-dql-essentials",
@@ -404,7 +580,11 @@
       "description": "Core DQL syntax, pitfalls, query patterns, and query optimization. Load to write, build, fix, or OPTIMIZE a DQL query — prevents syntax errors and makes queries faster, more efficient, and cheaper (less data scanned = lower query consumption/cost per run). Covers fetch commands, data models, field namespaces, time alignment, entity/smartscape patterns, metric discovery, and performance/cost optimization (filter early, bucket filters, short time ranges, field selection, sampling, cardinality). Trigger: \\\"write/build/fix a DQL query\\\", \\\"DQL syntax\\\", \\\"query logs/spans/metrics\\\", \\\"create a timeseries\\\", \\\"optimize my DQL\\\", \\\"make my query faster/cheaper\\\", \\\"reduce DQL cost/consumption/scanned data\\\", \\\"keep DQL cost under control\\\". Do NOT use to explain an existing query or answer product questions. For MONITORING a tenant's ACTUAL query consumption/billing (how much queries cost, who scanned most, cost trends) use dt-platform-costs — this tunes the query text, not billing data.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشخيص وحل مشكلات الاستعلامات وSQL عبر dynatrace (dt dql essentials).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات الاستعلامات وSQL",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-js-runtime",
@@ -413,7 +593,11 @@
       "description": "Dynatrace server-side JS runtime — function contract, runtime limits, Web APIs, Node.js modules, fetch with credential vault, and the @dynatrace-sdk/* catalog.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "بحث واستخراج العقود والتوقيع الإلكتروني عبر dynatrace (dt js runtime).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج العقود والتوقيع الإلكتروني",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-migration",
@@ -422,7 +606,11 @@
       "description": "Migrate Dynatrace classic and Gen2 entity-based DQL to Smartscape equivalents. Covers three scenarios. (1) mass data queries filtered by classic entity conditions — migrate to direct dimension filters first, Smartscape only as fallback; (2) mass data queries using entity subqueries for filtering — same dimension-first strategy; (3) pure entity list queries — migrate fetch dt.entity.* to smartscapeNodes. Also handles entityName, entityAttr, classicEntitySelector, and classic relationship patterns.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص «dt migration» ضمن المراقبة الذكية وتحليل الأداء والأعطال Dynatrace.",
+      "use_case_ar": "عند العمل على dt migration في dynatrace",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-analytics",
@@ -431,7 +619,11 @@
       "description": "Analyze dashboards and notebooks using Davis analyzers — anomaly detection, novelty scoring, and correlation. Use when the user references a specific Dynatrace dashboard or notebook (by URL, UUID, or name) and asks what it shows, which DQL queries it runs, whether a tile looks off, or wants to find anomalies, score novelty, or correlate its metrics. The trigger is a dashboard or notebook as the data source, not a general DQL question. This skill extracts timeseries queries efficiently without reading the full raw document JSON, then optionally runs Davis analyzers on the extracted metrics. Trigger phrases: \"what's wrong on this dashboard\", \"analyze this notebook\", \"find anomalies\", \"novelty score\", \"correlate metrics\", \"extract DQL from dashboard\", \"dashboard URL\", \"tile\", \"run-analyzer\", \"timeseries extraction\", \"Davis analyzer\".",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "بحث واستخراج المقاييس واللوحات والتحليلات عبر dynatrace (dt obs analytics).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج المقاييس واللوحات والتحليلات",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-aws",
@@ -440,7 +632,11 @@
       "description": "AWS cloud resource monitoring including EC2, RDS, Lambda, ECS/EKS, VPC networking, load balancers, S3, DynamoDB, SQS/SNS, and cost optimization. Use when analyzing AWS infrastructure, resource inventory, security compliance, capacity planning, or cost savings. Trigger: \"show EC2 instances\", \"find RDS databases\", \"VPC resources\", \"AWS cost optimization\", \"Lambda functions\", \"ECS services\", \"security groups\", \"unattached EBS volumes\", \"AWS load balancer topology\", \"publicly accessible databases\", \"AWS dashboards\". Do NOT use for explaining existing queries, product documentation questions, generic host CPU/memory metrics (use dt-obs-hosts), application-level tracing (use dt-obs-tracing), or log analysis (use dt-obs-logs).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "نشر وإطلاق التنبيهات والمراقبة عبر dynatrace (dt obs aws).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق التنبيهات والمراقبة",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-azure",
@@ -449,7 +645,11 @@
       "description": "Azure cloud resources including VMs, VMSS, SQL Database, Storage, AKS, App Service, Functions, VNet networking, load balancers, Event Hubs, Container Apps, and Key Vault. Monitor Azure infrastructure, analyze resource usage, audit security posture, and manage organizational hierarchy across subscriptions and resource groups.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق التخزين السحابي والملفات عبر dynatrace (dt obs azure).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق التخزين السحابي والملفات",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-compliance-assistant",
@@ -458,7 +658,11 @@
       "description": "Monitor and investigate EU DORA compliance posture using Dynatrace Compliance Assistant. Covers compliance score, CIF health, incident lifecycle, and ICT risk inputs (vulnerabilities, security detection findings, misconfigurations). Trigger: \"DORA compliance\", \"Digital Operational Resilience Act\", \"compliance score\", \"compliance snapshot\", \"score tier\", \"Critical or Important Functions\", \"CIF\", \"CIF health\", \"unclassified problems\", \"potential major incident\", \"classified major incident\", \"incident classification under DORA\", \"compliance.incident bizevent\", \"DQL for classified incidents\", \"set up Compliance Assistant\", \"DORA onboarding\". Do NOT use for other compliance frameworks (SOC2, PCI-DSS, HIPAA, ISO 27001), generic Davis problems without DORA or CIF context, generic security findings not scoped to DORA, or score queries without compliance context.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشخيص وحل مشكلات التنبيهات والمراقبة عبر dynatrace (dt obs compliance assistant).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات التنبيهات والمراقبة",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-ext-monitors",
@@ -467,7 +671,11 @@
       "description": "3rd-party test and monitor result ingestion into Dynatrace Grail via the platform events ingest API (platform/ingest/custom/events/). Use when sending external synthetic test outcomes, CI monitor data, or third-party check results to Dynatrace. Covers token scope, full event schema for external_test_run and external_test_step (including dt.security_context, ci.*, trace correlation, and pipeline-added fields), curl and Java DTO examples, and DQL verification. Triggers: \"ingest test results\", \"send monitor results\", \"third party monitor\", \"external test ingestion\", \"send synthetic results to Grail\", \"external test run event schema\". Not for Dynatrace-native Synthetic Monitoring browser/HTTP checks, or RUM (use dt-obs-frontends). For migrating from the deprecated POST /api/v1/synthetic/ext/tests API, load dt-upgrade instead.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق التنبيهات والمراقبة عبر dynatrace (dt obs ext monitors).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق التنبيهات والمراقبة",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-extensions",
@@ -476,7 +684,11 @@
       "description": "Dynatrace extension status checks and troubleshooting. Use when checking extension monitoring configuration status, diagnosing extension errors, or interpreting extension error codes. Trigger: \"extension status\", \"extension not working\", \"extension error\", \"monitoring configuration status\", \"EEC error\", \"extension troubleshooting\", \"DEC error code\", \"extension startup failed\", \"high memory extension\", \"extension verification error\". Do NOT use for explaining existing queries, product documentation questions, or OneAgent/ActiveGate installation issues unrelated to extensions.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "أتمتة وربط «dt obs extensions» ضمن المراقبة الذكية وتحليل الأداء والأعطال Dynatrace.",
+      "use_case_ar": "عند العمل على dt obs extensions في dynatrace",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-frontends",
@@ -485,7 +697,11 @@
       "description": "Real User Monitoring (RUM) on Dynatrace — web and mobile frontends. Core Web Vitals, user sessions, page performance, mobile crashes, frontend errors, and frontend-backend linking. Query via `user.events`, `user.sessions`, and `dt.frontend.*` metrics. Does NOT cover synthetic monitoring (HTTP/browser/network checks) — that's a separate domain.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "بحث واستخراج التنبيهات والمراقبة عبر dynatrace (dt obs frontends).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج التنبيهات والمراقبة",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-gcp",
@@ -494,7 +710,11 @@
       "description": "GCP cloud resources including Compute Engine, GKE, Cloud Run, Pub/Sub, VPC networking, DNS, IAM, Secret Manager, and monitoring. Monitor GCP infrastructure, analyze resource usage, audit security posture, and manage organizational hierarchy across projects and folders.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق النطاقات وإعدادات DNS عبر dynatrace (dt obs gcp).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق النطاقات وإعدادات DNS",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-genai",
@@ -503,7 +723,11 @@
       "description": "Analyze & debug GenAI/LLM apps: token cost & caching by prompt, model & provider; latency/errors; agent & tool loops/failures; conversations; guardrails; evaluations; OpenTelemetry/dt-evals setup.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشخيص وحل مشكلات الذكاء الاصطناعي والنماذج اللغوية عبر dynatrace (dt obs genai).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-hosts",
@@ -512,7 +736,11 @@
       "description": "Host and process metrics including CPU, memory, disk, network, containers, and process-level telemetry. Use when analyzing infra health, resource util, process consumption, or host discovery. Also use when building timeseries queries for host metrics that feed into analytical workflows like anomaly detection, forecasting, or seasonality analysis. Trigger: \"show hosts\", \"CPU usage\", \"memory utilization\", \"disk space\", \"high CPU\", \"top hosts by CPU\", \"top processes by memory\", \"Linux hosts in AWS\", \"what databases are running\", \"infra costs by cost center\", \"process resource consumption\", \"container monitoring\", \"listening ports\", \"CPU forecast\", \"memory anomaly\", \"host seasonality\", \"OneAgent mode\", \"OneAgent version\", \"GCP hosts\". Do NOT use for explaining existing queries, product documentation questions, Kubernetes pod/workload queries (use dt-obs-kubernetes), AWS cloud resource inventory (use dt-obs-aws), or service-level metrics (use dt-obs-services).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "نشر وإطلاق المقاييس واللوحات والتحليلات عبر dynatrace (dt obs hosts).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق المقاييس واللوحات والتحليلات",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-kubernetes",
@@ -521,7 +749,11 @@
       "description": "Kubernetes cluster, pod, node, and workload monitoring. Use when analyzing K8s health, resource optimization, pod failures, OOMKills, scheduling, or security posture. Also use for Kubernetes operational events like pod restarts, OOM events, evictions, and cluster event history. Trigger: \"Kubernetes pods\", \"K8s cluster health\", \"OOMKill\", \"pod restarts\", \"container CPU\", \"namespace resource usage\", \"over-provisioned pods\", \"privileged containers\", \"pod placement\", \"K8s node capacity\", \"running containers by cluster\", \"workload scheduling\", \"pod evictions\", \"K8s labels and annotations\", \"kubernetes events\", \"pod restart events\", \"OOM events\", \"K8s event history\". Do NOT use for explaining existing queries, product documentation questions, AWS-specific resource queries, service-level RED metrics, distributed tracing, or log analysis — use the relevant skill instead.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "أتمتة وربط التنبيهات والمراقبة عبر dynatrace (dt obs kubernetes).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط التنبيهات والمراقبة",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-log-semantic-mapping",
@@ -530,7 +762,11 @@
       "description": "Suggest and validate semantic dictionary (SD) mappings for audit log integrations using raw vendor log payloads or live ingested events. Use when: mapping a vendor audit log feed, authentication logs, user activity logs to the Dynatrace SD; checking required semantic fields; proposing OpenPipeline processor extraction rules based on DQL; running runtime validation (fetches live logs by log.source, then applies static validation).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق السجلات Logs عبر dynatrace (dt obs log semantic mapping).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق السجلات Logs",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-logs",
@@ -539,7 +775,11 @@
       "description": "Log querying, filtering, pattern analysis, and error rate calculation. Use when searching application or infrastructure logs, analyzing error patterns, or correlating log data. Trigger: \"show error logs\", \"search logs for keyword\", \"log error rate\", \"recent errors\", \"logs from last hour\", \"find log entries\", \"top error messages\", \"log patterns\", \"parse JSON logs\", \"logs by process group\", \"log trends over time\", \"log entry counts per minute\". Do NOT use for explaining existing queries, product documentation questions, distributed tracing or span analysis (use dt-obs-tracing).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "بحث واستخراج السجلات Logs عبر dynatrace (dt obs logs).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج السجلات Logs",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-network-devices",
@@ -548,7 +788,11 @@
       "description": "Analyze SNMP-monitored network devices (switches, routers, firewalls, load balancers) in Dynatrace. Three data layers: Smartscape topology (`EXT_NETWORK_DEVICE` / `EXT_NETWORK_INTERFACE` nodes, `belongs_to` and `calls` edges); `com.dynatrace.extension.network_device.*` metrics (CPU, memory, uptime, throughput, saturation, errors); and logs (SNMP traps, syslog, auto-discovery). Use to inventory devices, find down or saturated interfaces, check device CPU/memory/uptime, map topology and neighbors, detect interface errors, and investigate traps and syslog events. Trigger: \"network device\", \"switch\", \"router\", \"firewall\", \"SNMP\", \"interface status\", \"interface down\", \"interface utilization\", \"link saturation\", \"device CPU\", \"device memory\", \"device uptime\", \"device neighbors\", \"LLDP\", \"CDP\", \"SNMP trap\", \"syslog\". Do NOT use for network flow/traffic or top talkers (use dt-obs-network-flows), host NIC throughput (use dt-obs-hosts), or service request/latency (use dt-obs-services).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق «dt obs network devices» ضمن المراقبة الذكية وتحليل الأداء والأعطال Dynatrace.",
+      "use_case_ar": "عند العمل على dt obs network devices في dynatrace",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-network-flows",
@@ -557,7 +801,11 @@
       "description": "Network flow analysis in Dynatrace across three sources: OneAgent flows (host/process/pod-to-peer connections in the `default_network_flows` Grail bucket), NetFlow/IPFIX/sFlow (via an OpenTelemetry Collector), and cloud flow logs (AWS VPC / Transit Gateway; Azure and GCP planned). Use to analyze traffic between entities, find top talkers by bandwidth, map communication dependencies, investigate connection health (resets, timeouts, retransmissions, RTT), and resolve peers to monitored entities. Routes each question to the right source; source-specific DQL lives in the reference files. Trigger: \"network flows\", \"top talkers\", \"traffic between hosts\", \"connection resets\", \"TCP retransmissions\", \"RTT\", \"pod connections\", \"network dependencies\", \"NetFlow\", \"IPFIX\", \"sFlow\", \"VPC flow logs\", \"cloud network traffic\". Do NOT use for host NIC throughput or packet drops (use dt-obs-hosts), service request rate or latency (use dt-obs-services), or synthetic/uptime monitoring (use dt-obs-ext-monitors).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشخيص وحل مشكلات «dt obs network flows» ضمن المراقبة الذكية وتحليل الأداء والأعطال Dynatrace.",
+      "use_case_ar": "عند العمل على dt obs network flows في dynatrace",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-predictive-analytics",
@@ -566,7 +814,11 @@
       "description": "Predictive analytics for Dynatrace — time series forecasting with the timeseries-forecast tool, capacity saturation planning, trend and anomaly detection across hosts, services, and infrastructure.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشغيل وإدارة المقاييس واللوحات والتحليلات عبر dynatrace (dt obs predictive analytics).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة المقاييس واللوحات والتحليلات",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-problems",
@@ -575,7 +827,11 @@
       "description": "DAVIS problem analysis including root cause identification, impact assessment, and correlation with other telemetry. Use when querying or investigating detected problems. Trigger: \"active problems\", \"root cause analysis\", \"problem impact\", \"affected users\", \"list problems\", \"P-12345 details\", \"recurring problems\", \"problem history\", \"problem trending\", \"blast radius\", \"which entity caused the problem\", \"problems affecting Kubernetes\", \"problems by service\". Do NOT use for explaining existing queries, product documentation questions, generic log searching, distributed tracing, or host-level resource monitoring.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "نشر وإطلاق «dt obs problems» ضمن المراقبة الذكية وتحليل الأداء والأعطال Dynatrace.",
+      "use_case_ar": "عند العمل على dt obs problems في dynatrace",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-services",
@@ -584,7 +840,11 @@
       "description": "Service performance monitoring with RED metrics (Rate, Errors, Duration) and runtime-specific telemetry for Java, .NET, Node.js, Python, PHP, and Go. Use when analyzing service health, SLA compliance, or runtime issues. Trigger: \"service response time\", \"error rate\", \"throughput\", \"SLA compliance\", \"service mesh overhead\", \"JVM GC\", \"Java heap\", \"Node.js event loop\", \".NET CLR\", \"Python threads\", \"PHP OPcache\", \"Go goroutines\", \"service performance\", \"p95 latency\", \"request failures\", \"database response time by name\". Do NOT use for explaining existing queries, product documentation questions, infrastructure metrics (use dt-obs-hosts), log analysis (use dt-obs-logs), or distributed tracing workflows (use dt-obs-tracing).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "أتمتة وربط المقاييس واللوحات والتحليلات عبر dynatrace (dt obs services).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط المقاييس واللوحات والتحليلات",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-obs-tracing",
@@ -593,7 +853,11 @@
       "description": "Distributed traces, spans, service dependencies, and request flow analysis. Use when investigating span-level details, failures, performance bottlenecks, or trace correlation. Trigger: \"trace analysis\", \"slow requests\", \"failed spans\", \"service dependencies\", \"distributed trace\", \"span details\", \"HTTP status codes in traces\", \"database query spans\", \"messaging spans\", \"gRPC calls\", \"Lambda cold starts\", \"trace ID lookup\", \"exception analysis\", \"correlate logs and traces\", \"request attributes\". Do NOT use for explaining existing queries, product documentation or configuration questions, service-level RED metrics (use dt-obs-services), log searching (use dt-obs-logs), or problem analysis (use dt-obs-problems).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "بحث واستخراج التتبع والأداء Tracing عبر dynatrace (dt obs tracing).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج التتبع والأداء Tracing",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-platform-costs",
@@ -602,7 +866,11 @@
       "description": "Query and analyze a Dynatrace tenant's ACTUAL billing and usage data with DQL on dt.system.events — DPS consumption breakdown, cost-normalized spend ranking, included volume deduction, chargeback/showback, cost drivers, spending trends, cost investigation, log import cost, metrics ingest optimization, drop/remove a metric or dimension from ingestion, reduce metric cardinality, metric usage, query cost attribution, workflow total cost, entity cost drill-down (RUM, hosts, synthetic, K8s), AI/LLM cost (AI Units, AI Function Standard Calls). Directs licensing/entitlement questions (am I entitled to use X?) to docs (not via DQL). USE ONLY for the tenant's actual consumption. Do NOT use for conceptual 'explain' questions about how DPS billing/pricing works or what units/weights/the rate card mean — see Dynatrace docs. Do NOT use for tuning DQL queries to be faster or cheaper to run (query optimization, reducing scanned data/consumption per run, filter-early best practices) — that belongs to dt-dql-essentials.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "بحث واستخراج فواتير الموردين عبر dynatrace (dt platform costs).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج فواتير الموردين",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-sec-contextualization",
@@ -611,7 +879,11 @@
       "description": "Resolve security signals, IoC matches, or Smartscape nodes to runtime entities, connect findings across entity levels, verify external findings against RVA on the same entity, and measure scan coverage against a Smartscape denominator. Covers identity mapping, RVA id resolution, K8s pod vs. node CVE topology, AI-service vulnerabilities, coverage counts. Trigger: \"map these findings to workloads/hosts\", \"which workload does this image run as\", \"is this scanner finding also detected by RVA on a running workload\", \"which AI services have vulnerabilities\", \"enrich this IoC match\", \"which report mentions this IoC\", \"hosts not covered by scanning\". Queries security.events only for THREAT_REPORT IoC enrichment, coverage numerators, joining supplied findings, RVA verification, and AI-service findings. Do NOT use for broad posture, rankings, or an entity's vulnerabilities (dt-sec-insights), general DQL (dt-dql-essentials), IoC hunting in logs/spans (dt-sec-ioc-hunting), K8s observability (dt-obs-kubernetes).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق الأمن السيبراني والثغرات عبر dynatrace (dt sec contextualization).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الأمن السيبراني والثغرات",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-sec-insights",
@@ -620,7 +892,11 @@
       "description": "Query Dynatrace security.events with DQL: vulnerabilities, threat detections, compliance posture. Covers Dynatrace-native Runtime Vulnerability Analytics (RVA — CVEs, reachability, exploit), Runtime Application Protection (RAP), Automated Detections, Security Posture Management (KSPM/CSPM), Dynatrace vulnerability feed, external tools. Trigger: \"open critical vulnerabilities\", \"vulnerable functions in use and exposed\", \"top vulnerable libraries / K8s workloads\", \"vulnerabilities on this host\", \"CIS/DORA compliance pass rate\", \"SQL injection detections\", \"does Dynatrace know CVE-X / how is it fixed\", \"what is DTV-…\", \"new in the feed\", \"exploited in the wild (KEV)\". Do NOT use for scan coverage, mapping external findings to workloads / entity mapping, or RVA verification of external findings (use dt-sec-contextualization), explaining DQL (dt-dql-essentials), Davis problems (dt-obs-problems), logs (dt-obs-logs), tracing (dt-obs-tracing), service metrics (dt-obs-services), platform audit (dt-platform).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق الاستعلامات وSQL عبر dynatrace (dt sec insights).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الاستعلامات وSQL",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-sec-ioc-hunting",
@@ -629,7 +905,11 @@
       "description": "Hunt threat-intelligence indicators of compromise (IoCs) across Dynatrace logs and spans and produce a 0-100 threat-exposure score. Extracts and normalizes IoCs — IPs, Domains (hostnames included), URLs, Emails, CVEs, File hashes (md5/sha1/sha256), MITRE TTPs — from unstructured reports, advisories, advisory URLs, pasted text, or STIX, then hunts them in fetch logs and fetch spans. Trigger: hunt these IoCs, am I exposed to this threat or ingested reports, check these indicators in my logs and traces, threat exposure report, extract IoCs from this advisory URL, search these hashes/domains/IPs in my environment. Also investigates repeated detections: same source IP across many targets, same rule re-firing on one object. Do NOT use for: generic security.events retrieval (vulnerabilities, detections, compliance, THREAT_REPORT — use dt-sec-insights); general log queries not tied to an IoC hunt (use dt-obs-logs); general span/trace analysis (use dt-obs-tracing); explaining DQL syntax (use dt-dql-essentials).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق السجلات Logs عبر dynatrace (dt sec ioc hunting).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق السجلات Logs",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-sec-semantic-mapping",
@@ -638,7 +918,11 @@
       "description": "Suggest and validate semantic dictionary (SD) mappings for new security integrations using vendor API samples or live events. Use when: mapping a new security vendor data to Dynatrace SD; checking required fields; validating namespaces; highlighting discrepancies vs the semantic dictionary; proposing mapping improvements; running runtime validation against live tenant data.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق الموردين والتسويات عبر dynatrace (dt sec semantic mapping).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الموردين والتسويات",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-setup-android",
@@ -647,7 +931,11 @@
       "description": "Instruments an existing Android project (Kotlin or Java) with the Dynatrace Mobile Agent for basic monitoring. Covers zero-to-first-event setup only: Gradle plugin, agent config, and user privacy opt-in. Do not use for advanced Dynatrace configuration beyond initial instrumentation.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص تطبيقات Android عبر dynatrace (dt setup android).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص تطبيقات Android",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-setup-flutter",
@@ -656,7 +944,11 @@
       "description": "Integrate the Dynatrace Flutter Plugin into a Flutter project — dependency setup, config, SDK bootstrap, navigation tracking, Session Replay, and verification. Trigger: \"add Dynatrace to Flutter\", \"Flutter plugin setup\", \"instrument Flutter app\", \"integrate Dynatrace Flutter\", \"mobile observability Flutter\", \"dynatrace_flutter_plugin\", \"Flutter session replay\", \"dynatrace_flutter_plugin_replay\". Do NOT use for: querying Flutter RUM data (use dt-obs-frontends), non-Flutter mobile setups, or Dynatrace server-side configuration.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص تطبيقات Flutter عبر dynatrace (dt setup flutter).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص تطبيقات Flutter",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-setup-genai",
@@ -665,7 +957,11 @@
       "description": "Framework-independent decision process for instrumenting a GenAI/LLM app (Python or TypeScript, any provider/agent SDK) so it emits OTel GenAI semantic-convention (gen_ai.*) spans queryable in Dynatrace. Four steps: detect, instrument, enrich, validate. Decides which approach a given SDK needs; does not replace the concrete per-framework recipes in dynatrace-oss/dynatrace-ai-agent-instrumentation-examples. Trigger: \"instrument this GenAI app\", \"add tracing to this LLM app\", \"how do I get gen_ai spans into Dynatrace\", \"onboard this agent app to AI Observability\". Do NOT use for analyzing telemetry from an already-instrumented app (use dt-obs-genai) or for languages other than Python/TypeScript.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية عبر dynatrace (dt setup genai).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-setup-ios",
@@ -674,7 +970,11 @@
       "description": "Set up the Dynatrace iOS SDK (OneAgent) in an iOS project using Swift Package Manager. Automates adding the SPM dependency, creating a Dynatrace.plist configuration file, adding the import statement, adding privacy opt-in code, and building the project. Use this skill when the user wants to integrate, install, add, or set up Dynatrace monitoring in their iOS app. Keywords: Dynatrace, iOS, SDK, OneAgent, setup, install, integrate, SPM, Swift Package Manager, Info.plist, DTXApplicationID, DTXBeaconURL, mobile monitoring, RUM.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص حزمة التطوير SDK عبر dynatrace (dt setup ios).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص حزمة التطوير SDK",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-setup-oneagent",
@@ -683,7 +983,11 @@
       "description": "Reference knowledge for installing, uninstalling, or creating-and-installing Dynatrace OneAgent across VM/server, Kubernetes (Operator + DynaKube), AWS Lambda (layer + env vars, plus optional fresh function provisioning), Windows hosts, remote Linux hosts / EC2 instances over SSH, and Azure VMs / VM Scale Sets. Returns documented endpoints, env vars, token scopes, and copy-paste-ready commands. Returns the exact commands to run rather than executing them. Use when the user asks to install or uninstall OneAgent, or asks \"how do I…\", \"what URL/scope/var do I need for…\", or \"explain the OneAgent deployment for X\".",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص «dt setup oneagent» ضمن المراقبة الذكية وتحليل الأداء والأعطال Dynatrace.",
+      "use_case_ar": "عند العمل على dt setup oneagent في dynatrace",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-setup-openinference-migration",
@@ -692,7 +996,11 @@
       "description": "Migrate a GenAI/LLM app off Traceloop/OpenLLMetry onto OpenInference with its OTel gen_ai.* semconv option enabled (`enable_genai_semconv` / `OPENINFERENCE_ENABLE_GENAI_SEMCONV`). Covers detecting the existing Traceloop setup, swapping the instrumentor per SDK, and the ingestion-shape question that decides what's fixable afterward — an app-owned OTel trace exporter vs. instrumentation-only with OneAgent picking up the spans. Flags that the semconv option is additive, not a replacement — legacy llm.*/openinference.* attributes keep emitting alongside gen_ai.* — and covers the resulting cardinality trade-off and removal options (Collector transform vs. OpenPipeline), checking which is actually available first. Trigger: \"migrate off Traceloop\", \"migrate off OpenLLMetry\", \"move to OpenInference\", \"enable OpenInference GenAI semconv\". Do NOT use for a first instrumentation with no existing Traceloop setup, or an OpenInference app that never enables semconv (both dt-setup-genai).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية عبر dynatrace (dt setup openinference migration).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-setup-react-native",
@@ -701,7 +1009,11 @@
       "description": "Integrate the Dynatrace React Native Plugin and Session Replay into a React Native or Expo project — dependency setup, dynatrace.config.js, Babel registration, npx instrumentation, navigation tracking, Session Replay, user privacy options, and verification. Handles both bare React Native and Expo (babel-preset-expo) Babel configuration automatically. Trigger: \"add Dynatrace to React Native\", \"React Native plugin setup\", \"instrument React Native app\", \"integrate Dynatrace RN\", \"mobile observability React Native\", \"react-native-plugin\", \"dynatrace react native\", \"add Dynatrace to Expo\", \"instrument Expo app\", \"Dynatrace Expo setup\", \"React Native session replay\", \"react-native-session-replay\", \"enable session replay in React Native\". Do NOT use for: querying RN RUM data (use dt-obs-frontends), non-React Native mobile setups, or Dynatrace server-side configuration.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص تطبيقات Expo / React Native وتطبيقات React و Next.js عبر dynatrace (dt setup react native).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص تطبيقات Expo / React Native وتطبيقات React و Next.js",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "dynatrace/dt-upgrade",
@@ -710,7 +1022,11 @@
       "description": "Guide users through Dynatrace upgrade from classic/2nd-gen to 3rd-gen. Assess tenant readiness, run tracking queries, identify migration actions for dashboards, entity queries, IAM, management zones, OpenPipeline, service detection, logs, K8s, RUM, synthetic, alerting. Includes cloud integration migration (AWS, Azure, GCP) from classic to new (Smartscape on Grail): connection discovery, metric mapping, and cutover. Keywords: upgrade, migrate, classic, gen3, phase2, phase3, readiness, cloud integration, AWS, Azure, GCP, classic connection, new connection, Smartscape on Grail, fleet management, Site Reliability Guardian (SRG), classic pipeline, log processing pipeline, bizevents pipeline, pipeline upgrade, classic processing rules, ActiveGate, authToken, auth token, DynaKube, dynatrace-operator, classicFullStack, Platform token, enable RUM on Grail, RUM migration, mobile RUM, web RUM, Experience Vitals.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص «dt upgrade» ضمن المراقبة الذكية وتحليل الأداء والأعطال Dynatrace.",
+      "use_case_ar": "عند العمل على dt upgrade في dynatrace",
+      "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
+      "github_file": "categories/06-observability/plugins/dynatrace.md"
     },
     {
       "id": "grafana-cloud-mcp/grafana-cloud-mcp-tools",
@@ -719,7 +1035,11 @@
       "description": "Connect to and use the Grafana Cloud MCP server effectively, including natural-language Grafana Assistant questions and observability investigations. Covers setup, OAuth authorization, read/write access scopes, choosing tools, and best practices for context window management. Use when the user wants to set up Grafana Cloud MCP, ask Grafana Assistant a question, investigate metrics, logs, traces, profiles, dashboards, alerts, or incidents, needs guidance on which tool to use, or wants to understand access scopes.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشخيص وحل مشكلات وكلاء الذكاء الاصطناعي عبر grafana-cloud-mcp (tools).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "لوحات المراقبة والمقاييس والسجلات Grafana Cloud",
+      "github_file": "categories/06-observability/plugins/grafana-cloud-mcp.md"
     },
     {
       "id": "incident-io/architecture",
@@ -728,7 +1048,11 @@
       "description": "Answer questions about how the organisation's own systems are built and run — what a system is, who owns it, where it runs, what it depends on and what depends on it, and the real names of things (clusters, hostnames, queues, buckets, repos) — from architecture docs, the catalog and past incidents. Use whenever a question is about a specific system or piece of infrastructure: \"what is X\", \"what breaks if X goes down\", \"where does X run\", \"do we have docs on X\", or grounding a component before debugging it.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشغيل وإدارة «architecture» ضمن إدارة الحوادث والاستجابة السريعة للأعطال incident.io.",
+      "use_case_ar": "عند العمل على architecture في incident-io",
+      "plugin_ar": "إدارة الحوادث والاستجابة السريعة للأعطال incident.io",
+      "github_file": "categories/06-observability/plugins/incident-io.md"
     },
     {
       "id": "incident-io/architecture-author",
@@ -737,7 +1061,11 @@
       "description": "Write and maintain architecture docs — the documents that say what each system is, where it runs, what it depends on, and the real names of things (cloud projects, clusters, namespaces, hostnames, buckets). The heart of it is an interview that pins down what each system name actually means before anything is written. Use when asked to write, extend or improve architecture documentation, to document a system, or to fill a gap the `architecture` skill could not answer.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إنشاء وبناء المستندات والتوثيق عبر incident-io (architecture author).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء المستندات والتوثيق",
+      "plugin_ar": "إدارة الحوادث والاستجابة السريعة للأعطال incident.io",
+      "github_file": "categories/06-observability/plugins/incident-io.md"
     },
     {
       "id": "incident-io/catalog",
@@ -746,7 +1074,11 @@
       "description": "The organisation's catalog in incident.io: its types and entries (services, teams, components, customers, users and whatever else it models), their attributes, and the references between them. Use whenever you're working with any of these in any way, including plain reads (\"who owns checkout?\", \"what is Atlas?\", \"what depends on search?\", \"who's in the platform team?\") and finding an entry's ID before setting a field or escalating. Load it before the first catalog or team tool call: the tools return raw entries and references, and this skill says how to prove a match and walk a reference. Not for schedule rotas and shifts (the on-call skill), nor how a system works internally (architecture docs, but ground the subject here first).",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "بحث واستخراج الحوادث والاستجابة للأعطال عبر incident-io (catalog).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج الحوادث والاستجابة للأعطال",
+      "plugin_ar": "إدارة الحوادث والاستجابة السريعة للأعطال incident.io",
+      "github_file": "categories/06-observability/plugins/incident-io.md"
     },
     {
       "id": "incident-io/doctor",
@@ -755,7 +1087,11 @@
       "description": "Review the health of your incident.io agent estate — plugins, skills, connections — and say what to fix, without fixing anything itself. Use whenever anyone asks whether their incident.io setup is healthy, what's degraded, or what to improve, in any phrasing — one-off or as a recurring review. Every finding routes to the thing that fixes it.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشخيص وحل مشكلات الحوادث والاستجابة للأعطال عبر incident-io (doctor).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات الحوادث والاستجابة للأعطال",
+      "plugin_ar": "إدارة الحوادث والاستجابة السريعة للأعطال incident.io",
+      "github_file": "categories/06-observability/plugins/incident-io.md"
     },
     {
       "id": "incident-io/extensions",
@@ -764,7 +1100,11 @@
       "description": "Set up, explain and troubleshoot incident.io extensions: the plugins of skills and the connectors (MCP servers, HTTP APIs) that give incident.io's agents an organisation's own knowledge and tools. Use whenever you're working with incident.io plugins, skills, connectors or the extension_ tools in any way, including why one isn't working: a skill that never loads, a change that wasn't picked up, a sync error, a connector tool investigations won't call, whether a skill is used or helping. Not for questions about the organisation's own systems, which the architecture skill answers.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشخيص وحل مشكلات الحوادث والاستجابة للأعطال عبر incident-io (extensions).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات الحوادث والاستجابة للأعطال",
+      "plugin_ar": "إدارة الحوادث والاستجابة السريعة للأعطال incident.io",
+      "github_file": "categories/06-observability/plugins/incident-io.md"
     },
     {
       "id": "incident-io/incidents",
@@ -773,7 +1113,11 @@
       "description": "Reading and changing incidents in incident.io: status, severity, roles, fields, updates, channel messages and the AI investigation. Use whenever you're working with an incident in any way, even a single read or change. Load it before the first incident, update, follow-up or investigation tool call: the tools accept changes the organisation's rules then reject, and this skill says what to check first. Not for fleet-wide statistics, runbooks or who is on call.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق الحوادث والاستجابة للأعطال عبر incident-io (incidents).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الحوادث والاستجابة للأعطال",
+      "plugin_ar": "إدارة الحوادث والاستجابة السريعة للأعطال incident.io",
+      "github_file": "categories/06-observability/plugins/incident-io.md"
     },
     {
       "id": "incident-io/on-call",
@@ -782,7 +1126,11 @@
       "description": "Who is on call in incident.io and how they get paged: schedules, rotas and shifts, overrides, cover requests, escalation paths, and pages (escalations). Use whenever you're working with any of these in any way, including plain reads (\"who's on call tonight?\", \"when am I next on?\") and paging (\"page Ava\", \"ack my page\", \"has anyone acked?\"). Load it before the first schedule, escalation or cover-request tool call: the tools return raw shifts and levels, and this skill says how to read them.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إدارة وتنظيم الصوتيات والمكالمات والحوادث والاستجابة للأعطال عبر incident-io (on call).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم الصوتيات والمكالمات والحوادث والاستجابة للأعطال",
+      "plugin_ar": "إدارة الحوادث والاستجابة السريعة للأعطال incident.io",
+      "github_file": "categories/06-observability/plugins/incident-io.md"
     },
     {
       "id": "incident-io/postmortem",
@@ -791,7 +1139,11 @@
       "description": "Work with an incident's postmortem document — the write-up a team produces after an incident. Use when the conversation is about a postmortem, post-incident review, debrief or retro document: finding it, creating one, reading it, changing its text, or reviewing it against what actually happened. Covers rewriting a section, fixing a claim, adding a timeline entry or a learning, and also judging whether its claims hold up, what is missing, and what should become a follow-up. Not for general questions about an incident, which is the incidents skill.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إرشاد ومراجعة الحوادث والاستجابة للأعطال عبر incident-io (postmortem).",
+      "use_case_ar": "عند الحاجة إلى إرشاد ومراجعة الحوادث والاستجابة للأعطال",
+      "plugin_ar": "إدارة الحوادث والاستجابة السريعة للأعطال incident.io",
+      "github_file": "categories/06-observability/plugins/incident-io.md"
     },
     {
       "id": "incident-io/skill-authoring",
@@ -800,7 +1152,11 @@
       "description": "Create and improve the skills in your own plugins — the ones incident.io's agents and your coding agents load. Use whenever you're writing, editing, or reviewing a skill in any way: creating one, improving one from usage feedback or a review brief, or asking what makes a good skill.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إنشاء وبناء الحوادث والاستجابة للأعطال عبر incident-io (skill authoring).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الحوادث والاستجابة للأعطال",
+      "plugin_ar": "إدارة الحوادث والاستجابة السريعة للأعطال incident.io",
+      "github_file": "categories/06-observability/plugins/incident-io.md"
     },
     {
       "id": "incident-io/talking-to-the-user",
@@ -809,7 +1165,11 @@
       "description": "How the incident.io skills speak to the person in the session: what the user hears and what goes in the record, ending each reply with one next step, keeping a fixed milestone list through a multi-step job, and using the user's words instead of the skills' own vocabulary. Load it before you reply to the user while running any other incident.io skill.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشغيل وإدارة الحوادث والاستجابة للأعطال عبر incident-io (talking to the user).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الحوادث والاستجابة للأعطال",
+      "plugin_ar": "إدارة الحوادث والاستجابة السريعة للأعطال incident.io",
+      "github_file": "categories/06-observability/plugins/incident-io.md"
     },
     {
       "id": "incident-io/telemetry",
@@ -818,7 +1178,11 @@
       "description": "Query an organization's observability data — logs, metrics, traces, profiles, dashboards, Kubernetes, SQL databases — with the incident.io telemetry tools. Use when answering a question that needs evidence from its monitoring: what errors fired, when latency moved, which pod restarted, what a dashboard showed, what its databases hold. Not for questions the incident record already answers, and not for querying incident.io's own data.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "بحث واستخراج قواعد البيانات عبر incident-io (telemetry).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج قواعد البيانات",
+      "plugin_ar": "إدارة الحوادث والاستجابة السريعة للأعطال incident.io",
+      "github_file": "categories/06-observability/plugins/incident-io.md"
     },
     {
       "id": "sentry/sentry-create-alert",
@@ -827,7 +1191,11 @@
       "description": "Create Sentry alerts using the workflow engine API. Use when asked to create alerts, set up notifications, configure issue priority alerts, or build workflow automations. Supports email, Slack, PagerDuty, Discord, and other notification actions.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إنشاء وبناء التنبيهات والمراقبة عبر sentry (create alert).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء التنبيهات والمراقبة",
+      "plugin_ar": "تتبع الأخطاء والاستثناءات وأداء التطبيقات Sentry",
+      "github_file": "categories/06-observability/plugins/sentry.md"
     },
     {
       "id": "sentry/sentry-debug-issue",
@@ -836,7 +1204,11 @@
       "description": "Debug and fix a Sentry issue — find it (by link, ID, or search), pull full context (stack trace, breadcrumbs, trace, logs), optionally run Seer root-cause / autofix, apply the code fix, and resolve it via a `Fixes PROJECT-NAME-12A` commit/PR. Use when working a known error or hunting one down to fix.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشخيص وحل مشكلات السجلات Logs عبر sentry (debug issue).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات السجلات Logs",
+      "plugin_ar": "تتبع الأخطاء والاستثناءات وأداء التطبيقات Sentry",
+      "github_file": "categories/06-observability/plugins/sentry.md"
     },
     {
       "id": "sentry/sentry-fix-stack-traces",
@@ -845,7 +1217,11 @@
       "description": "Make Sentry stack traces readable — upload source maps for JavaScript/TypeScript, or debug files for native and mobile (dSYM, ProGuard/R8, NDK symbols, Dart obfuscation maps, .NET PDBs). Use when frames in Sentry show minified names, bundled paths, hex addresses, \"unknown\", or method names with no file/line, instead of your original source.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "تشخيص وحل مشكلات التتبع والأداء Tracing عبر sentry (fix stack traces).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات التتبع والأداء Tracing",
+      "plugin_ar": "تتبع الأخطاء والاستثناءات وأداء التطبيقات Sentry",
+      "github_file": "categories/06-observability/plugins/sentry.md"
     },
     {
       "id": "sentry/sentry-get-started",
@@ -854,7 +1230,11 @@
       "description": "Guided entry point for using Sentry through your agent. Orients you to your current setup and, for a new project, sets up Sentry end to end with sane defaults — provision a project, install the SDK (errors, tracing, and whatever it enables by default), and confirm real telemetry reaches Sentry. Routes other intents (adding more signals, fixing issues) to the right skill.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "نشر وإطلاق وكلاء الذكاء الاصطناعي عبر sentry (get started).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "تتبع الأخطاء والاستثناءات وأداء التطبيقات Sentry",
+      "github_file": "categories/06-observability/plugins/sentry.md"
     },
     {
       "id": "sentry/sentry-instrument",
@@ -863,7 +1243,11 @@
       "description": "Instrument an application with Sentry — detect the platform, install and initialize the SDK if needed, and wire up any signal — error monitoring, tracing/performance, logging, metrics, profiling, session replay, user feedback, cron check-ins, uptime monitors for the deployed app, and AI/LLM monitoring (agent runs, token cost, and conversations for OpenAI, Anthropic, Vercel AI, LangChain, Google GenAI, Pydantic AI, Laravel AI, Mastra, Eve, Flue, Pi Durable, the Cloudflare Agents SDK, and Workers AI). Use to add Sentry to a project or to capture more than errors.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "فحص وتدقيق حزمة التطوير SDK عبر sentry (instrument).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق حزمة التطوير SDK",
+      "plugin_ar": "تتبع الأخطاء والاستثناءات وأداء التطبيقات Sentry",
+      "github_file": "categories/06-observability/plugins/sentry.md"
     },
     {
       "id": "sentry/sentry-otel-exporter-setup",
@@ -872,7 +1256,11 @@
       "description": "Configure the OpenTelemetry Collector with Sentry Exporter for multi-project routing and automatic project creation. Use when setting up OTel with Sentry, configuring collector pipelines for traces and logs, or routing telemetry from multiple services to Sentry projects.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص التتبع والأداء Tracing عبر sentry (otel exporter setup).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص التتبع والأداء Tracing",
+      "plugin_ar": "تتبع الأخطاء والاستثناءات وأداء التطبيقات Sentry",
+      "github_file": "categories/06-observability/plugins/sentry.md"
     },
     {
       "id": "sentry/sentry-setup-releases",
@@ -881,7 +1269,11 @@
       "description": "Set up Sentry releases and deploy tracking — tag events with a version and environment, create the release in CI with its commits, and wire up suspect commits and code mappings, so Sentry can show which release introduced an issue, which commit is responsible, and release health. Use when asked to set up releases, track deploys, see what changed, or when issues show an unknown release or no suspect commit.",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص النشر والـ CI/CD عبر sentry (setup releases).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص النشر والـ CI/CD",
+      "plugin_ar": "تتبع الأخطاء والاستثناءات وأداء التطبيقات Sentry",
+      "github_file": "categories/06-observability/plugins/sentry.md"
     },
     {
       "id": "sentry/sentry-snapshots-cocoa",
@@ -890,7 +1282,11 @@
       "description": "Full Sentry Snapshots setup for Apple/Cocoa projects. Use when asked to \"setup SnapshotPreviews\", \"setup Apple snapshot testing\", \"upload Apple snapshots to Sentry\", \"setup Apple snapshot GitHub Actions\", or \"setup Apple selective snapshot testing\".",
       "source": "plugin",
       "status": "catalog",
-      "category": "observability"
+      "category": "observability",
+      "summary_ar": "إعداد وتخصيص «snapshots cocoa» ضمن تتبع الأخطاء والاستثناءات وأداء التطبيقات Sentry.",
+      "use_case_ar": "عند العمل على snapshots cocoa في sentry",
+      "plugin_ar": "تتبع الأخطاء والاستثناءات وأداء التطبيقات Sentry",
+      "github_file": "categories/06-observability/plugins/sentry.md"
     }
   ]
 }

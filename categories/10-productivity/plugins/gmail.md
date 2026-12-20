@@ -1,19 +1,19 @@
-# 📦 `gmail`
+# 📦 `gmail` — قراءة وإدارة وإرسال رسائل البريد Gmail
 
-- **التصنيف:** 📄 [الإنتاجية والمستندات وإدارة المعرفة](../README.md) (`Productivity, Office & Knowledge`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 📄 [الإنتاجية والمستندات وإدارة المعرفة](../README.md) (`Productivity, Office & Knowledge`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `gmail` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=gmail)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`gmail`** | 📦 إضافة | Read, search, send, and manage Gmail messages, drafts, labels, and emoji reactions using a Go CLI. Use when reading emails, searching inbox, sending messages, reacting to messages with emoji, managing drafts, forwarding, checking vacation responder, managing labels, downloading attachments, or decoding `mail.google.com` Web UI URLs. Don't use for Google Chat messages or Calendar invites. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`gmail`** | بحث واستخراج الرسائل والاتصالات عبر gmail (gmail). | عند الحاجة إلى بحث واستخراج الرسائل والاتصالات | Read, search, send, and manage Gmail messages, drafts, labels, and emoji reactions using a Go CLI. Use when reading emails, searching inbox,... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة gmail ضمن تصنيف الإنتاجية والمستندات وإدارة المعرفة لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة gmail (قراءة وإدارة وإرسال رسائل البريد Gmail) ضمن قسم الإنتاجية والمستندات وإدارة المعرفة لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

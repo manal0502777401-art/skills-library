@@ -1,19 +1,19 @@
-# 📦 `aiven`
+# 📦 `aiven` — إدارة قواعد البيانات والخدمات السحابية المدارة Aiven
 
-- **التصنيف:** 🗄️ [البيانات وقواعد البيانات والتحليلات](../README.md) (`Data, Databases & Analytics`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 🗄️ [البيانات وقواعد البيانات والتحليلات](../README.md) (`Data, Databases & Analytics`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `aiven` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=aiven)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`aiven-getting-started`** | 📦 إضافة | This skill should be used when: (1) the user mentions Aiven, asks about databases, Kafka, streaming, or managed services, and the Aiven MCP tools are unavailable or unauthenticated; (2) the user asks to \"get started with Aiven\", \"set up Aiven\", \"I'm new to Aiven\", \"how to start using Aiven\", \"connect my Aiven account\", \"use Aiven\", \"try Aiven\", \"sign up for Aiven\", or \"create an Aiven account\"; (3) any Aiven tool call fails due to authentication or connection issues. Handles authentication and onboarding so the user can start using Aiven services. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`aiven-getting-started`** | إنشاء وبناء قواعد البيانات عبر aiven (getting started). | عند الحاجة إلى إنشاء وبناء قواعد البيانات | This skill should be used when: (1) the user mentions Aiven, asks about databases, Kafka, streaming, or managed services, and the Aiven MCP ... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة aiven ضمن تصنيف البيانات وقواعد البيانات والتحليلات لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة aiven (إدارة قواعد البيانات والخدمات السحابية المدارة Aiven) ضمن قسم البيانات وقواعد البيانات والتحليلات لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

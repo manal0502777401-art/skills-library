@@ -1,63 +1,68 @@
 # ⚡ مكتبة المهارات الشاملة (All Skills Library)
 
-> **مكتبة منظّمة ومقسّمة بنفس هيكل لوحة التحكم التفاعلية** — تحصر وتصنّف جميع المهارات المتاحة للاستعانة بها في أي موضوع أو مشروع.
+> **مكتبة مرجعية ذكية ومتجددة أسبوعياً** — تضم **1,186 مهارة** عبر **15 قسماً** و**122 إضافة**، مع **شرح لكل قسم** و**شرح مختصر بالعربية لوظيفة كل مهارة قبل الاستعمال**.
+
+### 🖥️ [افتح لوحة التحكم التفاعلية المباشرة (Live Dashboard)](https://manal0502777401-art.github.io/skills-library/)
+
+🔄 **التحديث التلقائي الأسبوعي:** مفعّل عبر GitHub Actions (كل يوم أحد الساعة 09:00 صباحاً بتوقيت السعودية) — [سجل التحديثات](./data/update_log.json) | [تشغيل تحديث فوري](https://github.com/manal0502777401-art/skills-library/actions/workflows/weekly-update.yml)
 
 ---
 
-## 📊 مؤشرات المكتبة (Dashboard KPIs)
+## 📊 مؤشرات المكتبة
 
-| إجمالي المهارات | مفعّلة وجاهزة الآن | التصنيفات الرئيسية | الإضافات (Plugins) |
-| :---: | :---: | :---: | :---: |
-| **1,186** | ✅ **7** | **15** | **122** |
+| إجمالي المهارات | مفعّلة وجاهزة الآن | الأقسام والتصنيفات | الإضافات (Plugins) | آخر تحديث |
+| :---: | :---: | :---: | :---: | :---: |
+| **1,186** | ✅ **7** | **15** | **122** | `2026-12-20` |
 
-## 🧭 التنقل السريع (مطابق لتبويبات الداش بورد)
+## 🧭 دليل أقسام المكتبة (مطابق لتبويبات الداش بورد)
 
-- 🗂️ **[التصنيفات الـ 15](#-التصنيفات-الرئيسية-15-تصنيفا)** — تصفح كل مجال في مجلده المستقل مع ملفاته وإضافاته.
-- ✅ **[المهارات المفعّلة الآن](./00-active-skills/README.md)** — الـ 7 مهارات الجاهزة للاستخدام الفوري.
-- 🧩 **[دليل الإضافات (Plugins)](./plugins/README.md)** — فهرس الـ 122 إضافة + المهارات المدمجة.
-- 📝 **[القوالب وبناء الأوامر](./templates/PROMPT_TEMPLATES.md)** — أوامر جاهزة وقالب [`SKILL_TEMPLATE.md`](./templates/SKILL_TEMPLATE.md).
-- 🖥️ **[لوحة التحكم التفاعلية](./index.html)** — افتح [`index.html`](./index.html) أو [`dashboard/index.html`](./dashboard/index.html) في المتصفح.
-- 🗄️ **[ملفات البيانات JSON](./data/skills_catalog.json)** — قاعدة البيانات الكاملة والملخصات المنفصلة.
-
----
-
-## ✅ المهارات المفعّلة الآن (Active Spotlight)
-
-| المهارة | المصدر | التصنيف | الوصف المختصر |
-| :--- | :--- | :--- | :--- |
-| **`agy-customizations`** | `builtin` | [المهارات الأساسية وتخصيص Antigravity](./categories/01-core-agy/README.md) | Comprehensive guide and reference for the Antigravity Customization System. Use to explain how customizations work,... |
-| **`antigravity-guide`** | `builtin` | [المهارات الأساسية وتخصيص Antigravity](./categories/01-core-agy/README.md) | Guide and live docs workflow for Google Antigravity (AGY, `agy` CLI, App, IDE, extensions, Python SDK). Activate fo... |
-| **`env-setup`** | `builtin` | [المهارات الأساسية وتخصيص Antigravity](./categories/01-core-agy/README.md) | Inspects the repository or pinned project files and Drive resources, installs dependencies and tools in the cloud e... |
-| **`generative_ui`** | `builtin` | [المهارات الأساسية وتخصيص Antigravity](./categories/01-core-agy/README.md) | How to render rich interactive HTML widgets inline in the chat or as standalone artifacts. Use this skill when you ... |
-| **`migrate-workflows`** | `builtin` | [المهارات الأساسية وتخصيص Antigravity](./categories/01-core-agy/README.md) | Automatically migrate legacy workflows to modern skills across global and workspace configurations. Scans for exist... |
-| **`web-app-development`** | `builtin` | [المهارات الأساسية وتخصيص Antigravity](./categories/01-core-agy/README.md) | Build or restyle web apps, websites, landing pages, and UI. Use for HTML/CSS/JS, Next.js/Vite/React scaffolding, or... |
-| **`github`** | `github` | [هندسة البرمجيات وجودة الكود و GitHub](./categories/02-swe-dev/README.md) | Work with GitHub through the official gh CLI — pull requests (view, diff, checks, review, create, merge), issues, G... |
+- 🖥️ **[لوحة التحكم التفاعلية المباشرة](https://manal0502777401-art.github.io/skills-library/)** — ابحث وصفّي وافهم وظيفة كل مهارة وانسخ أمر التشغيل بضغطة زر.
+- ✅ **[المهارات المفعّلة الآن](./00-active-skills/README.md)** — المهارات الجاهزة للاستخدام الفوري مع شرح وظيفة كل منها.
+- 🗂️ **[الأقسام الـ 15](#-الأقسام-والتصنيفات-15-قسما)** — لكل قسم مجلد مستقل يشرح نطاقه ومتى تستعين به وملفات إضافاته.
+- 🧩 **[دليل الإضافات (Plugins)](./plugins/README.md)** — فهرس الإضافات مع وظيفة كل إضافة بالعربية.
+- ➕ **[مهاراتك المخصصة (`custom-skills/`)](./custom-skills/README.md)** — أضف أي `SKILL.md` جديد هنا ليُدمج تلقائياً في التحديث الأسبوعي!
+- 📝 **[قوالب الأوامر والمهارات](./templates/PROMPT_TEMPLATES.md)** — قوالب استدعاء جاهزة وقالب [`SKILL_TEMPLATE.md`](./templates/SKILL_TEMPLATE.md).
+- 🗄️ **[ملفات البيانات JSON](./data/skills_catalog.json)** — بيانات كاملة ومنظمة جاهزة للربط البرمجي.
 
 ---
 
-## 🗂️ التصنيفات الرئيسية (15 تصنيفاً)
+## ✅ المهارات المفعّلة الآن
 
-| # | التصنيف | المجال بالإنجليزية | المهارات | الإضافات | المجلد |
-| :---: | :--- | :--- | :---: | :---: | :--- |
-| `01` | ✨ **[المهارات الأساسية وتخصيص Antigravity](./categories/01-core-agy/README.md)** | Core & Antigravity Platform | **11** | 4 | [`categories/01-core-agy/`](./categories/01-core-agy/) |
-| `02` | 💻 **[هندسة البرمجيات وجودة الكود و GitHub](./categories/02-swe-dev/README.md)** | Software Engineering, QA & GitHub | **78** | 12 | [`categories/02-swe-dev/`](./categories/02-swe-dev/) |
-| `03` | 🌐 **[تطوير الويب وتطبيقات الجوال والألعاب](./categories/03-web-mobile/README.md)** | Web, Mobile & Game Development | **248** | 14 | [`categories/03-web-mobile/`](./categories/03-web-mobile/) |
-| `04` | ☁️ **[السحابة والبنية التحتية و DevOps](./categories/04-cloud-devops/README.md)** | Cloud, DevOps & Infrastructure | **108** | 6 | [`categories/04-cloud-devops/`](./categories/04-cloud-devops/) |
-| `05` | 🗄️ **[البيانات وقواعد البيانات والتحليلات](./categories/05-data-db/README.md)** | Data, Databases & Analytics | **152** | 8 | [`categories/05-data-db/`](./categories/05-data-db/) |
-| `06` | 📈 **[المراقبة وتتبع الأخطاء وإدارة الحوادث](./categories/06-observability/README.md)** | Observability, Monitoring & Incidents | **97** | 7 | [`categories/06-observability/`](./categories/06-observability/) |
-| `07` | 🛡️ **[الأمن السيبراني والهوية والصلاحيات](./categories/07-security-iam/README.md)** | Security, Identity & SOC | **42** | 6 | [`categories/07-security-iam/`](./categories/07-security-iam/) |
-| `08` | 🤖 **[الذكاء الاصطناعي والبحث الذكي](./categories/08-ai-research/README.md)** | AI, LLMs, Web Search & Visibility | **21** | 8 | [`categories/08-ai-research/`](./categories/08-ai-research/) |
-| `09` | 🎨 **[التصميم والوسائط والفيديو والـ 3D](./categories/09-design-media/README.md)** | Design, UI/UX, Video & 3D/CAD | **68** | 9 | [`categories/09-design-media/`](./categories/09-design-media/) |
-| `10` | 📄 **[الإنتاجية والمستندات وإدارة المعرفة](./categories/10-productivity/README.md)** | Productivity, Office & Knowledge | **53** | 12 | [`categories/10-productivity/`](./categories/10-productivity/) |
-| `11` | 📋 **[إدارة المشاريع والتعاون والفعاليات](./categories/11-project-mgmt/README.md)** | Project Management & Events | **23** | 6 | [`categories/11-project-mgmt/`](./categories/11-project-mgmt/) |
-| `12` | ⚡ **[الأتمتة والرسائل وخدمة العملاء](./categories/12-automation-comms/README.md)** | Automation, Messaging & Support | **94** | 6 | [`categories/12-automation-comms/`](./categories/12-automation-comms/) |
-| `13` | 💼 **[الأعمال والمبيعات والمالية والتسويق](./categories/13-business-finance/README.md)** | Business, CRM, Finance & SEO | **36** | 5 | [`categories/13-business-finance/`](./categories/13-business-finance/) |
-| `14` | ⚖️ **[القانون والامتثال والأبحاث القضائية](./categories/14-legal-compliance/README.md)** | Legal, Research & Compliance | **20** | 7 | [`categories/14-legal-compliance/`](./categories/14-legal-compliance/) |
-| `15` | 🔬 **[العلوم والأبحاث الحيوية والروبوتات والتعليم](./categories/15-science-robotics/README.md)** | Science, Biotech, Robotics & EdTech | **135** | 13 | [`categories/15-science-robotics/`](./categories/15-science-robotics/) |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ |
+| :--- | :--- | :--- |
+| **`agy-customizations`** | دليل تخصيص Antigravity وبناء المهارات والقواعد والـ Hooks والـ MCP. | عند رغبتك في إنشاء مهارة جديدة أو تخصيص سلوك الوكيل |
+| **`antigravity-guide`** | مرجع رسمي لميزات Antigravity والنماذج والخطط والأسعار وواجهة CLI. | عند الاستفسار عن ميزات أو إعدادات أو خطط Antigravity |
+| **`env-setup`** | فحص المشروع وتثبيت المتطلبات والحزم والتحقق من البناء والاختبارات. | عند بدء العمل على مستودع جديد أو تهيئة بيئة التشغيل |
+| **`generative_ui`** | إنشاء واجهات ورسوم بيانية ولوحات تحكم HTML تفاعلية غنية. | عند طلب لوحة تحكم أو رسم توضيحي أو أداة تفاعلية |
+| **`migrate-workflows`** | تحويل تدفقات العمل القديمة (Workflows) تلقائياً إلى مهارات SKILL.md حديثة. | عند ترقية ملفات workflows قديمة إلى نظام المهارات الجديد |
+| **`web-app-development`** | تصميم وبناء وتطوير تطبيقات وصفحات الويب الحديثة بـ HTML/React/Next.js. | عند بناء موقع أو تطبيق ويب أو تحسين تصميم واجهة |
+| **`github`** | إدارة مستودعات GitHub وطلبات الدمج والمشاكل وGitHub Actions عبر gh CLI. | عند مراجعة PR أو فحص CI أو البحث والعمل على مستودعات GitHub |
 
 ---
 
-## 📈 توزيع المهارات حسب التصنيف
+## 🗂️ الأقسام والتصنيفات (15 قسماً)
+
+| # | القسم | شرح مختصر لنطاق القسم | المهارات | الإضافات | الداش بورد |
+| :---: | :--- | :--- | :---: | :---: | :---: |
+| `01` | ✨ **[المهارات الأساسية وتخصيص Antigravity](./categories/01-core-agy/README.md)** | المهارات المدمجة الأساسية، تخصيص الوكيل، بناء واجهات تفاعلية، وتهيئة بيئة العمل. | **11** | 4 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=core-agy) |
+| `02` | 💻 **[هندسة البرمجيات وجودة الكود و GitHub](./categories/02-swe-dev/README.md)** | إدارة GitHub، مراجعة الكود، الاختبارات، التوثيق البرمجي، وتصميم الأنظمة. | **78** | 12 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=swe-dev) |
+| `03` | 🌐 **[تطوير الويب وتطبيقات الجوال والألعاب](./categories/03-web-mobile/README.md)** | بناء ونشر مواقع الويب، تطبيقات Flutter و Expo و Android، منصات CMS، ومحرك Unity. | **248** | 14 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=web-mobile) |
+| `04` | ☁️ **[السحابة والبنية التحتية و DevOps](./categories/04-cloud-devops/README.md)** | Google Cloud و Firebase و Railway و CI/CD وخطوط النشر وخرائط Google Maps. | **108** | 6 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=cloud-devops) |
+| `05` | 🗄️ **[البيانات وقواعد البيانات والتحليلات](./categories/05-data-db/README.md)** | تحليلات BigQuery و Databricks و Looker، وقواعد البيانات MongoDB و Neo4j و Supabase و Aiven. | **152** | 8 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=data-db) |
+| `06` | 📈 **[المراقبة وتتبع الأخطاء وإدارة الحوادث](./categories/06-observability/README.md)** | مراقبة الأداء والسجلات وتتبع نماذج الذكاء الاصطناعي والاستجابة للحوادث. | **97** | 7 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=observability) |
+| `07` | 🛡️ **[الأمن السيبراني والهوية والصلاحيات](./categories/07-security-iam/README.md)** | المصادقة والهوية، فحص الثغرات، تحليل التهديدات، وعمليات مركز الأمن السيبراني. | **42** | 6 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=security-iam) |
+| `08` | 🤖 **[الذكاء الاصطناعي والبحث الذكي](./categories/08-ai-research/README.md)** | واجهات Gemini API، البحث المعمّق عبر الويب، استخلاص البيانات، ومقارنة آراء النماذج. | **21** | 8 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=ai-research) |
+| `09` | 🎨 **[التصميم والوسائط والفيديو والـ 3D](./categories/09-design-media/README.md)** | تصميم الواجهات عبر Figma و Canva، توليد الفيديو، النماذج ثلاثية الأبعاد، والتصميم الهندسي CAD. | **68** | 9 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=design-media) |
+| `10` | 📄 **[الإنتاجية والمستندات وإدارة المعرفة](./categories/10-productivity/README.md)** | تطبيقات Google Workspace، و Notion و Obsidian و Dropbox والتوقيع الإلكتروني وتفريغ الصوتيات. | **53** | 12 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=productivity) |
+| `11` | 📋 **[إدارة المشاريع والتعاون والفعاليات](./categories/11-project-mgmt/README.md)** | إدارة المهام والمشاريع عبر Jira/Atlassian و ClickUp و Monday و Trello و Zoho Projects والفعاليات. | **23** | 6 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=project-mgmt) |
+| `12` | ⚡ **[الأتمتة والرسائل وخدمة العملاء](./categories/12-automation-comms/README.md)** | أتمتة سير العمل عبر n8n و Zapier، المراسلات عبر Sinch و Bird، ودعم العملاء. | **94** | 6 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=automation-comms) |
+| `13` | 💼 **[الأعمال والمبيعات والمالية والتسويق](./categories/13-business-finance/README.md)** | إدارة علاقات العملاء CRM، المحاسبة والفواتير Zoho Books، وتحليل التسويق والـ SEO. | **36** | 5 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=business-finance) |
+| `14` | ⚖️ **[القانون والامتثال والأبحاث القضائية](./categories/14-legal-compliance/README.md)** | البحث القانوني، السوابق القضائية، التشريعات، ومراجعة العقود والامتثال التنظيمي. | **20** | 7 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=legal-compliance) |
+| `15` | 🔬 **[العلوم والأبحاث الحيوية والروبوتات والتعليم](./categories/15-science-robotics/README.md)** | الكيمياء والجينوم والبيولوجيا البنيوية وعلوم الأرض والأبحاث العلمية والروبوتات وتقنيات التعليم. | **135** | 13 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=science-robotics) |
+
+---
+
+## 📈 توزيع المهارات عبر الأقسام
 
 ```text
 web-mobile         | ████████████████████████████ 248 skills (14 plugins)
@@ -75,35 +80,4 @@ project-mgmt       | ███                           23 skills ( 6 plugins)
 ai-research        | ██                            21 skills ( 8 plugins)
 legal-compliance   | ██                            20 skills ( 7 plugins)
 core-agy           | █                             11 skills ( 4 plugins)
-```
-
----
-
-## 📁 هيكل المستودع (Repository Structure)
-
-```text
-skills-library/
-├── README.md                     # الصفحة الرئيسية (مطابقة لواجهة الداش بورد)
-├── index.html                    # لوحة التحكم التفاعلية (جاهزة للفتح أو GitHub Pages)
-├── 00-active-skills/             # تبويب المهارات المفعّلة الآن
-│   └── README.md
-├── categories/                   # تبويب التصنيفات (15 مجلداً مرقماً)
-│   ├── 01-core-agy/
-│   │   ├── README.md             # بطاقة التصنيف وملخصه
-│   │   ├── skills.json           # بيانات مهارات التصنيف
-│   │   └── plugins/              # ملف مستقل لكل إضافة داخل التصنيف
-│   ├── 02-swe-dev/
-│   └── ... (حتى 15-science-robotics/)
-├── plugins/                      # تبويب دليل الإضافات الشامل
-│   └── README.md
-├── templates/                    # قوالب الأوامر وإنشاء مهارات SKILL.md مخصصة
-│   ├── PROMPT_TEMPLATES.md
-│   └── SKILL_TEMPLATE.md
-├── dashboard/                    # نسخة لوحة التحكم
-│   └── index.html
-└── data/                         # قواعد البيانات بصيغة JSON
-    ├── skills_catalog.json
-    ├── categories_summary.json
-    ├── plugins_summary.json
-    └── active_skills.json
 ```

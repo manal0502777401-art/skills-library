@@ -1,19 +1,19 @@
-# 📦 `trello`
+# 📦 `trello` — تنظيم اللوحات والبطاقات والمهام في Trello
 
-- **التصنيف:** 📋 [إدارة المشاريع والتعاون والفعاليات](../README.md) (`Project Management & Events`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 📋 [إدارة المشاريع والتعاون والفعاليات](../README.md) (`Project Management & Events`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `trello` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=trello)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`trello-use`** | 📦 إضافة | **MANDATORY prerequisite** — load this BEFORE calling any Trello MCP tool (`trelloRead*`, `trelloWrite*`, `trelloSearch`). Covers the ARI id format every tool requires and the cross-cutting rules (current-user lookup, UTC date handling, Inbox vs boards, ordered creation, pagination, and embedded-field previews vs full `list_*` records). Skipping it causes malformed-id errors, wrong due-date/timezone results, and answers built on truncated data. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`trello-use`** | بحث واستخراج وكلاء الذكاء الاصطناعي عبر trello (use). | عند الحاجة إلى بحث واستخراج وكلاء الذكاء الاصطناعي | **MANDATORY prerequisite** — load this BEFORE calling any Trello MCP tool (`trelloRead*`, `trelloWrite*`, `trelloSearch`). Covers the ARI id... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة trello ضمن تصنيف إدارة المشاريع والتعاون والفعاليات لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة trello (تنظيم اللوحات والبطاقات والمهام في Trello) ضمن قسم إدارة المشاريع والتعاون والفعاليات لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

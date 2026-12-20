@@ -1,139 +1,143 @@
 # ⚡ الأتمتة والرسائل وخدمة العملاء (Automation, Messaging & Support)
 
-> أتمتة سير العمل عبر n8n و Zapier، المراسلات عبر Sinch و Bird، ودعم العملاء.
+[🖥️ فتح هذا القسم في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#cat=automation-comms) | [← الصفحة الرئيسية](../../README.md) | [🧩 دليل الإضافات](../../plugins/README.md)
 
-[← العودة إلى الصفحة الرئيسية](../../README.md) | [المهارات المفعّلة](../../00-active-skills/README.md) | [دليل الإضافات](../../plugins/README.md)
+## 💡 شرح القسم قبل الاستعمال
 
-## ملخص التصنيف
+أتمتة العمليات وربط التطبيقات بدون تعقيد (n8n / Zapier)، إرسال الرسائل والاتصالات (Sinch / Bird)، وإدارة تذاكر الدعم وخدمة العملاء (Intercom / Zoho Desk).
 
-| المؤشر | القيمة |
-| :--- | :---: |
-| إجمالي المهارات | **94** |
-| عدد الإضافات | **6** |
-| المهارات المفعّلة الآن | **0** |
-| ملف البيانات | [`skills.json`](./skills.json) |
+**متى تستعين بهذا القسم؟**
+- عند بناء تدفقات أتمتة تلقائية تربط التطبيقات عبر n8n أو Zapier.
+- عند إرسال رسائل SMS أو WhatsApp أو بريد وفحص سجل الإيميل عبر Sinch أو Bird.
+- عند تنظيم تذاكر الدعم الفني وأولويات العملاء ومؤشرات SLA عبر Intercom أو Zoho Desk.
 
-## الإضافات داخل هذا التصنيف
+## 📊 ملخص القسم
 
-| الإضافة (Plugin) | عدد المهارات | الحالة | ملف المهارات |
-| :--- | :---: | :---: | :--- |
-| **`bird`** | 2 | 📦 متاحة بالكتالوج | [plugins/bird.md](./plugins/bird.md) |
-| **`intercom`** | 4 | 📦 متاحة بالكتالوج | [plugins/intercom.md](./plugins/intercom.md) |
-| **`n8n-skills`** | 15 | 📦 متاحة بالكتالوج | [plugins/n8n-skills.md](./plugins/n8n-skills.md) |
-| **`sinch`** | 66 | 📦 متاحة بالكتالوج | [plugins/sinch.md](./plugins/sinch.md) |
-| **`zapier`** | 4 | 📦 متاحة بالكتالوج | [plugins/zapier.md](./plugins/zapier.md) |
-| **`zoho-desk-antigravity`** | 3 | 📦 متاحة بالكتالوج | [plugins/zoho-desk-antigravity.md](./plugins/zoho-desk-antigravity.md) |
+| إجمالي المهارات | عدد الإضافات | المهارات المفعّلة | ملف البيانات |
+| :---: | :---: | :---: | :---: |
+| **94** | **6** | **0** | [`skills.json`](./skills.json) |
 
-## استعراض سريع لجميع المهارات
+## 🧩 الإضافات داخل هذا القسم
 
-### `bird` (2)
+| الإضافة | شرح الإضافة بالعربية | عدد المهارات | الحالة | ملف المهارات |
+| :--- | :--- | :---: | :---: | :--- |
+| **`bird`** | إدارة المراسلات وفحص مصداقية البريد الإلكتروني Bird | 2 | 📦 كتالوج | [عرض المهارات](./plugins/bird.md) |
+| **`intercom`** | دعم العملاء والمحادثات ومركز المساعدة Intercom | 4 | 📦 كتالوج | [عرض المهارات](./plugins/intercom.md) |
+| **`n8n-skills`** | بناء وتشغيل تدفقات الأتمتة البرمجية n8n | 15 | 📦 كتالوج | [عرض المهارات](./plugins/n8n-skills.md) |
+| **`sinch`** | واجهات الرسائل SMS و WhatsApp والصوتيات Sinch | 66 | 📦 كتالوج | [عرض المهارات](./plugins/sinch.md) |
+| **`zapier`** | ربط التطبيقات وأتمتة المهام عبر Zapier | 4 | 📦 كتالوج | [عرض المهارات](./plugins/zapier.md) |
+| **`zoho-desk-antigravity`** | إدارة تذاكر الدعم الفني ومؤشرات SLA في Zoho Desk | 3 | 📦 كتالوج | [عرض المهارات](./plugins/zoho-desk-antigravity.md) |
 
-- **`bird-cli`**: Use when operating Bird through the bird CLI to preview or send messages, inspect or manage API resources, manage Inbox Insights and Automatic Email Seeding, or onboard an account;...
-- **`email-audit`**: Use when auditing a live domain's email authentication or spam-delivery problems involving DMARC, SPF, DKIM, BIMI, or MX; single-record drafts use bird validators.
+## 🔎 دليل سريع لوظيفة كل مهارة في القسم
 
-### `intercom` (4)
+### `bird` — إدارة المراسلات وفحص مصداقية البريد الإلكتروني Bird (2)
 
-- **`customer-360`**: Build a comprehensive customer profile from Intercom data, including conversation history, account context, and interaction timeline. Use when the user asks to "look up a customer"...
-- **`install-cli`**: Install and authenticate the Intercom CLI (`@intercom/cli`) — a command-line tool for managing Intercom workspaces, designed for both human operators and AI agents. Use when the us...
-- **`install-messenger`**: Install the Intercom Messenger on a website or web application with secure JWT-based identity verification. Generates backend and frontend code for React, Next.js, Vue.js, Angular,...
-- **`intercom-analysis`**: Analyze Intercom conversations to identify support patterns, investigate customer issues, and look up contacts and companies. Use when the user asks to "analyze conversations", "fi...
+- **`bird-cli`**: فحص وتدقيق أوامر سطر الأوامر CLI عبر bird (cli).
+- **`email-audit`**: فحص وتدقيق البريد الإلكتروني عبر bird (email audit).
 
-### `n8n-skills` (15)
+### `intercom` — دعم العملاء والمحادثات ومركز المساعدة Intercom (4)
 
-- **`n8n-agents-official`**: Use when the user wants an agent, assistant, or bot in n8n, or is building, editing, testing, publishing, or debugging a first-class n8n Agent. Covers choosing an Agent vs a workfl...
-- **`n8n-ai-nodes-official`**: Use when building or editing AI inside an n8n workflow: the AI Agent node, Text Classifier, Information Extractor, Sentiment Analysis, Summarization Chain, Basic LLM Chain, embeddi...
-- **`n8n-binary-and-data-official`**: Use when handling files, images, attachments, or binary data in n8n, OR when an AI agent needs to take a user-uploaded file as tool input or return a generated file. For Data Table...
-- **`n8n-code-nodes-official`**: Use when the user reaches for a Code node, mentions writing JavaScript or Python in n8n, or any custom logic comes up in workflow design. Triggers on "Code node", "Code", "JavaScri...
-- **`n8n-credentials-and-security-official`**: Use when handling any auth, API keys, tokens, OAuth, bearer tokens, basic auth, or secret values in n8n workflows. Triggers on "API key", "token", "bearer", "OAuth", "secret", "aut...
-- **`n8n-data-tables-official`**: Use when working with n8n's built-in Data Tables, designing schemas, inserting/updating/upserting rows, deduping, or querying. Triggers on "Data Table", "data table", `n8n-nodes-ba...
-- **`n8n-debugging-official`**: Use when an n8n workflow isn't working, errors appear, results don't match what was expected, or the user says "this isn't working." Triggers on errors, unexpected output, "it's no...
-- **`n8n-error-handling-official`**: Use when building any webhook-triggered workflow, scheduled/production-bound workflow, wiring a per-node error output, or any workflow where silent failure would drop user-visible ...
-- **`n8n-expressions-official`**: Use when writing or reviewing n8n expressions (`{{...}}` syntax), `$json` / `$node` references, Luxon date code, or expression errors. Triggers on `{{}}`, `$json`, `$node`, `$input...
-- **`n8n-extending-mcp-official`**: Use when you want to expose an n8n workflow as a tool the coding agent can call. Two cases. (1) Wrap n8n API capabilities the MCP doesn''t natively expose: folder deletion, project...
-- **`n8n-loops-official`**: Use when working with multi-item data, batches, paginated APIs, rate-limited APIs, fan-out across multiple branches, anything that needs to "do this for each", or any time the user...
-- **`n8n-node-configuration-official`**: Use when configuring any n8n node: HTTP, webhooks, database, comms (Slack/Gmail/Discord), AI, triggers, Merge, anything. Triggers on any node-builder call (`node(...)`, `trigger(.....
-- **`n8n-subworkflows-official`**: Use when building anything multi-step, anything that looks repeatable, anything the user mentions reusing, or any workflow with more than ~10 nodes. Triggers on "reuse", "I do this...
-- **`n8n-workflow-lifecycle-official`**: Use when starting, designing, organizing, finishing, or shipping an n8n workflow. Covers visual layout (sticky notes), descriptions that capture the *why*, node names, validation, ...
-- **`using-n8n-skills-official`**: Use when working with n8n workflows or Agents. Load the official n8n routing protocol and the capability skills required for the task.
+- **`customer-360`**: إنشاء وبناء العملاء وجهات الاتصال عبر intercom (customer 360).
+- **`install-cli`**: إعداد وتخصيص أوامر سطر الأوامر CLI عبر intercom (install cli).
+- **`install-messenger`**: إعداد وتخصيص المصادقة والهوية والصلاحيات عبر intercom (install messenger).
+- **`intercom-analysis`**: فحص وتدقيق العملاء وجهات الاتصال عبر intercom (analysis).
 
-### `sinch` (66)
+### `n8n-skills` — بناء وتشغيل تدفقات الأتمتة البرمجية n8n (15)
 
-- **`sinch-10dlc`**: Registers US 10DLC brands and campaigns with Sinch for A2P SMS messaging. Use when the user needs to register a brand, create a 10DLC campaign, check registration status, troublesh...
-- **`sinch-api-10dlc-brands`**: List or create 10DLC brand registrations via Sinch (US A2P SMS)
-- **`sinch-api-10dlc-campaigns`**: List or create 10DLC campaigns via Sinch (US A2P SMS)
-- **`sinch-api-batch-send`**: Send a batch of messages to up to 1000 recipients via Sinch Batch API
-- **`sinch-api-batch-status`**: Get status of a batch job or list batches via Sinch Batch API
-- **`sinch-api-contacts-list`**: List or search contacts in Sinch Conversation API
-- **`sinch-api-fax-list`**: List faxes (sent/received) via Sinch Fax API
-- **`sinch-api-fax-send`**: Send a fax via Sinch Fax API
-- **`sinch-api-messages-list`**: List or retrieve messages from Sinch Conversation API
-- **`sinch-api-messages-send`**: Send a text message via Sinch Conversation API (SMS/RCS only)
-- **`sinch-api-messages-send-card`**: Send an RCS rich card message via Sinch Conversation API
-- **`sinch-api-messages-send-carousel`**: Send an RCS carousel (multiple cards) via Sinch Conversation API
-- **`sinch-api-messages-send-choice`**: Send a choice/quick-reply message (buttons) via Sinch Conversation API
-- **`sinch-api-messages-send-location`**: Send a location message via Sinch Conversation API
-- **`sinch-api-messages-send-media`**: Send a media message (image, video, document) via Sinch Conversation API
-- **`sinch-api-numbers-lookup`**: Look up phone number details (carrier, line type, etc.) via Sinch Number Lookup API
-- **`sinch-api-numbers-search`**: Search available phone numbers to rent via Sinch Numbers API
-- **`sinch-api-provisioning-setup`**: List or manage WhatsApp/RCS senders via Sinch Provisioning API
-- **`sinch-api-senders-list`**: Interactive code generator for Sinch Numbers API
-- **`sinch-api-sip-trunks`**: List or create SIP trunks via Sinch Elastic SIP Trunking API
-- **`sinch-api-templates-create`**: Create a new message template via Sinch Template Management API (V2)
-- **`sinch-api-templates-delete`**: Delete a message template via Sinch Template Management API (V2)
-- **`sinch-api-templates-list`**: List message templates from Sinch Template Management API (V2)
-- **`sinch-api-verification-check`**: Report verification code to complete phone verification (Sinch Verification API)
-- **`sinch-api-verification-start`**: Start a phone verification (SMS, Flashcall, or Call) via Sinch Verification API
-- **`sinch-api-voice-callout`**: Make an outbound voice call (TTS callout) via Sinch Voice API
-- **`sinch-api-voice-calls`**: List or get active call information via Sinch Voice API
-- **`sinch-api-webhooks-create`**: Create a new webhook for your Sinch Conversation app
-- **`sinch-api-webhooks-delete`**: Delete a webhook from your Sinch Conversation app
-- **`sinch-api-webhooks-list`**: List all webhooks configured for your Sinch Conversation app
-- **`sinch-api-webhooks-triggers`**: Show available webhook trigger types for Sinch Conversation API
-- **`sinch-api-webhooks-update`**: Update an existing webhook configuration
-- **`sinch-authentication`**: Configures Sinch API credentials and authentication. Use when setting up OAuth2, Basic auth, application signing, or API keys for any Sinch product including Conversation API, Voic...
-- **`sinch-cli`**: Terminal commands for the Sinch CLI (`sinch`, npm `@sinch/cli`). Use whenever the user runs or asks about a `sinch` command: login, Functions init/dev/deploy/logs/status, phone num...
-- **`sinch-config-auth`**: Show Sinch API authentication setup guide for all products
-- **`sinch-conversation-api`**: Sends and receives omnichannel messages via the Sinch Conversation API across SMS, MMS, RCS, WhatsApp, Viber, Facebook Messenger, Instagram, Telegram, KakaoTalk, LINE, and WeChat. ...
-- **`sinch-elastic-sip-trunking`**: Provisions SIP trunks, endpoints, ACLs, credential lists, and phone numbers via the Sinch Elastic SIP Trunking REST API. Use when the user needs SIP connectivity, trunk provisionin...
-- **`sinch-email-mailgun-inspect`**: Inspect email content for quality and accessibility via Mailgun Inspect API
-- **`sinch-email-mailgun-optimize`**: Check email deliverability and domain health via Mailgun Optimize (InboxReady)
-- **`sinch-email-mailgun-send`**: Send an email via Mailgun (Sinch) API
-- **`sinch-email-mailgun-validate`**: Validate an email address via Mailgun Validate API
-- **`sinch-email-mailjet-send`**: Send an email via Mailjet (Sinch) API
-- **`sinch-fax-api`**: Send and receive faxes programmatically with Sinch Fax API. Use when building fax workflows, fax-to-email delivery, sending PDFs by fax, checking fax status, managing fax services,...
-- **`sinch-functions`**: Sinch Functions, the beta serverless platform for voice, SMS and conversation apps. Use for platform questions: what it is, how deployment works, choosing Node.js or C#, install an...
-- **`sinch-functions-dotnet`**: Write C#/.NET Sinch Functions with the `Sinch.Functions.Runtime` NuGet package. Use when writing or editing a function controller: answering and controlling calls with Voice API v2...
-- **`sinch-functions-node`**: Write Node.js/TypeScript Sinch Functions with `@sinch/functions-runtime`. Use when writing or editing `function.ts`: answering and controlling calls with Voice API v2, IVR menus, p...
-- **`sinch-help`**: Show overview of all Sinch commands available in this plugin
-- **`sinch-imported-numbers-hosting-orders`**: Import, host, qualify, and text-enable phone numbers for Sinch SMS using the Imported Numbers and Hosting Orders API. Use when importing non-Sinch numbers as DCA, creating hosting ...
-- **`sinch-in-app-calling`**: Integrate Sinch In-App Voice and Video SDK for real-time calling in Android, iOS, or JavaScript apps. Use when the user mentions In-App Calling, VoIP integration, WebRTC with Sinch...
-- **`sinch-mailgun`**: Sends, receives, and tracks email via the Mailgun (Sinch) API. Use when the user wants to send email, manage domains, configure webhooks, query email events/logs, manage templates,...
-- **`sinch-mailgun-inspect`**: Checks email quality before sending via Mailgun Inspect API. Use when previewing emails across clients, checking accessibility (WCAG), validating links, validating images, or analy...
-- **`sinch-mailgun-optimize`**: Monitors email deliverability via Mailgun Optimize (InboxReady) API. Use when the user wants to test inbox placement with seed lists, monitor IP or domain blocklists, track spam tr...
-- **`sinch-mailgun-validate`**: Build with Mailgun Validate API for email verification and list hygiene. Use when validating email addresses, checking email deliverability, running bulk validation jobs, previewin...
-- **`sinch-mms`**: Sends MMS multimedia messages (images, video, audio, PDFs, vCards) via the MMS channel of the Sinch Conversation API. Available in the United States, Canada, and Australia only. Co...
-- **`sinch-number-lookup-api`**: Looks up phone number details via Sinch Number Lookup API. Use when checking carrier, line type, porting status, SIM swap, VoIP detection, or reassigned number detection (RND) for ...
-- **`sinch-number-order-api`**: Guides the multi-step Number Order workflow for purchasing phone numbers with KYC compliance via the Sinch Numbers API. Use when buying, ordering, provisioning, or activating Sinch...
-- **`sinch-numbers-api`**: Search, rent, manage, and release phone numbers with the Sinch Numbers API. Use when listing active numbers, searching available numbers, renting or releasing numbers, updating num...
-- **`sinch-porting-api`**: Port phone numbers from other carriers into Sinch with the Porting API. Automates port-in order creation, portability checks, order tracking, on-demand activation, and webhook noti...
-- **`sinch-provisioning-api`**: Provisions and manages channel resources for Conversation API projects, including WhatsApp accounts/senders/templates, RCS senders, KakaoTalk senders/templates, webhooks, and bundl...
-- **`sinch-rcs`**: Sends RCS (Rich Communication Services) messages via the RCS channel of the Sinch Conversation API — rich cards, carousels, suggested replies and actions, media, location, and cale...
-- **`sinch-sdks`**: Sinch SDK installation and client initialization for Node.js, Python, Java, and .NET. Use when installing a Sinch SDK, initializing SinchClient, setting up SDK credentials, configu...
-- **`sinch-sms`**: Sends and receives SMS text messages via the SMS channel of the Sinch Conversation API. Covers sender ID types (long code, short code, alphanumeric, toll-free, 10DLC), GSM 7-bit vs...
-- **`sinch-verification-api`**: Verify phone numbers via SMS, Flashcall, Phone Call, Data (seamless carrier-level), or WhatsApp with Sinch Verification API. Use when implementing user phone verification, OTP, two...
-- **`sinch-voice-api`**: Build voice apps with the Sinch Voice API v1. Use for phone calls, text-to-speech (TTS), IVR menus, DTMF input, conference calling, call recording, call forwarding, answering machi...
-- **`sinch-voice-api-v2`**: Build programmable calling with the Sinch Voice API v2 (public preview). Use for creating outbound calls, handling Voice v2 webhooks, writing SVAML v2 call flows, IVR menus, bridgi...
-- **`sinch-whatsapp`**: Sends WhatsApp Business messages via the WhatsApp channel of the Sinch Conversation API — text, media, interactive, and Meta-approved template messages. Covers the 24-hour customer...
+- **`n8n-agents-official`**: نشر وإطلاق وكلاء الذكاء الاصطناعي عبر n8n (agents official).
+- **`n8n-ai-nodes-official`**: بحث واستخراج الذكاء الاصطناعي والنماذج اللغوية عبر n8n (ai nodes official).
+- **`n8n-binary-and-data-official`**: أتمتة وربط الصور والرسوميات عبر n8n (binary and data official).
+- **`n8n-code-nodes-official`**: إنشاء وبناء خطوط المعالجة وسير العمل عبر n8n (code nodes official).
+- **`n8n-credentials-and-security-official`**: تشغيل وإدارة الأمن السيبراني والثغرات عبر n8n (credentials and security official).
+- **`n8n-data-tables-official`**: إنشاء وبناء قواعد البيانات عبر n8n (data tables official).
+- **`n8n-debugging-official`**: أتمتة وربط خطوط المعالجة وسير العمل عبر n8n (debugging official).
+- **`n8n-error-handling-official`**: أتمتة وربط خطوط المعالجة وسير العمل عبر n8n (error handling official).
+- **`n8n-expressions-official`**: تحويل ومعالجة «expressions official» ضمن بناء وتشغيل تدفقات الأتمتة البرمجية n8n.
+- **`n8n-extending-mcp-official`**: إنشاء وبناء وكلاء الذكاء الاصطناعي عبر n8n (extending mcp official).
+- **`n8n-loops-official`**: تشغيل وإدارة واجهات البرمجة API عبر n8n (loops official).
+- **`n8n-node-configuration-official`**: أتمتة وربط قواعد البيانات عبر n8n (node configuration official).
+- **`n8n-subworkflows-official`**: بحث واستخراج خطوط المعالجة وسير العمل عبر n8n (subworkflows official).
+- **`n8n-workflow-lifecycle-official`**: أتمتة وربط خطوط المعالجة وسير العمل عبر n8n (workflow lifecycle official).
+- **`using-n8n-skills-official`**: تشغيل وإدارة وكلاء الذكاء الاصطناعي عبر n8n (using n8n skills official).
 
-### `zapier` (4)
+### `sinch` — واجهات الرسائل SMS و WhatsApp والصوتيات Sinch (66)
 
-- **`zapier-connect`**: Connect or reconnect the Zapier MCP server when no Zapier tools are available or authentication has failed. Use when Zapier is not connected, there are no Zapier tools, the user as...
-- **`zapier-detect-workflows`**: Use when the user repeats a request (even a single read) or describes habits, schedules, reuse, or manual work. Users rarely say "workflow." Suggests a Zap workflow once, with evid...
-- **`zapier-quickstart`**: Zapier MCP onboarding for new users. Help the user find something they would want handled again. Show it working once, for real. Then offer to keep it running.
-- **`zapier-status`**: Check the health of your Zapier MCP setup. Three modes — health check (dashboard view), audit (find waste and duplicates), diagnose (systematic troubleshooting). Use when asking "i...
+- **`sinch-10dlc`**: فحص وتدقيق الرسائل والاتصالات عبر sinch (10dlc).
+- **`sinch-api-10dlc-brands`**: إنشاء وبناء واجهات البرمجة API عبر sinch (api 10dlc brands).
+- **`sinch-api-10dlc-campaigns`**: إنشاء وبناء واجهات البرمجة API عبر sinch (api 10dlc campaigns).
+- **`sinch-api-batch-send`**: تشغيل وإدارة واجهات البرمجة API عبر sinch (api batch send).
+- **`sinch-api-batch-status`**: تشغيل وإدارة واجهات البرمجة API عبر sinch (api batch status).
+- **`sinch-api-contacts-list`**: بحث واستخراج العملاء وجهات الاتصال وواجهات البرمجة API عبر sinch (api contacts list).
+- **`sinch-api-fax-list`**: تشغيل وإدارة واجهات البرمجة API عبر sinch (api fax list).
+- **`sinch-api-fax-send`**: تشغيل وإدارة واجهات البرمجة API عبر sinch (api fax send).
+- **`sinch-api-messages-list`**: بحث واستخراج الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages list).
+- **`sinch-api-messages-send`**: تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages send).
+- **`sinch-api-messages-send-card`**: تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages send card).
+- **`sinch-api-messages-send-carousel`**: تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages send carousel).
+- **`sinch-api-messages-send-choice`**: تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages send choice).
+- **`sinch-api-messages-send-location`**: تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages send location).
+- **`sinch-api-messages-send-media`**: تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages send media).
+- **`sinch-api-numbers-lookup`**: بحث واستخراج واجهات البرمجة API عبر sinch (api numbers lookup).
+- **`sinch-api-numbers-search`**: بحث واستخراج واجهات البرمجة API عبر sinch (api numbers search).
+- **`sinch-api-provisioning-setup`**: إعداد وتخصيص واجهات البرمجة API عبر sinch (api provisioning setup).
+- **`sinch-api-senders-list`**: تشغيل وإدارة واجهات البرمجة API عبر sinch (api senders list).
+- **`sinch-api-sip-trunks`**: إنشاء وبناء واجهات البرمجة API عبر sinch (api sip trunks).
+- **`sinch-api-templates-create`**: إنشاء وبناء واجهات البرمجة API عبر sinch (api templates create).
+- **`sinch-api-templates-delete`**: تشغيل وإدارة واجهات البرمجة API عبر sinch (api templates delete).
+- **`sinch-api-templates-list`**: تشغيل وإدارة واجهات البرمجة API عبر sinch (api templates list).
+- **`sinch-api-verification-check`**: فحص وتدقيق واجهات البرمجة API عبر sinch (api verification check).
+- **`sinch-api-verification-start`**: تشغيل وإدارة واجهات البرمجة API عبر sinch (api verification start).
+- **`sinch-api-voice-callout`**: تشغيل وإدارة الصوتيات والمكالمات وواجهات البرمجة API عبر sinch (api voice callout).
+- **`sinch-api-voice-calls`**: تشغيل وإدارة الصوتيات والمكالمات وواجهات البرمجة API عبر sinch (api voice calls).
+- **`sinch-api-webhooks-create`**: إنشاء وبناء الويب هوك والربط البرمجي وواجهات البرمجة API عبر sinch (api webhooks create).
+- **`sinch-api-webhooks-delete`**: تشغيل وإدارة الويب هوك والربط البرمجي وواجهات البرمجة API عبر sinch (api webhooks delete).
+- **`sinch-api-webhooks-list`**: تشغيل وإدارة الويب هوك والربط البرمجي وواجهات البرمجة API عبر sinch (api webhooks list).
+- **`sinch-api-webhooks-triggers`**: أتمتة وربط الويب هوك والربط البرمجي وواجهات البرمجة API عبر sinch (api webhooks triggers).
+- **`sinch-api-webhooks-update`**: إعداد وتخصيص الويب هوك والربط البرمجي وواجهات البرمجة API عبر sinch (api webhooks update).
+- **`sinch-authentication`**: تشغيل وإدارة المصادقة والهوية والصلاحيات عبر sinch (authentication).
+- **`sinch-cli`**: نشر وإطلاق أوامر سطر الأوامر CLI عبر sinch (cli).
+- **`sinch-config-auth`**: إعداد وتخصيص المصادقة والهوية والصلاحيات عبر sinch (config auth).
+- **`sinch-conversation-api`**: تشغيل وإدارة واجهات البرمجة API عبر sinch (conversation api).
+- **`sinch-elastic-sip-trunking`**: تشغيل وإدارة مجموعات وطلبات الـ API عبر sinch (elastic sip trunking).
+- **`sinch-email-mailgun-inspect`**: فحص وتدقيق البريد الإلكتروني عبر sinch (email mailgun inspect).
+- **`sinch-email-mailgun-optimize`**: فحص وتدقيق البريد الإلكتروني وتحسين الأداء والسرعة عبر sinch (email mailgun optimize).
+- **`sinch-email-mailgun-send`**: تشغيل وإدارة البريد الإلكتروني عبر sinch (email mailgun send).
+- **`sinch-email-mailgun-validate`**: فحص وتدقيق البريد الإلكتروني عبر sinch (email mailgun validate).
+- **`sinch-email-mailjet-send`**: تشغيل وإدارة البريد الإلكتروني عبر sinch (email mailjet send).
+- **`sinch-fax-api`**: تشغيل وإدارة واجهات البرمجة API عبر sinch (fax api).
+- **`sinch-functions`**: إعداد وتخصيص الرسائل والاتصالات عبر sinch (functions).
+- **`sinch-functions-dotnet`**: نشر وإطلاق «functions dotnet» ضمن واجهات الرسائل SMS و WhatsApp والصوتيات Sinch.
+- **`sinch-functions-node`**: نشر وإطلاق «functions node» ضمن واجهات الرسائل SMS و WhatsApp والصوتيات Sinch.
+- **`sinch-help`**: تشغيل وإدارة «help» ضمن واجهات الرسائل SMS و WhatsApp والصوتيات Sinch.
+- **`sinch-imported-numbers-hosting-orders`**: نشر وإطلاق الرسائل والاتصالات عبر sinch (imported numbers hosting orders).
+- **`sinch-in-app-calling`**: أتمتة وربط الصوتيات والمكالمات عبر sinch (in app calling).
+- **`sinch-mailgun`**: إعداد وتخصيص البريد الإلكتروني عبر sinch (mailgun).
+- **`sinch-mailgun-inspect`**: فحص وتدقيق البريد الإلكتروني عبر sinch (mailgun inspect).
+- **`sinch-mailgun-optimize`**: فحص وتدقيق تحسين الأداء والسرعة عبر sinch (mailgun optimize).
+- **`sinch-mailgun-validate`**: فحص وتدقيق البريد الإلكتروني عبر sinch (mailgun validate).
+- **`sinch-mms`**: تشغيل وإدارة الرسائل والاتصالات عبر sinch (mms).
+- **`sinch-number-lookup-api`**: بحث واستخراج واجهات البرمجة API عبر sinch (number lookup api).
+- **`sinch-number-order-api`**: أتمتة وربط واجهات البرمجة API عبر sinch (number order api).
+- **`sinch-numbers-api`**: نشر وإطلاق واجهات البرمجة API عبر sinch (numbers api).
+- **`sinch-porting-api`**: تشغيل وإدارة واجهات البرمجة API عبر sinch (porting api).
+- **`sinch-provisioning-api`**: إعداد وتخصيص واجهات البرمجة API عبر sinch (provisioning api).
+- **`sinch-rcs`**: تشغيل وإدارة الرسائل والاتصالات عبر sinch (rcs).
+- **`sinch-sdks`**: تشغيل وإدارة حزمة التطوير SDK عبر sinch (sdks).
+- **`sinch-sms`**: تشغيل وإدارة الرسائل والاتصالات عبر sinch (sms).
+- **`sinch-verification-api`**: فحص وتدقيق واجهات البرمجة API عبر sinch (verification api).
+- **`sinch-voice-api`**: إنشاء وبناء الصوتيات والمكالمات وواجهات البرمجة API عبر sinch (voice api).
+- **`sinch-voice-api-v2`**: إنشاء وبناء الصوتيات والمكالمات وواجهات البرمجة API عبر sinch (voice api v2).
+- **`sinch-whatsapp`**: تشغيل وإدارة رسائل واتساب عبر sinch (whatsapp).
 
-### `zoho-desk-antigravity` (3)
+### `zapier` — ربط التطبيقات وأتمتة المهام عبر Zapier (4)
 
-- **`support-specialist`**: Respond to Zoho Desk Level 1 tickets using the company's published knowledge base. Resolve routine FAQs and policy questions, and escalate complex queries to a human agent. Use whe...
-- **`ticket-prioritization`**: Analyze Zoho Desk tickets to determine customer intent, urgency, and business impact, then recommend or update High, Medium, or Low priority. Use for ticket triage and priority ass...
-- **`zoho-desk-followup-sla`**: Find and prioritize Zoho Desk tickets that need follow-up - awaiting customer response, idle, overdue, approaching SLA or due dates, or blocked by unresolved dependencies - and rec...
+- **`zapier-connect`**: أتمتة وربط وكلاء الذكاء الاصطناعي عبر zapier (connect).
+- **`zapier-detect-workflows`**: إنشاء وبناء خطوط المعالجة وسير العمل عبر zapier (detect workflows).
+- **`zapier-quickstart`**: بحث واستخراج وكلاء الذكاء الاصطناعي عبر zapier (quickstart).
+- **`zapier-status`**: فحص وتدقيق وكلاء الذكاء الاصطناعي عبر zapier (status).
+
+### `zoho-desk-antigravity` — إدارة تذاكر الدعم الفني ومؤشرات SLA في Zoho Desk (3)
+
+- **`support-specialist`**: تشخيص وحل مشكلات تذاكر الدعم الفني عبر zoho-desk (support specialist).
+- **`ticket-prioritization`**: تشخيص وحل مشكلات تذاكر الدعم الفني عبر zoho-desk (ticket prioritization).
+- **`zoho-desk-followup-sla`**: بحث واستخراج اتفاقيات مستوى الخدمة SLA عبر zoho-desk (desk followup sla).

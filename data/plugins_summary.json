@@ -1,9 +1,11 @@
 [
   {
     "plugin": "adspirer-analytics",
+    "plugin_ar": "تحليل أداء الإعلانات والحملات التسويقية Adspirer",
     "category_id": "data-db",
     "category_ar": "البيانات وقواعد البيانات والتحليلات",
     "category_folder": "categories/05-data-db",
+    "github_file": "categories/05-data-db/plugins/adspirer-analytics.md",
     "skill_count": 14,
     "active_count": 0,
     "skills": [
@@ -25,9 +27,11 @@
   },
   {
     "plugin": "aiven",
+    "plugin_ar": "إدارة قواعد البيانات والخدمات السحابية المدارة Aiven",
     "category_id": "data-db",
     "category_ar": "البيانات وقواعد البيانات والتحليلات",
     "category_folder": "categories/05-data-db",
+    "github_file": "categories/05-data-db/plugins/aiven.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -36,9 +40,11 @@
   },
   {
     "plugin": "algolia-docsearch",
+    "plugin_ar": "إعداد البحث الفوري في التوثيق عبر Algolia DocSearch",
     "category_id": "swe-dev",
     "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
     "category_folder": "categories/02-swe-dev",
+    "github_file": "categories/02-swe-dev/plugins/algolia-docsearch.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -47,9 +53,11 @@
   },
   {
     "plugin": "alize",
+    "plugin_ar": "البحث في التشريعات والقوانين واللوائح Alizé",
     "category_id": "legal-compliance",
     "category_ar": "القانون والامتثال والأبحاث القضائية",
     "category_folder": "categories/14-legal-compliance",
+    "github_file": "categories/14-legal-compliance/plugins/alize.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -58,9 +66,11 @@
   },
   {
     "plugin": "android-cli-plugin",
+    "plugin_ar": "أدوات سطر الأوامر لبناء وفحص تطبيقات Android",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/android-cli-plugin.md",
     "skill_count": 3,
     "active_count": 0,
     "skills": [
@@ -71,9 +81,11 @@
   },
   {
     "plugin": "antigravity-apps",
+    "plugin_ar": "تطبيقات ونشر Antigravity السحابية",
     "category_id": "core-agy",
     "category_ar": "المهارات الأساسية وتخصيص Antigravity",
     "category_folder": "categories/01-core-agy",
+    "github_file": "categories/01-core-agy/plugins/antigravity-apps.md",
     "skill_count": 2,
     "active_count": 0,
     "skills": [
@@ -83,9 +95,11 @@
   },
   {
     "plugin": "arize-skills",
+    "plugin_ar": "مراقبة وتقييم أداء نماذج الذكاء الاصطناعي Arize",
     "category_id": "observability",
     "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
     "category_folder": "categories/06-observability",
+    "github_file": "categories/06-observability/plugins/arize-skills.md",
     "skill_count": 18,
     "active_count": 0,
     "skills": [
@@ -111,9 +125,11 @@
   },
   {
     "plugin": "atlassian-twg-cli",
+    "plugin_ar": "إدارة مشاريع Jira وصفحات Confluence عبر Atlassian",
     "category_id": "project-mgmt",
     "category_ar": "إدارة المشاريع والتعاون والفعاليات",
     "category_folder": "categories/11-project-mgmt",
+    "github_file": "categories/11-project-mgmt/plugins/atlassian-twg-cli.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -122,9 +138,11 @@
   },
   {
     "plugin": "auth0",
+    "plugin_ar": "إدارة المصادقة والهوية والصلاحيات Auth0",
     "category_id": "security-iam",
     "category_ar": "الأمن السيبراني والهوية والصلاحيات",
     "category_folder": "categories/07-security-iam",
+    "github_file": "categories/07-security-iam/plugins/auth0.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -133,9 +151,11 @@
   },
   {
     "plugin": "base44",
+    "plugin_ar": "تطوير وتشغيل تطبيقات منصة Base44",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/base44.md",
     "skill_count": 3,
     "active_count": 0,
     "skills": [
@@ -146,9 +166,11 @@
   },
   {
     "plugin": "betterstack",
+    "plugin_ar": "مراقبة التوافر والسجلات والإنذارات Better Stack",
     "category_id": "observability",
     "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
     "category_folder": "categories/06-observability",
+    "github_file": "categories/06-observability/plugins/betterstack.md",
     "skill_count": 16,
     "active_count": 0,
     "skills": [
@@ -172,9 +194,11 @@
   },
   {
     "plugin": "bird",
+    "plugin_ar": "إدارة المراسلات وفحص مصداقية البريد الإلكتروني Bird",
     "category_id": "automation-comms",
     "category_ar": "الأتمتة والرسائل وخدمة العملاء",
     "category_folder": "categories/12-automation-comms",
+    "github_file": "categories/12-automation-comms/plugins/bird.md",
     "skill_count": 2,
     "active_count": 0,
     "skills": [
@@ -184,9 +208,11 @@
   },
   {
     "plugin": "boardwise",
+    "plugin_ar": "توجيه التراخيص المهنية والامتثال والتدقيق Boardwise",
     "category_id": "legal-compliance",
     "category_ar": "القانون والامتثال والأبحاث القضائية",
     "category_folder": "categories/14-legal-compliance",
+    "github_file": "categories/14-legal-compliance/plugins/boardwise.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -195,9 +221,11 @@
   },
   {
     "plugin": "browse",
+    "plugin_ar": "تصفح واستخلاص بيانات صفحات الويب",
     "category_id": "ai-research",
     "category_ar": "الذكاء الاصطناعي والبحث الذكي",
     "category_folder": "categories/08-ai-research",
+    "github_file": "categories/08-ai-research/plugins/browse.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -206,9 +234,11 @@
   },
   {
     "plugin": "builtin",
+    "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
     "category_id": "core-agy",
     "category_ar": "المهارات الأساسية وتخصيص Antigravity",
     "category_folder": "categories/01-core-agy",
+    "github_file": "categories/01-core-agy/plugins/builtin.md",
     "skill_count": 7,
     "active_count": 6,
     "skills": [
@@ -223,9 +253,11 @@
   },
   {
     "plugin": "cad",
+    "plugin_ar": "التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD",
     "category_id": "design-media",
     "category_ar": "التصميم والوسائط والفيديو والـ 3D",
     "category_folder": "categories/09-design-media",
+    "github_file": "categories/09-design-media/plugins/cad.md",
     "skill_count": 8,
     "active_count": 0,
     "skills": [
@@ -241,9 +273,11 @@
   },
   {
     "plugin": "canva",
+    "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
     "category_id": "design-media",
     "category_ar": "التصميم والوسائط والفيديو والـ 3D",
     "category_folder": "categories/09-design-media",
+    "github_file": "categories/09-design-media/plugins/canva.md",
     "skill_count": 15,
     "active_count": 0,
     "skills": [
@@ -266,9 +300,11 @@
   },
   {
     "plugin": "chemistry",
+    "plugin_ar": "تحليل المركبات والتفاعلات والحسابات الكيميائية",
     "category_id": "science-robotics",
     "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
     "category_folder": "categories/15-science-robotics",
+    "github_file": "categories/15-science-robotics/plugins/chemistry.md",
     "skill_count": 14,
     "active_count": 0,
     "skills": [
@@ -290,9 +326,11 @@
   },
   {
     "plugin": "chrome-devtools-plugin",
+    "plugin_ar": "فحص وتشخيص الأداء والواجهات في Chrome DevTools",
     "category_id": "swe-dev",
     "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
     "category_folder": "categories/02-swe-dev",
+    "github_file": "categories/02-swe-dev/plugins/chrome-devtools-plugin.md",
     "skill_count": 7,
     "active_count": 0,
     "skills": [
@@ -307,9 +345,11 @@
   },
   {
     "plugin": "clerk",
+    "plugin_ar": "مصادقة المستخدمين وإدارة الحسابات والمؤسسات Clerk",
     "category_id": "security-iam",
     "category_ar": "الأمن السيبراني والهوية والصلاحيات",
     "category_folder": "categories/07-security-iam",
+    "github_file": "categories/07-security-iam/plugins/clerk.md",
     "skill_count": 21,
     "active_count": 0,
     "skills": [
@@ -338,9 +378,11 @@
   },
   {
     "plugin": "clickup",
+    "plugin_ar": "إدارة المهام والمشاريع والفرق في ClickUp",
     "category_id": "project-mgmt",
     "category_ar": "إدارة المشاريع والتعاون والفعاليات",
     "category_folder": "categories/11-project-mgmt",
+    "github_file": "categories/11-project-mgmt/plugins/clickup.md",
     "skill_count": 3,
     "active_count": 0,
     "skills": [
@@ -351,9 +393,11 @@
   },
   {
     "plugin": "cloudflare",
+    "plugin_ar": "منصة Cloudflare للحوسبة الطرفية والـ DNS والأمان",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/cloudflare.md",
     "skill_count": 24,
     "active_count": 0,
     "skills": [
@@ -385,9 +429,11 @@
   },
   {
     "plugin": "coderabbit",
+    "plugin_ar": "مراجعة الكود التلقائية بالذكاء الاصطناعي CodeRabbit",
     "category_id": "swe-dev",
     "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
     "category_folder": "categories/02-swe-dev",
+    "github_file": "categories/02-swe-dev/plugins/coderabbit.md",
     "skill_count": 5,
     "active_count": 0,
     "skills": [
@@ -400,9 +446,11 @@
   },
   {
     "plugin": "comethru",
+    "plugin_ar": "تنظيم ونشر الفعاليات وإدارة المسجلين Comethru",
     "category_id": "project-mgmt",
     "category_ar": "إدارة المشاريع والتعاون والفعاليات",
     "category_folder": "categories/11-project-mgmt",
+    "github_file": "categories/11-project-mgmt/plugins/comethru.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -411,9 +459,11 @@
   },
   {
     "plugin": "context7",
+    "plugin_ar": "جلب التوثيق المحدّث للمكتبات البرمجية Context7",
     "category_id": "swe-dev",
     "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
     "category_folder": "categories/02-swe-dev",
+    "github_file": "categories/02-swe-dev/plugins/context7.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -422,9 +472,11 @@
   },
   {
     "plugin": "courtlistener",
+    "plugin_ar": "البحث في السوابق القضائية والأحكام CourtListener",
     "category_id": "legal-compliance",
     "category_ar": "القانون والامتثال والأبحاث القضائية",
     "category_folder": "categories/14-legal-compliance",
+    "github_file": "categories/14-legal-compliance/plugins/courtlistener.md",
     "skill_count": 4,
     "active_count": 0,
     "skills": [
@@ -436,9 +488,11 @@
   },
   {
     "plugin": "courtroom5",
+    "plugin_ar": "مساعدة إجراءات التقاضي وإعداد المذكرات Courtroom5",
     "category_id": "legal-compliance",
     "category_ar": "القانون والامتثال والأبحاث القضائية",
     "category_folder": "categories/14-legal-compliance",
+    "github_file": "categories/14-legal-compliance/plugins/courtroom5.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -447,9 +501,11 @@
   },
   {
     "plugin": "dak",
+    "plugin_ar": "حزمة تحليلات البيانات BigQuery و Spark و Looker (DAK)",
     "category_id": "data-db",
     "category_ar": "البيانات وقواعد البيانات والتحليلات",
     "category_folder": "categories/05-data-db",
+    "github_file": "categories/05-data-db/plugins/dak.md",
     "skill_count": 44,
     "active_count": 0,
     "skills": [
@@ -501,9 +557,11 @@
   },
   {
     "plugin": "databricks",
+    "plugin_ar": "منصة Databricks لهندسة البيانات والذكاء الاصطناعي",
     "category_id": "data-db",
     "category_ar": "البيانات وقواعد البيانات والتحليلات",
     "category_folder": "categories/05-data-db",
+    "github_file": "categories/05-data-db/plugins/databricks.md",
     "skill_count": 37,
     "active_count": 0,
     "skills": [
@@ -548,9 +606,11 @@
   },
   {
     "plugin": "datadog",
+    "plugin_ar": "مراقبة البنية التحتية والتطبيقات والسجلات Datadog",
     "category_id": "observability",
     "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
     "category_folder": "categories/06-observability",
+    "github_file": "categories/06-observability/plugins/datadog.md",
     "skill_count": 5,
     "active_count": 0,
     "skills": [
@@ -563,9 +623,11 @@
   },
   {
     "plugin": "designkit",
+    "plugin_ar": "أنظمة التصميم والمكونات البصرية DesignKit",
     "category_id": "design-media",
     "category_ar": "التصميم والوسائط والفيديو والـ 3D",
     "category_folder": "categories/09-design-media",
+    "github_file": "categories/09-design-media/plugins/designkit.md",
     "skill_count": 7,
     "active_count": 0,
     "skills": [
@@ -580,9 +642,11 @@
   },
   {
     "plugin": "directcase-legal-search",
+    "plugin_ar": "البحث القانوني السريع في القضايا DirectCase",
     "category_id": "legal-compliance",
     "category_ar": "القانون والامتثال والأبحاث القضائية",
     "category_folder": "categories/14-legal-compliance",
+    "github_file": "categories/14-legal-compliance/plugins/directcase-legal-search.md",
     "skill_count": 3,
     "active_count": 0,
     "skills": [
@@ -593,9 +657,11 @@
   },
   {
     "plugin": "docusign",
+    "plugin_ar": "إرسال ومتابعة التوقيع الإلكتروني للعقود DocuSign",
     "category_id": "productivity",
     "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
     "category_folder": "categories/10-productivity",
+    "github_file": "categories/10-productivity/plugins/docusign.md",
     "skill_count": 3,
     "active_count": 0,
     "skills": [
@@ -606,9 +672,11 @@
   },
   {
     "plugin": "dropbox",
+    "plugin_ar": "إدارة وتنظيم ملفات التخزين السحابي Dropbox",
     "category_id": "productivity",
     "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
     "category_folder": "categories/10-productivity",
+    "github_file": "categories/10-productivity/plugins/dropbox.md",
     "skill_count": 6,
     "active_count": 0,
     "skills": [
@@ -622,9 +690,11 @@
   },
   {
     "plugin": "dynatrace",
+    "plugin_ar": "المراقبة الذكية وتحليل الأداء والأعطال Dynatrace",
     "category_id": "observability",
     "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
     "category_folder": "categories/06-observability",
+    "github_file": "categories/06-observability/plugins/dynatrace.md",
     "skill_count": 38,
     "active_count": 0,
     "skills": [
@@ -670,9 +740,11 @@
   },
   {
     "plugin": "earth-science",
+    "plugin_ar": "تحليل بيانات علوم الأرض والمناخ والجيولوجيا",
     "category_id": "science-robotics",
     "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
     "category_folder": "categories/15-science-robotics",
+    "github_file": "categories/15-science-robotics/plugins/earth-science.md",
     "skill_count": 9,
     "active_count": 0,
     "skills": [
@@ -689,9 +761,11 @@
   },
   {
     "plugin": "egm",
+    "plugin_ar": "منهجية EGM للعصف الذهني وصياغة وثائق التصميم",
     "category_id": "swe-dev",
     "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
     "category_folder": "categories/02-swe-dev",
+    "github_file": "categories/02-swe-dev/plugins/egm.md",
     "skill_count": 7,
     "active_count": 0,
     "skills": [
@@ -706,9 +780,11 @@
   },
   {
     "plugin": "endor-labs-agent-kit",
+    "plugin_ar": "فحص أمن المكتبات وسلسلة التوريد البرمجية Endor Labs",
     "category_id": "security-iam",
     "category_ar": "الأمن السيبراني والهوية والصلاحيات",
     "category_folder": "categories/07-security-iam",
+    "github_file": "categories/07-security-iam/plugins/endor-labs-agent-kit.md",
     "skill_count": 12,
     "active_count": 0,
     "skills": [
@@ -728,9 +804,11 @@
   },
   {
     "plugin": "expo",
+    "plugin_ar": "تطوير ونشر تطبيقات React Native عبر Expo",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/expo.md",
     "skill_count": 23,
     "active_count": 0,
     "skills": [
@@ -761,9 +839,11 @@
   },
   {
     "plugin": "figma",
+    "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
     "category_id": "design-media",
     "category_ar": "التصميم والوسائط والفيديو والـ 3D",
     "category_folder": "categories/09-design-media",
+    "github_file": "categories/09-design-media/plugins/figma.md",
     "skill_count": 18,
     "active_count": 0,
     "skills": [
@@ -789,9 +869,11 @@
   },
   {
     "plugin": "firebase",
+    "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
     "category_id": "cloud-devops",
     "category_ar": "السحابة والبنية التحتية و DevOps",
     "category_folder": "categories/04-cloud-devops",
+    "github_file": "categories/04-cloud-devops/plugins/firebase.md",
     "skill_count": 13,
     "active_count": 0,
     "skills": [
@@ -812,9 +894,11 @@
   },
   {
     "plugin": "firecrawl",
+    "plugin_ar": "زحف واستخراج محتوى صفحات الويب النظيف Firecrawl",
     "category_id": "ai-research",
     "category_ar": "الذكاء الاصطناعي والبحث الذكي",
     "category_folder": "categories/08-ai-research",
+    "github_file": "categories/08-ai-research/plugins/firecrawl.md",
     "skill_count": 2,
     "active_count": 0,
     "skills": [
@@ -824,9 +908,11 @@
   },
   {
     "plugin": "flutter",
+    "plugin_ar": "تطوير تطبيقات الجوال والويب بإطار Flutter",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/flutter.md",
     "skill_count": 25,
     "active_count": 0,
     "skills": [
@@ -859,9 +945,11 @@
   },
   {
     "plugin": "forge-agent-lens",
+    "plugin_ar": "تتبع ومراقبة جلسات الوكيل عبر Forge Agent Lens",
     "category_id": "core-agy",
     "category_ar": "المهارات الأساسية وتخصيص Antigravity",
     "category_folder": "categories/01-core-agy",
+    "github_file": "categories/01-core-agy/plugins/forge-agent-lens.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -870,9 +958,11 @@
   },
   {
     "plugin": "gc-ai",
+    "plugin_ar": "مساعد المستشار القانوني ومراجعة العقود GC AI",
     "category_id": "legal-compliance",
     "category_ar": "القانون والامتثال والأبحاث القضائية",
     "category_folder": "categories/14-legal-compliance",
+    "github_file": "categories/14-legal-compliance/plugins/gc-ai.md",
     "skill_count": 4,
     "active_count": 0,
     "skills": [
@@ -884,9 +974,11 @@
   },
   {
     "plugin": "gcalendar",
+    "plugin_ar": "إدارة المواعيد والاجتماعات في تقويم Google Calendar",
     "category_id": "productivity",
     "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
     "category_folder": "categories/10-productivity",
+    "github_file": "categories/10-productivity/plugins/gcalendar.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -895,9 +987,11 @@
   },
   {
     "plugin": "gdocs",
+    "plugin_ar": "إنشاء وتحرير مستندات Google Docs",
     "category_id": "productivity",
     "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
     "category_folder": "categories/10-productivity",
+    "github_file": "categories/10-productivity/plugins/gdocs.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -906,9 +1000,11 @@
   },
   {
     "plugin": "gdrive",
+    "plugin_ar": "البحث وإدارة الملفات والمجلدات في Google Drive",
     "category_id": "productivity",
     "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
     "category_folder": "categories/10-productivity",
+    "github_file": "categories/10-productivity/plugins/gdrive.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -917,9 +1013,11 @@
   },
   {
     "plugin": "gemini-api",
+    "plugin_ar": "تطوير تطبيقات الذكاء الاصطناعي عبر Gemini API",
     "category_id": "ai-research",
     "category_ar": "الذكاء الاصطناعي والبحث الذكي",
     "category_folder": "categories/08-ai-research",
+    "github_file": "categories/08-ai-research/plugins/gemini-api.md",
     "skill_count": 5,
     "active_count": 0,
     "skills": [
@@ -932,9 +1030,11 @@
   },
   {
     "plugin": "genomics",
+    "plugin_ar": "تحليل البيانات الجينومية والتسلسلات الحيوية",
     "category_id": "science-robotics",
     "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
     "category_folder": "categories/15-science-robotics",
+    "github_file": "categories/15-science-robotics/plugins/genomics.md",
     "skill_count": 18,
     "active_count": 0,
     "skills": [
@@ -960,9 +1060,11 @@
   },
   {
     "plugin": "github",
+    "plugin_ar": "إدارة مستودعات GitHub وطلبات الدمج والمشاكل والأكشنز",
     "category_id": "swe-dev",
     "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
     "category_folder": "categories/02-swe-dev",
+    "github_file": "categories/02-swe-dev/plugins/github.md",
     "skill_count": 1,
     "active_count": 1,
     "skills": [
@@ -971,9 +1073,11 @@
   },
   {
     "plugin": "gmail",
+    "plugin_ar": "قراءة وإدارة وإرسال رسائل البريد Gmail",
     "category_id": "productivity",
     "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
     "category_folder": "categories/10-productivity",
+    "github_file": "categories/10-productivity/plugins/gmail.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -982,9 +1086,11 @@
   },
   {
     "plugin": "google-antigravity-sdk",
+    "plugin_ar": "حزمة تطوير Antigravity SDK",
     "category_id": "core-agy",
     "category_ar": "المهارات الأساسية وتخصيص Antigravity",
     "category_folder": "categories/01-core-agy",
+    "github_file": "categories/01-core-agy/plugins/google-antigravity-sdk.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -993,9 +1099,11 @@
   },
   {
     "plugin": "google-cloud-agy-remote-beta",
+    "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
     "category_id": "cloud-devops",
     "category_ar": "السحابة والبنية التحتية و DevOps",
     "category_folder": "categories/04-cloud-devops",
+    "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md",
     "skill_count": 17,
     "active_count": 0,
     "skills": [
@@ -1020,9 +1128,11 @@
   },
   {
     "plugin": "google-cloud-developer",
+    "plugin_ar": "أدوات مطوري Google Cloud والخدمات السحابية",
     "category_id": "cloud-devops",
     "category_ar": "السحابة والبنية التحتية و DevOps",
     "category_folder": "categories/04-cloud-devops",
+    "github_file": "categories/04-cloud-devops/plugins/google-cloud-developer.md",
     "skill_count": 5,
     "active_count": 0,
     "skills": [
@@ -1035,9 +1145,11 @@
   },
   {
     "plugin": "google-developer-knowledge",
+    "plugin_ar": "قاعدة معرفة وتوثيق مطوري Google",
     "category_id": "swe-dev",
     "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
     "category_folder": "categories/02-swe-dev",
+    "github_file": "categories/02-swe-dev/plugins/google-developer-knowledge.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -1046,9 +1158,11 @@
   },
   {
     "plugin": "google_maps_platform",
+    "plugin_ar": "خدمات الخرائط والمواقع والمسارات Google Maps",
     "category_id": "cloud-devops",
     "category_ar": "السحابة والبنية التحتية و DevOps",
     "category_folder": "categories/04-cloud-devops",
+    "github_file": "categories/04-cloud-devops/plugins/google_maps_platform.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -1057,9 +1171,11 @@
   },
   {
     "plugin": "grafana-cloud-mcp",
+    "plugin_ar": "لوحات المراقبة والمقاييس والسجلات Grafana Cloud",
     "category_id": "observability",
     "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
     "category_folder": "categories/06-observability",
+    "github_file": "categories/06-observability/plugins/grafana-cloud-mcp.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -1068,9 +1184,11 @@
   },
   {
     "plugin": "gsheets",
+    "plugin_ar": "قراءة وتحليل وتحديث جداول Google Sheets",
     "category_id": "productivity",
     "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
     "category_folder": "categories/10-productivity",
+    "github_file": "categories/10-productivity/plugins/gsheets.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -1079,9 +1197,11 @@
   },
   {
     "plugin": "gslides",
+    "plugin_ar": "إنشاء وتعديل العروض التقديمية Google Slides",
     "category_id": "productivity",
     "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
     "category_folder": "categories/10-productivity",
+    "github_file": "categories/10-productivity/plugins/gslides.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -1090,9 +1210,11 @@
   },
   {
     "plugin": "harness-antigravity",
+    "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
     "category_id": "cloud-devops",
     "category_ar": "السحابة والبنية التحتية و DevOps",
     "category_folder": "categories/04-cloud-devops",
+    "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md",
     "skill_count": 71,
     "active_count": 0,
     "skills": [
@@ -1171,9 +1293,11 @@
   },
   {
     "plugin": "human-robot-interaction",
+    "plugin_ar": "تصميم التفاعل الآمن والذكي بين الإنسان والروبوت",
     "category_id": "science-robotics",
     "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
     "category_folder": "categories/15-science-robotics",
+    "github_file": "categories/15-science-robotics/plugins/human-robot-interaction.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -1182,9 +1306,11 @@
   },
   {
     "plugin": "incident-io",
+    "plugin_ar": "إدارة الحوادث والاستجابة السريعة للأعطال incident.io",
     "category_id": "observability",
     "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
     "category_folder": "categories/06-observability",
+    "github_file": "categories/06-observability/plugins/incident-io.md",
     "skill_count": 11,
     "active_count": 0,
     "skills": [
@@ -1203,9 +1329,11 @@
   },
   {
     "plugin": "intercom",
+    "plugin_ar": "دعم العملاء والمحادثات ومركز المساعدة Intercom",
     "category_id": "automation-comms",
     "category_ar": "الأتمتة والرسائل وخدمة العملاء",
     "category_folder": "categories/12-automation-comms",
+    "github_file": "categories/12-automation-comms/plugins/intercom.md",
     "skill_count": 4,
     "active_count": 0,
     "skills": [
@@ -1217,9 +1345,11 @@
   },
   {
     "plugin": "invideo",
+    "plugin_ar": "إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo",
     "category_id": "design-media",
     "category_ar": "التصميم والوسائط والفيديو والـ 3D",
     "category_folder": "categories/09-design-media",
+    "github_file": "categories/09-design-media/plugins/invideo.md",
     "skill_count": 11,
     "active_count": 0,
     "skills": [
@@ -1238,9 +1368,11 @@
   },
   {
     "plugin": "keenable",
+    "plugin_ar": "البحث والقراءة الموثّقة عبر الويب Keenable",
     "category_id": "ai-research",
     "category_ar": "الذكاء الاصطناعي والبحث الذكي",
     "category_folder": "categories/08-ai-research",
+    "github_file": "categories/08-ai-research/plugins/keenable.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -1249,9 +1381,11 @@
   },
   {
     "plugin": "keenable-select",
+    "plugin_ar": "استخراج المقارنات والجداول من عدة صفحات Keenable SELECT",
     "category_id": "ai-research",
     "category_ar": "الذكاء الاصطناعي والبحث الذكي",
     "category_folder": "categories/08-ai-research",
+    "github_file": "categories/08-ai-research/plugins/keenable-select.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -1260,9 +1394,11 @@
   },
   {
     "plugin": "kling-ai",
+    "plugin_ar": "توليد الفيديو والصور بالذكاء الاصطناعي Kling AI",
     "category_id": "design-media",
     "category_ar": "التصميم والوسائط والفيديو والـ 3D",
     "category_folder": "categories/09-design-media",
+    "github_file": "categories/09-design-media/plugins/kling-ai.md",
     "skill_count": 3,
     "active_count": 0,
     "skills": [
@@ -1273,9 +1409,11 @@
   },
   {
     "plugin": "learnosity-build-aide",
+    "plugin_ar": "بناء الأسئلة والاختبارات والتقييمات التعليمية Learnosity",
     "category_id": "science-robotics",
     "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
     "category_folder": "categories/15-science-robotics",
+    "github_file": "categories/15-science-robotics/plugins/learnosity-build-aide.md",
     "skill_count": 8,
     "active_count": 0,
     "skills": [
@@ -1291,9 +1429,11 @@
   },
   {
     "plugin": "legal-data-hunter",
+    "plugin_ar": "جمع وتحليل البيانات والمستندات القانونية",
     "category_id": "legal-compliance",
     "category_ar": "القانون والامتثال والأبحاث القضائية",
     "category_folder": "categories/14-legal-compliance",
+    "github_file": "categories/14-legal-compliance/plugins/legal-data-hunter.md",
     "skill_count": 6,
     "active_count": 0,
     "skills": [
@@ -1307,9 +1447,11 @@
   },
   {
     "plugin": "levels-fyi",
+    "plugin_ar": "مقارنة الرواتب والمسارات الوظيفية التقنية Levels.fyi",
     "category_id": "business-finance",
     "category_ar": "الأعمال والمبيعات والمالية والتسويق",
     "category_folder": "categories/13-business-finance",
+    "github_file": "categories/13-business-finance/plugins/levels-fyi.md",
     "skill_count": 6,
     "active_count": 0,
     "skills": [
@@ -1323,9 +1465,11 @@
   },
   {
     "plugin": "looker",
+    "plugin_ar": "ذكاء الأعمال وبناء التقارير ولوحات البيانات Looker",
     "category_id": "data-db",
     "category_ar": "البيانات وقواعد البيانات والتحليلات",
     "category_folder": "categories/05-data-db",
+    "github_file": "categories/05-data-db/plugins/looker.md",
     "skill_count": 17,
     "active_count": 0,
     "skills": [
@@ -1350,9 +1494,11 @@
   },
   {
     "plugin": "mass-spectrometry",
+    "plugin_ar": "تحليل بيانات مطيافية الكتلة والمركبات",
     "category_id": "science-robotics",
     "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
     "category_folder": "categories/15-science-robotics",
+    "github_file": "categories/15-science-robotics/plugins/mass-spectrometry.md",
     "skill_count": 13,
     "active_count": 0,
     "skills": [
@@ -1373,9 +1519,11 @@
   },
   {
     "plugin": "meshy",
+    "plugin_ar": "توليد النماذج ثلاثية الأبعاد بالذكاء الاصطناعي Meshy",
     "category_id": "design-media",
     "category_ar": "التصميم والوسائط والفيديو والـ 3D",
     "category_folder": "categories/09-design-media",
+    "github_file": "categories/09-design-media/plugins/meshy.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -1384,9 +1532,11 @@
   },
   {
     "plugin": "mobbin",
+    "plugin_ar": "استلهام أنماط واجهات التطبيقات والمواقع Mobbin",
     "category_id": "design-media",
     "category_ar": "التصميم والوسائط والفيديو والـ 3D",
     "category_folder": "categories/09-design-media",
+    "github_file": "categories/09-design-media/plugins/mobbin.md",
     "skill_count": 4,
     "active_count": 0,
     "skills": [
@@ -1398,9 +1548,11 @@
   },
   {
     "plugin": "modern-web-guidance-plugin",
+    "plugin_ar": "إرشادات تطوير الويب الحديث وأفضل الممارسات",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/modern-web-guidance-plugin.md",
     "skill_count": 2,
     "active_count": 0,
     "skills": [
@@ -1410,9 +1562,11 @@
   },
   {
     "plugin": "monday",
+    "plugin_ar": "إدارة لوحات العمل والمشاريع في Monday.com",
     "category_id": "project-mgmt",
     "category_ar": "إدارة المشاريع والتعاون والفعاليات",
     "category_folder": "categories/11-project-mgmt",
+    "github_file": "categories/11-project-mgmt/plugins/monday.md",
     "skill_count": 4,
     "active_count": 0,
     "skills": [
@@ -1424,9 +1578,11 @@
   },
   {
     "plugin": "mongodb-atlas",
+    "plugin_ar": "قاعدة البيانات الوثائقية السحابية MongoDB Atlas",
     "category_id": "data-db",
     "category_ar": "البيانات وقواعد البيانات والتحليلات",
     "category_folder": "categories/05-data-db",
+    "github_file": "categories/05-data-db/plugins/mongodb-atlas.md",
     "skill_count": 7,
     "active_count": 0,
     "skills": [
@@ -1441,9 +1597,11 @@
   },
   {
     "plugin": "mumo",
+    "plugin_ar": "استشارة ومقارنة آراء عدة نماذج ذكاء اصطناعي Mumo",
     "category_id": "ai-research",
     "category_ar": "الذكاء الاصطناعي والبحث الذكي",
     "category_folder": "categories/08-ai-research",
+    "github_file": "categories/08-ai-research/plugins/mumo.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -1452,9 +1610,11 @@
   },
   {
     "plugin": "n8n-skills",
+    "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
     "category_id": "automation-comms",
     "category_ar": "الأتمتة والرسائل وخدمة العملاء",
     "category_folder": "categories/12-automation-comms",
+    "github_file": "categories/12-automation-comms/plugins/n8n-skills.md",
     "skill_count": 15,
     "active_count": 0,
     "skills": [
@@ -1477,9 +1637,11 @@
   },
   {
     "plugin": "neo4j",
+    "plugin_ar": "قواعد البيانات الرسومية وتحليل العلاقات Neo4j",
     "category_id": "data-db",
     "category_ar": "البيانات وقواعد البيانات والتحليلات",
     "category_folder": "categories/05-data-db",
+    "github_file": "categories/05-data-db/plugins/neo4j.md",
     "skill_count": 30,
     "active_count": 0,
     "skills": [
@@ -1517,9 +1679,11 @@
   },
   {
     "plugin": "netlify",
+    "plugin_ar": "منصة Netlify لاستضافة المواقع والوظائف السحابية",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/netlify.md",
     "skill_count": 16,
     "active_count": 0,
     "skills": [
@@ -1543,9 +1707,11 @@
   },
   {
     "plugin": "notion",
+    "plugin_ar": "إدارة الصفحات وقواعد البيانات والمعرفة في Notion",
     "category_id": "productivity",
     "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
     "category_folder": "categories/10-productivity",
+    "github_file": "categories/10-productivity/plugins/notion.md",
     "skill_count": 12,
     "active_count": 0,
     "skills": [
@@ -1565,9 +1731,11 @@
   },
   {
     "plugin": "obsidian",
+    "plugin_ar": "إدارة الملاحظات والروابط المعرفية في Obsidian",
     "category_id": "productivity",
     "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
     "category_folder": "categories/10-productivity",
+    "github_file": "categories/10-productivity/plugins/obsidian.md",
     "skill_count": 7,
     "active_count": 0,
     "skills": [
@@ -1582,9 +1750,11 @@
   },
   {
     "plugin": "pandadoc",
+    "plugin_ar": "إنشاء وإرسال العروض والعقود عبر PandaDoc",
     "category_id": "productivity",
     "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
     "category_folder": "categories/10-productivity",
+    "github_file": "categories/10-productivity/plugins/pandadoc.md",
     "skill_count": 12,
     "active_count": 0,
     "skills": [
@@ -1604,9 +1774,11 @@
   },
   {
     "plugin": "ping-identity-pingone",
+    "plugin_ar": "إدارة الهوية والوصول للمؤسسات PingOne",
     "category_id": "security-iam",
     "category_ar": "الأمن السيبراني والهوية والصلاحيات",
     "category_folder": "categories/07-security-iam",
+    "github_file": "categories/07-security-iam/plugins/ping-identity-pingone.md",
     "skill_count": 4,
     "active_count": 0,
     "skills": [
@@ -1618,9 +1790,11 @@
   },
   {
     "plugin": "postman",
+    "plugin_ar": "اختبار وتوثيق واجهات البرمجة Postman API",
     "category_id": "swe-dev",
     "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
     "category_folder": "categories/02-swe-dev",
+    "github_file": "categories/02-swe-dev/plugins/postman.md",
     "skill_count": 20,
     "active_count": 0,
     "skills": [
@@ -1648,9 +1822,11 @@
   },
   {
     "plugin": "qodo",
+    "plugin_ar": "توليد الاختبارات وفحص جودة الكود Qodo",
     "category_id": "swe-dev",
     "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
     "category_folder": "categories/02-swe-dev",
+    "github_file": "categories/02-swe-dev/plugins/qodo.md",
     "skill_count": 5,
     "active_count": 0,
     "skills": [
@@ -1663,9 +1839,11 @@
   },
   {
     "plugin": "railway",
+    "plugin_ar": "نشر التطبيقات وقواعد البيانات السريع عبر Railway",
     "category_id": "cloud-devops",
     "category_ar": "السحابة والبنية التحتية و DevOps",
     "category_folder": "categories/04-cloud-devops",
+    "github_file": "categories/04-cloud-devops/plugins/railway.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -1674,9 +1852,11 @@
   },
   {
     "plugin": "robotics-hardware-design",
+    "plugin_ar": "تصميم العتاد والمكونات الميكانيكية والإلكترونية للروبوتات",
     "category_id": "science-robotics",
     "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
     "category_folder": "categories/15-science-robotics",
+    "github_file": "categories/15-science-robotics/plugins/robotics-hardware-design.md",
     "skill_count": 2,
     "active_count": 0,
     "skills": [
@@ -1686,9 +1866,11 @@
   },
   {
     "plugin": "robotics-overview",
+    "plugin_ar": "مدخل وتوجيه شامل لهندسة الروبوتات",
     "category_id": "science-robotics",
     "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
     "category_folder": "categories/15-science-robotics",
+    "github_file": "categories/15-science-robotics/plugins/robotics-overview.md",
     "skill_count": 2,
     "active_count": 0,
     "skills": [
@@ -1698,9 +1880,11 @@
   },
   {
     "plugin": "robotics-planning-and-control",
+    "plugin_ar": "تخطيط الحركة وخوارزميات التحكم في الروبوتات",
     "category_id": "science-robotics",
     "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
     "category_folder": "categories/15-science-robotics",
+    "github_file": "categories/15-science-robotics/plugins/robotics-planning-and-control.md",
     "skill_count": 13,
     "active_count": 0,
     "skills": [
@@ -1721,9 +1905,11 @@
   },
   {
     "plugin": "robotics-simulation",
+    "plugin_ar": "محاكاة الروبوتات وبيئات التشغيل الافتراضية",
     "category_id": "science-robotics",
     "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
     "category_folder": "categories/15-science-robotics",
+    "github_file": "categories/15-science-robotics/plugins/robotics-simulation.md",
     "skill_count": 17,
     "active_count": 0,
     "skills": [
@@ -1748,9 +1934,11 @@
   },
   {
     "plugin": "scandit-sdk",
+    "plugin_ar": "دمج مسح الباركود والهويات بـ Scandit SDK",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/scandit-sdk.md",
     "skill_count": 87,
     "active_count": 0,
     "skills": [
@@ -1845,9 +2033,11 @@
   },
   {
     "plugin": "science-overview",
+    "plugin_ar": "نظرة شاملة وموجه لمهارات البحث العلمي",
     "category_id": "science-robotics",
     "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
     "category_folder": "categories/15-science-robotics",
+    "github_file": "categories/15-science-robotics/plugins/science-overview.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -1856,9 +2046,11 @@
   },
   {
     "plugin": "scientific-literature",
+    "plugin_ar": "البحث وتحليل الأوراق والمراجع العلمية",
     "category_id": "science-robotics",
     "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
     "category_folder": "categories/15-science-robotics",
+    "github_file": "categories/15-science-robotics/plugins/scientific-literature.md",
     "skill_count": 19,
     "active_count": 0,
     "skills": [
@@ -1885,9 +2077,11 @@
   },
   {
     "plugin": "scriptivox",
+    "plugin_ar": "تفريغ وتحليل الصوتيات والاجتماعات والمحاضرات Scriptivox",
     "category_id": "productivity",
     "category_ar": "الإنتاجية والمستندات وإدارة المعرفة",
     "category_folder": "categories/10-productivity",
+    "github_file": "categories/10-productivity/plugins/scriptivox.md",
     "skill_count": 7,
     "active_count": 0,
     "skills": [
@@ -1902,9 +2096,11 @@
   },
   {
     "plugin": "semrush",
+    "plugin_ar": "تحليل SEO والمنافسين والكلمات المفتاحية Semrush",
     "category_id": "business-finance",
     "category_ar": "الأعمال والمبيعات والمالية والتسويق",
     "category_folder": "categories/13-business-finance",
+    "github_file": "categories/13-business-finance/plugins/semrush.md",
     "skill_count": 8,
     "active_count": 0,
     "skills": [
@@ -1920,9 +2116,11 @@
   },
   {
     "plugin": "sentry",
+    "plugin_ar": "تتبع الأخطاء والاستثناءات وأداء التطبيقات Sentry",
     "category_id": "observability",
     "category_ar": "المراقبة وتتبع الأخطاء وإدارة الحوادث",
     "category_folder": "categories/06-observability",
+    "github_file": "categories/06-observability/plugins/sentry.md",
     "skill_count": 8,
     "active_count": 0,
     "skills": [
@@ -1938,9 +2136,11 @@
   },
   {
     "plugin": "sinch",
+    "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
     "category_id": "automation-comms",
     "category_ar": "الأتمتة والرسائل وخدمة العملاء",
     "category_folder": "categories/12-automation-comms",
+    "github_file": "categories/12-automation-comms/plugins/sinch.md",
     "skill_count": 66,
     "active_count": 0,
     "skills": [
@@ -2014,9 +2214,11 @@
   },
   {
     "plugin": "soc",
+    "plugin_ar": "عمليات مركز الأمن السيبراني والتحقيق في التنبيهات SOC",
     "category_id": "security-iam",
     "category_ar": "الأمن السيبراني والهوية والصلاحيات",
     "category_folder": "categories/07-security-iam",
+    "github_file": "categories/07-security-iam/plugins/soc.md",
     "skill_count": 3,
     "active_count": 0,
     "skills": [
@@ -2027,9 +2229,11 @@
   },
   {
     "plugin": "sonarqube",
+    "plugin_ar": "تحليل جودة الكود وأمنه عبر SonarQube",
     "category_id": "swe-dev",
     "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
     "category_folder": "categories/02-swe-dev",
+    "github_file": "categories/02-swe-dev/plugins/sonarqube.md",
     "skill_count": 13,
     "active_count": 0,
     "skills": [
@@ -2050,9 +2254,11 @@
   },
   {
     "plugin": "spacefast",
+    "plugin_ar": "إنشاء ونشر مواقع وتصاميم Spacefast وربط النطاقات",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/spacefast.md",
     "skill_count": 13,
     "active_count": 0,
     "skills": [
@@ -2073,9 +2279,11 @@
   },
   {
     "plugin": "structural-biology",
+    "plugin_ar": "تحليل البنية ثلاثية الأبعاد للبروتينات والجزيئات",
     "category_id": "science-robotics",
     "category_ar": "العلوم والأبحاث الحيوية والروبوتات والتعليم",
     "category_folder": "categories/15-science-robotics",
+    "github_file": "categories/15-science-robotics/plugins/structural-biology.md",
     "skill_count": 18,
     "active_count": 0,
     "skills": [
@@ -2101,9 +2309,11 @@
   },
   {
     "plugin": "supabase",
+    "plugin_ar": "منصة Supabase لقواعد Postgres والمصادقة والتخزين",
     "category_id": "data-db",
     "category_ar": "البيانات وقواعد البيانات والتحليلات",
     "category_folder": "categories/05-data-db",
+    "github_file": "categories/05-data-db/plugins/supabase.md",
     "skill_count": 2,
     "active_count": 0,
     "skills": [
@@ -2113,9 +2323,11 @@
   },
   {
     "plugin": "superpowers",
+    "plugin_ar": "منهجيات هندسة برمجيات متقدمة (تخطيط، TDD، تصحيح، مراجعة)",
     "category_id": "swe-dev",
     "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
     "category_folder": "categories/02-swe-dev",
+    "github_file": "categories/02-swe-dev/plugins/superpowers.md",
     "skill_count": 15,
     "active_count": 0,
     "skills": [
@@ -2138,9 +2350,11 @@
   },
   {
     "plugin": "tavily",
+    "plugin_ar": "البحث الذكي المعمّق عبر الويب للوكلاء Tavily",
     "category_id": "ai-research",
     "category_ar": "الذكاء الاصطناعي والبحث الذكي",
     "category_folder": "categories/08-ai-research",
+    "github_file": "categories/08-ai-research/plugins/tavily.md",
     "skill_count": 6,
     "active_count": 0,
     "skills": [
@@ -2154,9 +2368,11 @@
   },
   {
     "plugin": "testmu-ai",
+    "plugin_ar": "الاختبار الآلي للتطبيقات عبر TestMu AI",
     "category_id": "swe-dev",
     "category_ar": "هندسة البرمجيات وجودة الكود و GitHub",
     "category_folder": "categories/02-swe-dev",
+    "github_file": "categories/02-swe-dev/plugins/testmu-ai.md",
     "skill_count": 2,
     "active_count": 0,
     "skills": [
@@ -2166,9 +2382,11 @@
   },
   {
     "plugin": "tiiny-host",
+    "plugin_ar": "نشر سريع للمواقع الثابتة والملفات عبر Tiiny Host",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/tiiny-host.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -2177,9 +2395,11 @@
   },
   {
     "plugin": "trello",
+    "plugin_ar": "تنظيم اللوحات والبطاقات والمهام في Trello",
     "category_id": "project-mgmt",
     "category_ar": "إدارة المشاريع والتعاون والفعاليات",
     "category_folder": "categories/11-project-mgmt",
+    "github_file": "categories/11-project-mgmt/plugins/trello.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -2188,9 +2408,11 @@
   },
   {
     "plugin": "tripo-3d",
+    "plugin_ar": "إنشاء مجسمات ثلاثية الأبعاد سريعة Tripo 3D",
     "category_id": "design-media",
     "category_ar": "التصميم والوسائط والفيديو والـ 3D",
     "category_folder": "categories/09-design-media",
+    "github_file": "categories/09-design-media/plugins/tripo-3d.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -2199,9 +2421,11 @@
   },
   {
     "plugin": "unity",
+    "plugin_ar": "تطوير الألعاب والتجارب التفاعلية بمحرك Unity",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/unity.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -2210,9 +2434,11 @@
   },
   {
     "plugin": "vercel-plugin",
+    "plugin_ar": "منصة Vercel لبناء ونشر وتأمين تطبيقات الويب الحديثة",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/vercel-plugin.md",
     "skill_count": 40,
     "active_count": 0,
     "skills": [
@@ -2260,9 +2486,11 @@
   },
   {
     "plugin": "virustotal",
+    "plugin_ar": "فحص الروابط والملفات وتحليل التهديدات VirusTotal",
     "category_id": "security-iam",
     "category_ar": "الأمن السيبراني والهوية والصلاحيات",
     "category_folder": "categories/07-security-iam",
+    "github_file": "categories/07-security-iam/plugins/virustotal.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -2271,9 +2499,11 @@
   },
   {
     "plugin": "whywontai",
+    "plugin_ar": "فحص ظهور موقعك لمحركات البحث والذكاء الاصطناعي GEO/SEO",
     "category_id": "ai-research",
     "category_ar": "الذكاء الاصطناعي والبحث الذكي",
     "category_folder": "categories/08-ai-research",
+    "github_file": "categories/08-ai-research/plugins/whywontai.md",
     "skill_count": 4,
     "active_count": 0,
     "skills": [
@@ -2285,9 +2515,11 @@
   },
   {
     "plugin": "wix",
+    "plugin_ar": "بناء وإدارة مواقع وتطبيقات متاجر Wix",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/wix.md",
     "skill_count": 7,
     "active_count": 0,
     "skills": [
@@ -2302,9 +2534,11 @@
   },
   {
     "plugin": "wordpress",
+    "plugin_ar": "إنشاء وإدارة ونشر محتوى مواقع WordPress",
     "category_id": "web-mobile",
     "category_ar": "تطوير الويب وتطبيقات الجوال والألعاب",
     "category_folder": "categories/03-web-mobile",
+    "github_file": "categories/03-web-mobile/plugins/wordpress.md",
     "skill_count": 3,
     "active_count": 0,
     "skills": [
@@ -2315,9 +2549,11 @@
   },
   {
     "plugin": "zapier",
+    "plugin_ar": "ربط التطبيقات وأتمتة المهام عبر Zapier",
     "category_id": "automation-comms",
     "category_ar": "الأتمتة والرسائل وخدمة العملاء",
     "category_folder": "categories/12-automation-comms",
+    "github_file": "categories/12-automation-comms/plugins/zapier.md",
     "skill_count": 4,
     "active_count": 0,
     "skills": [
@@ -2329,9 +2565,11 @@
   },
   {
     "plugin": "zoho-bigin",
+    "plugin_ar": "إدارة المبيعات والعملاء للشركات الصغيرة Zoho Bigin",
     "category_id": "business-finance",
     "category_ar": "الأعمال والمبيعات والمالية والتسويق",
     "category_folder": "categories/13-business-finance",
+    "github_file": "categories/13-business-finance/plugins/zoho-bigin.md",
     "skill_count": 4,
     "active_count": 0,
     "skills": [
@@ -2343,9 +2581,11 @@
   },
   {
     "plugin": "zoho-crm-plugin",
+    "plugin_ar": "إدارة علاقات العملاء والصفقات في Zoho CRM",
     "category_id": "business-finance",
     "category_ar": "الأعمال والمبيعات والمالية والتسويق",
     "category_folder": "categories/13-business-finance",
+    "github_file": "categories/13-business-finance/plugins/zoho-crm-plugin.md",
     "skill_count": 1,
     "active_count": 0,
     "skills": [
@@ -2354,9 +2594,11 @@
   },
   {
     "plugin": "zoho-desk-antigravity",
+    "plugin_ar": "إدارة تذاكر الدعم الفني ومؤشرات SLA في Zoho Desk",
     "category_id": "automation-comms",
     "category_ar": "الأتمتة والرسائل وخدمة العملاء",
     "category_folder": "categories/12-automation-comms",
+    "github_file": "categories/12-automation-comms/plugins/zoho-desk-antigravity.md",
     "skill_count": 3,
     "active_count": 0,
     "skills": [
@@ -2367,9 +2609,11 @@
   },
   {
     "plugin": "zoho-projects",
+    "plugin_ar": "إدارة المشاريع والمهام وساعات العمل في Zoho Projects",
     "category_id": "project-mgmt",
     "category_ar": "إدارة المشاريع والتعاون والفعاليات",
     "category_folder": "categories/11-project-mgmt",
+    "github_file": "categories/11-project-mgmt/plugins/zoho-projects.md",
     "skill_count": 13,
     "active_count": 0,
     "skills": [
@@ -2390,9 +2634,11 @@
   },
   {
     "plugin": "zohobooks-antigravity",
+    "plugin_ar": "المحاسبة والفواتير والمصروفات والبنوك Zoho Books",
     "category_id": "business-finance",
     "category_ar": "الأعمال والمبيعات والمالية والتسويق",
     "category_folder": "categories/13-business-finance",
+    "github_file": "categories/13-business-finance/plugins/zohobooks-antigravity.md",
     "skill_count": 17,
     "active_count": 0,
     "skills": [

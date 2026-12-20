@@ -1,19 +1,19 @@
-# 📦 `boardwise`
+# 📦 `boardwise` — توجيه التراخيص المهنية والامتثال والتدقيق Boardwise
 
-- **التصنيف:** ⚖️ [القانون والامتثال والأبحاث القضائية](../README.md) (`Legal, Research & Compliance`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** ⚖️ [القانون والامتثال والأبحاث القضائية](../README.md) (`Legal, Research & Compliance`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `boardwise` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=boardwise)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`boardwise-matter-navigator`** | 📦 إضافة | Guide licensed professionals through licensing-board complaints, investigations, notices, CEU audits, document questions, deadlines, delivery options, and procedural next steps using BoardWise MCP tools. Use for general board-matter navigation; do not use for unrelated legal matters or to provide individualized legal advice. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`boardwise-matter-navigator`** | إرشاد ومراجعة المستندات والتوثيق عبر boardwise (matter navigator). | عند الحاجة إلى إرشاد ومراجعة المستندات والتوثيق | Guide licensed professionals through licensing-board complaints, investigations, notices, CEU audits, document questions, deadlines, deliver... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة boardwise ضمن تصنيف القانون والامتثال والأبحاث القضائية لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة boardwise (توجيه التراخيص المهنية والامتثال والتدقيق Boardwise) ضمن قسم القانون والامتثال والأبحاث القضائية لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

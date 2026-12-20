@@ -15,7 +15,15 @@
       "google_maps_platform",
       "harness-antigravity",
       "railway"
-    ]
+    ],
+    "folder": "categories/04-cloud-devops",
+    "guide_ar": "إدارة البنية التحتية السحابية والنشر المستمر CI/CD عبر Google Cloud و Firebase و Railway و Harness، بالإضافة إلى خدمات الخرائط والمواقع Google Maps.",
+    "when_to_use_ar": [
+      "عند نشر تطبيقات Backend أو قواعد بيانات ومصادقة على Google Cloud أو Firebase.",
+      "عند أتمتة خطوط البناء والنشر (CI/CD Pipelines) والاختبارات السحابية.",
+      "عند دمج الخرائط وتحديد المواقع والمسارات عبر Google Maps Platform."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/04-cloud-devops"
   },
   "skills": [
     {
@@ -25,7 +33,11 @@
       "description": "Skill for converting an installed Firebase Extension (or extension source) into a standalone Cloud Functions for Firebase codebase or publishable npm package, including V1 to V2 trigger upgrades, lifecycle hooks, and declarative security",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "أتمتة وربط «extension to functions codebase» ضمن منصة Firebase للمصادقة وقواعد البيانات والاستضافة.",
+      "use_case_ar": "عند العمل على extension to functions codebase في firebase",
+      "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
+      "github_file": "categories/04-cloud-devops/plugins/firebase.md"
     },
     {
       "id": "firebase/firebase-ai-logic-basics",
@@ -34,7 +46,11 @@
       "description": "Official skill for integrating Firebase AI Logic (Gemini API) into web applications. Covers setup, multimodal inference, structured output, and security.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية عبر firebase (ai logic basics).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
+      "github_file": "categories/04-cloud-devops/plugins/firebase.md"
     },
     {
       "id": "firebase/firebase-app-hosting-basics",
@@ -43,7 +59,11 @@
       "description": "Deploys and manages full-stack web applications (Next.js, Angular) with Server-Side Rendering (SSR) using Firebase App Hosting. Use when deploying Next.js/Angular apps, configuring apphosting.yaml or firebase.json apphosting blocks, managing secrets, setting up GitHub CI/CD, or configuring Blaze billing requirements. Don't use for classic static web hosting, Auth, Firestore, Crashlytics, or Xcode.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تشغيل وإدارة النشر والـ CI/CD عبر firebase (app hosting basics).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة النشر والـ CI/CD",
+      "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
+      "github_file": "categories/04-cloud-devops/plugins/firebase.md"
     },
     {
       "id": "firebase/firebase-auth-basics",
@@ -52,7 +72,11 @@
       "description": "Guide for setting up and using Firebase Authentication. Use this skill when the user's app requires user sign-in, user management, or secure data access using auth rules.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إرشاد ومراجعة المصادقة والهوية والصلاحيات عبر firebase (auth basics).",
+      "use_case_ar": "عند الحاجة إلى إرشاد ومراجعة المصادقة والهوية والصلاحيات",
+      "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
+      "github_file": "categories/04-cloud-devops/plugins/firebase.md"
     },
     {
       "id": "firebase/firebase-basics",
@@ -61,7 +85,11 @@
       "description": "Provides foundational Firebase CLI setup, CLI installation, version checks (`firebase-tools@latest --version`), CLI login (including --no-localhost), project creation, project selection (`firebase use`), and app config file downloads (`google-services.json`, `GoogleService-Info.plist`). Use ONLY for CLI login, project creation/switching, or downloading app config files. Don't use for Firebase Hosting deploy, Firestore, Auth, App Hosting, Data Connect, Crashlytics, or Remote Config.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "نشر وإطلاق المصادقة والهوية والصلاحيات عبر firebase (basics).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق المصادقة والهوية والصلاحيات",
+      "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
+      "github_file": "categories/04-cloud-devops/plugins/firebase.md"
     },
     {
       "id": "firebase/firebase-crashlytics",
@@ -70,7 +98,11 @@
       "description": "Comprehensive guide for Firebase Crashlytics, including provisioning and SDK usage. Use this skill when the user needs help setting up Crashlytics, adding crash reporting, or using the Crashlytics SDK in their application.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إرشاد ومراجعة حزمة التطوير SDK عبر firebase (crashlytics).",
+      "use_case_ar": "عند الحاجة إلى إرشاد ومراجعة حزمة التطوير SDK",
+      "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
+      "github_file": "categories/04-cloud-devops/plugins/firebase.md"
     },
     {
       "id": "firebase/firebase-data-connect",
@@ -79,7 +111,11 @@
       "description": "Builds and deploys Firebase SQL Connect (aka Firebase Data Connect) backends with PostgreSQL securely. Use when designing schemas with tables and relations, writing authorized queries and mutations, configuring real-time data updates, or generating type-safe SDKs. Use when you need a relational database with Firebase, or when the user mentions SQL Connect or Data Connect.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "أتمتة وربط الاستعلامات وSQL عبر firebase (data connect).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط الاستعلامات وSQL",
+      "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
+      "github_file": "categories/04-cloud-devops/plugins/firebase.md"
     },
     {
       "id": "firebase/firebase-firestore",
@@ -88,7 +124,11 @@
       "description": "Sets up, manages, queries, and configures Cloud Firestore databases (Standard/Enterprise edition), including data modeling, security rules, indexes, and SDK integrations (Web, Python, iOS, Android, Flutter). Use when creating/listing Firestore databases, defining data models/indexes, writing SDK queries, or integrating Firestore SDKs. For authoring or modifying Firestore Security Rules (firestore.rules), delegate to the firestore-rules-author subagent if subagent delegation is available, or use firestore-rules-creation otherwise. Don't use for Firebase Hosting, Data Connect, Auth, Storage/GCS, Crashlytics, Functions, or BigQuery.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء قواعد البيانات عبر firebase (firestore).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء قواعد البيانات",
+      "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
+      "github_file": "categories/04-cloud-devops/plugins/firebase.md"
     },
     {
       "id": "firebase/firebase-hosting-basics",
@@ -97,7 +137,11 @@
       "description": "Deploys and configures classic Firebase Hosting for static websites, single-page apps (SPAs), and microservices. Use when deploying static sites/SPAs, setting up custom domains, configuring firebase.json hosting settings (redirects, rewrites, headers, multi-site), or managing preview channels. Don't use for Firebase App Hosting (Next.js/SSR), Auth, Firestore queries/rules, Data Connect, or Crashlytics.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "أتمتة وربط النشر والـ CI/CD عبر firebase (hosting basics).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط النشر والـ CI/CD",
+      "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
+      "github_file": "categories/04-cloud-devops/plugins/firebase.md"
     },
     {
       "id": "firebase/firebase-remote-config-basics",
@@ -106,7 +150,11 @@
       "description": "Manages Firebase Remote Config templates, feature flags, loading strategies, and SDKs (Android, iOS). Use when downloading/deploying remoteconfig JSON templates, managing version history/feature flags, setting in-app defaults, fetchAndActivate(), real-time listeners, or SDK setup. Don't use for Firebase Hosting, Auth, Firestore, Data Connect, Crashlytics, or App Hosting.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إعداد وتخصيص مفاتيح الميزات Feature Flags عبر firebase (remote config basics).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص مفاتيح الميزات Feature Flags",
+      "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
+      "github_file": "categories/04-cloud-devops/plugins/firebase.md"
     },
     {
       "id": "firebase/firebase-security-rules-auditor",
@@ -115,7 +163,11 @@
       "description": "Audits Firebase (Firestore, Cloud Storage) security rules for vulnerabilities, privilege escalation, role bypasses, create vs update inconsistencies, resource exhaustion, type safety, size limits, and hasOnly ownership checks. Use when auditing/reviewing rules, running red-team rule assessments, or scoring against auditor checklists. Don't use for Firebase CLI (login, deploy), Auth, Crashlytics, Remote Config, or database queries.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "نشر وإطلاق الأمن السيبراني والثغرات عبر firebase (security rules auditor).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق الأمن السيبراني والثغرات",
+      "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
+      "github_file": "categories/04-cloud-devops/plugins/firebase.md"
     },
     {
       "id": "firebase/firestore-rules-creation",
@@ -124,7 +176,11 @@
       "description": "Designs, authors, refactors, and hardens production-grade Cloud Firestore Security Rules (firestore.rules). IMPORTANT: If subagent delegation AND the firestore-rules-author subagent are available in your environment, delegate authoring firestore.rules to the firestore-rules-author subagent. If subagent delegation is unavailable (e.g. not enabled in the IDE), firestore-rules-author is not installed, or you are running inside firestore-rules-author, follow this skill directly.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء قواعد البيانات عبر firebase (firestore rules creation).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء قواعد البيانات",
+      "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
+      "github_file": "categories/04-cloud-devops/plugins/firebase.md"
     },
     {
       "id": "firebase/xcode-project-setup",
@@ -133,7 +189,11 @@
       "description": "Safely modifies Xcode projects (.pbxproj) to add Swift Packages and link files. Use this skill whenever an iOS project needs dependencies installed (e.g. Firebase, Alamofire).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إعداد وتخصيص «xcode project setup» ضمن منصة Firebase للمصادقة وقواعد البيانات والاستضافة.",
+      "use_case_ar": "عند العمل على xcode project setup في firebase",
+      "plugin_ar": "منصة Firebase للمصادقة وقواعد البيانات والاستضافة",
+      "github_file": "categories/04-cloud-devops/plugins/firebase.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/add-billing",
@@ -142,7 +202,11 @@
       "description": "Guides Starter Tier project upgrades (only way to add billing on Starter Tier) on quotas, feature limits, or unbundled APIs, and checks/attaches billing on standard GCP projects. Use when checking billing (`gcloud billing projects describe`); on missing-billing or Starter Tier errors (`PERMISSION_DENIED`, `SERVICE_DISABLED`, `FAILED_PRECONDITION`, `gcp.restrictServiceUsage`, `customConstraints/custom.*`, `RESOURCE_EXHAUSTED`); or when requesting billing or upgrade-only features (scaling, custom Dockerfiles, custom domains, Secret Manager). Don't use for initial project discovery or onboarding (use `get-project`).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إعداد وتخصيص فواتير الموردين عبر google-cloud-agy-remote-beta (add billing).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص فواتير الموردين",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/build-application",
@@ -151,7 +215,11 @@
       "description": "Use this skill while building a new application or developing a website, including apps with users, login, or stored data. Don't use for deploying to Cloud Run (use the cloud-run-deploy skill), authoring, scoring, or deploying Firestore security rules (use the firebase-write-rules, firebase-score-rules, or firebase-rules-deploy skill), or standalone GCP project, tier, region, or billing configuration (use the get-project, starter-tier-state, canonical-location, or add-billing skill).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء المصادقة والهوية والصلاحيات عبر google-cloud-agy-remote-beta (build application).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء المصادقة والهوية والصلاحيات",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/canonical-location",
@@ -160,7 +228,11 @@
       "description": "Determines or configures the canonical cloud region for Google Cloud and Firebase resources using the GCP Resource Manager semantic tag gcp-preferred-region. Use when choosing the region for Cloud Run, Cloud Functions, Firestore databases, or Cloud SQL, discovering a project's effective preferred region, or setting or replacing a project's canonical location tag. Don't use for non-GCP clouds, client-side geolocation, or IAM policies.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تشغيل وإدارة «canonical location» ضمن بناء ونشر التطبيقات على Google Cloud و Cloud Run.",
+      "use_case_ar": "عند العمل على canonical location في google-cloud-agy-remote-beta",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/cloud-run-deploy",
@@ -169,7 +241,11 @@
       "description": "Deploys applications to Google Cloud Run in Starter Tier and Customer-Owned Projects (BYOP), lists or deletes services, updates env vars, secrets, IAM, and scaling, maps free .cloud.run custom domains, and verifies status. Use when deploying containerized or local source apps to Cloud Run, listing deployed services and custom domains, deleting a Cloud Run service, mapping or managing a .cloud.run domain, handling Starter Tier Cloud Run deployments or upgrade limits, viewing logs, or getting live service URLs. Don't use for local-only scaffolding or dev servers without deployment (use build-application), Firestore rules deployment (use firebase-rules-deploy), or deploying or provisioning Firebase Hosting, Firebase App Hosting, Cloud Functions, Cloud Storage, GKE, or Compute Engine VMs (even in Starter Tier workspaces; use gcloud, finding-google-skills, or add-billing on Starter Tier).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "نشر وإطلاق النشر والـ CI/CD عبر google-cloud-agy-remote-beta (cloud run deploy).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق النشر والـ CI/CD",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/finding-google-skills",
@@ -178,7 +254,11 @@
       "description": "Google platform decision and setup guidance, loaded on demand from Google's skill catalog. Use when a developer is choosing or setting up part of their stack, such as where to run a service, a database, storage, messaging, authentication, analytics, ads, or AI model serving, and a Google product is a reasonable candidate - whether or not a vendor is named - or when a request names a Google product or API. Brings in the matching Google skill so the answer can weigh Google options, their trade-offs, and when they are not the right fit. Don't use when no Google product is named and the stack is already settled on another provider or no platform choice is involved, or when bundled skills already provide product-specific coverage for every Google product in the request.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إعداد وتخصيص «finding google skills» ضمن بناء ونشر التطبيقات على Google Cloud و Cloud Run.",
+      "use_case_ar": "عند العمل على finding google skills في google-cloud-agy-remote-beta",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/firebase-integration",
@@ -187,7 +267,11 @@
       "description": "Provisions Firebase for an app: resolves the project, registers a Firebase Web App and fetches its SDK config (firebase-applet-config.json), creates a named Firestore Enterprise database, enables Firebase Auth Google Sign-In with Cloud Run redirect URIs, writes firebase-blueprint.json data models, and wires the Firebase Web SDK with structured Firestore error handling. Use when an app needs persistent data, user login, accounts or per-user data, when setting up Firebase Web Apps, Firestore Enterprise, or Google Sign-In, or for Firebase SQL Connect Web App/Auth setup. Don't use for writing, auditing, or deploying/releasing firestore.rules (use firebase-write-rules, firebase-score-rules, or firebase-rules-deploy), purely transient apps with no persistence, or apps that explicitly require an external SQL database (e.g. external MySQL or PostgreSQL via `pg`, even when user login, accounts, profiles, or roles are requested).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "نشر وإطلاق حزمة التطوير SDK عبر google-cloud-agy-remote-beta (firebase integration).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق حزمة التطوير SDK",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/firebase-rules-deploy",
@@ -196,7 +280,11 @@
       "description": "Secures a Firestore database by releasing reviewed security rules with gcloud after they score at least 4 on the firebase-score-rules rubric, and confirms the active ruleset. Use when publishing or updating Firestore access control rules for an app. Don't use for authoring or editing firestore.rules (use the firebase-write-rules skill), scoring rules security without deploying (use the firebase-score-rules skill), or deploying application services to Cloud Run (use the cloud-run-deploy skill).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "نشر وإطلاق النشر والـ CI/CD عبر google-cloud-agy-remote-beta (firebase rules deploy).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق النشر والـ CI/CD",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/firebase-score-rules",
@@ -205,7 +293,11 @@
       "description": "Read-only security audit and 1-to-5 scoring of Firestore security rules (firestore.rules) via attacker walkthroughs to detect unauthorized overwrites, ownership hijacking on unassigned records, privilege escalation, missing schema/size bounds, PII leaks, and optional-field runtime traps. Always load before inspecting or answering any read-only security question about firestore.rules (scoring, grading, penetration-testing, or checking runtime and access-control flaws without modifying or deploying the file). Don't use for writing/fixing rules (use firebase-write-rules) or deploying rules (use firebase-rules-deploy).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق قواعد البيانات عبر google-cloud-agy-remote-beta (firebase score rules).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق قواعد البيانات",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/firebase-sql",
@@ -214,7 +306,11 @@
       "description": "Designs, provisions, migrates, queries, and troubleshoots relational PostgreSQL databases using Firebase SQL Connect. Do NOT use for general application or database persistence requests without an explicit SQL/relational requirement, or for NoSQL document use cases—Cloud Firestore (`firebase-integration`) is the default. Use ONLY if the user explicitly requests PostgreSQL, Postgres, MySQL, MariaDB, SQL Server, SQL, an RDBMS, a relational or managed relational database, Firebase SQL, Firebase SQL Connect, Cloud SQL, SQL tooling or extensions (Drizzle, Prisma, pgvector), SQL DDL schemas (tables, foreign keys, indexes, RLS policies), triaging Postgres or Cloud SQL logs/`ALERT` entries (`cloudsqladmin`, `firebasesuperuser`, `postgres.log`) or Cloud Logging filters for a Firebase SQL / Cloud SQL instance, or works with an existing Firebase SQL service or `sql/migrations/` directory.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "أتمتة وربط الاستعلامات وSQL عبر google-cloud-agy-remote-beta (firebase sql).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط الاستعلامات وSQL",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/firebase-write-rules",
@@ -223,7 +319,11 @@
       "description": "Generates and hardens Firestore security rules (firestore.rules) with an assumed data model, principal access matrix, schema and size validators, multi-user identity checks, and independent sub-agent security scoring. Use when creating, updating, or fixing Firestore security rules for a Firebase project. Don't use for deploying rules (use firebase-rules-deploy) or standalone rules scoring (use firebase-score-rules).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "نشر وإطلاق قواعد البيانات عبر google-cloud-agy-remote-beta (firebase write rules).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق قواعد البيانات",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/gcloud",
@@ -232,7 +332,11 @@
       "description": "Provides safety-critical validation, guardrails, and data reduction for Google Cloud SDK (gcloud) CLI operations across Google Cloud Platform (GCP) services and infrastructure. Use when planning, generating, constructing, proposing, describing, writing, or executing any gcloud CLI commands or shell scripts (such as deploy.sh) - including when answering questions about gcloud syntax, flags, field projections (--format, --filter, --sort-by, --limit), non-interactive execution (--quiet), or headless auth recovery. Don't use when writing client library code or raw REST/gRPC requests, or for third-party non-Google Cloud CLIs or pure local source code or firestore.rules edits that do not invoke gcloud.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "نشر وإطلاق أوامر سطر الأوامر CLI عبر google-cloud-agy-remote-beta (gcloud).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق أوامر سطر الأوامر CLI",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/get-project",
@@ -241,7 +345,11 @@
       "description": "Finds the active Google Cloud / Firebase project ID (.firebaserc, then firebase-applet-config.json, then gcloud), sets or switches the project in both .firebaserc and gcloud, lists accessible projects, and provisions a new project when none is configured. Use when determining the current project ID, switching projects, listing accessible projects, or creating a project when none exists. Don't use for configuring billing (use add-billing).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تشغيل وإدارة «get project» ضمن بناء ونشر التطبيقات على Google Cloud و Cloud Run.",
+      "use_case_ar": "عند العمل على get project في google-cloud-agy-remote-beta",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/google-cloud-onboarding",
@@ -250,7 +358,11 @@
       "description": "Gets a developer started on Google Cloud: verifies connected gcloud credentials, then gets them a project to work in, defaulting to a free Starter Tier project with no billing account, or reusing an existing project, or creating a standard billed project. Use when the user is new to Google Cloud, has no project or account, asks to set up Google Cloud, or asks which project to use before building or deploying. Don't use for switching between existing projects (use get-project), upgrading a Starter Tier project (use add-billing), or enterprise organization setup.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إعداد وتخصيص «cloud onboarding» ضمن بناء ونشر التطبيقات على Google Cloud و Cloud Run.",
+      "use_case_ar": "عند العمل على cloud onboarding في google-cloud-agy-remote-beta",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/google-cloud-recipe-auth",
@@ -259,7 +371,11 @@
       "description": "Guides authenticating and authorizing to Google Cloud services and APIs across human users, service identities, Application Default Credentials (ADC), Workload Identity Federation (WIF), IAM roles, and short-lived credentials. Use when configuring local or production authentication, setting up service accounts or keyless cross-cloud access, granting least-privilege IAM roles, or diagnosing Google Cloud permission errors. Don't use for Firebase end-user sign-in flows in web or mobile apps (use firebase-integration instead).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تشغيل وإدارة المصادقة والهوية والصلاحيات عبر google-cloud-agy-remote-beta (cloud recipe auth).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة المصادقة والهوية والصلاحيات",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/google-maps-platform",
@@ -268,7 +384,11 @@
       "description": "Use when a request names Google Maps, or when the user asks for a real-world map, place/nearby search, routing or live-location feature: GPS tracking/location/coordinates, lat/long, real-time/current location, geolocation, geotagging, vehicle/delivery/fleet tracking, interactive map, map view/pins, map integration/embed, store locator, restaurants/attractions near me, open-now filters, get directions, route planning, transit/bus routes, turn-by-turn navigation, travel time/commute, cab/taxi booking, trip planner/itinerary, real estate listings, location-based apps, geofencing, GIS/geospatial/GeoJSON layers, satellite/3D/Street View, street-address autocomplete, or local weather forecasts, air quality, pollen. Handles Google Maps Platform API key setup: gets a free Maps Demo Key or gets an API key from a project connected to your Cloud billing account. Don't use when only deploying a ready service with no Maps code or key/restriction changes (use cloud-run-deploy).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "نشر وإطلاق الخرائط والمواقع عبر google-cloud-agy-remote-beta (maps platform).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق الخرائط والمواقع",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/starter-tier-state",
@@ -277,7 +397,11 @@
       "description": "Classifies a Google Cloud project as Starter Tier or a standard GCP project (customer-created, or an upgraded Starter Tier project) by its effective system tag, states the service-enablement and billing rules for each, and checks Starter Tier eligibility / onboards a new Starter Tier project with gcloud alpha express. Use when checking a project's tier, deciding whether gcloud services enable is allowed or the request must go to the upgrade or billing flow, or onboarding a user when no project exists. Don't use for upgrading a Starter Tier project or attaching a billing account (use the add-billing skill), setting preferred region tags (use the canonical-location skill), deploying to Cloud Run (use the cloud-run-deploy skill), or authoring, scoring, or deploying Firestore security rules.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "نشر وإطلاق العملاء وجهات الاتصال عبر google-cloud-agy-remote-beta (starter tier state).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق العملاء وجهات الاتصال",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-agy-remote-beta/workspace-integration",
@@ -286,7 +410,11 @@
       "description": "Connects web applications to a user's personal or work Google Workspace data (Google Drive, Docs, Sheets, Slides, Calendar, Gmail, Forms, Tasks, and Google Picker) using client-side Google Identity Services (GSI) and OAuth 2.0. Use when the user wants to make an app from their calendar or to-dos, use a spreadsheet as a database, read or export documents and slide decks, triage or send emails, collect or analyze survey responses from a form, let users pick files from their Drive, or integrate with those 9 end-user Workspace APIs. Don't use for standalone app-owned cloud databases with no user spreadsheet (use firebase-integration / Firestore), Workspace domain admin tools, or Starter Tier upgrades and API enablement (use add-billing and starter-tier-state).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تشخيص وحل مشكلات المستندات والتوثيق عبر google-cloud-agy-remote-beta (workspace integration).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات المستندات والتوثيق",
+      "plugin_ar": "بناء ونشر التطبيقات على Google Cloud و Cloud Run",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-agy-remote-beta.md"
     },
     {
       "id": "google-cloud-developer/finding-google-skills",
@@ -295,7 +423,11 @@
       "description": "Google platform decision and setup guidance, loaded on demand from Google's skill catalog. Use when a developer is choosing or setting up part of their stack, such as where to run a service, a database, storage, messaging, authentication, analytics, ads, or AI model serving, and a Google product is a reasonable candidate - whether or not a vendor is named - or when a request names a Google product or API. Brings in the matching Google skill so the answer can weigh Google options, their trade-offs, and when they are not the right fit. Skip when the stack is already settled on another provider and no Google product is named, or the task involves no platform choice.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إعداد وتخصيص «finding google skills» ضمن أدوات مطوري Google Cloud والخدمات السحابية.",
+      "use_case_ar": "عند العمل على finding google skills في google-cloud-developer",
+      "plugin_ar": "أدوات مطوري Google Cloud والخدمات السحابية",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-developer.md"
     },
     {
       "id": "google-cloud-developer/gcloud",
@@ -304,7 +436,11 @@
       "description": "Provides safety-critical validation, guardrails, and data reduction for gcloud CLI operations across Google Cloud Platform (GCP) services and infrastructure. Use when planning, generating, constructing, proposing, describing, or executing any gcloud CLI commands - including when answering questions about gcloud syntax, or formatting flags. Don't use when writing Google Cloud client library code or raw REST/gRPC API requests.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تشغيل وإدارة أوامر سطر الأوامر CLI عبر google-cloud-developer (gcloud).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة أوامر سطر الأوامر CLI",
+      "plugin_ar": "أدوات مطوري Google Cloud والخدمات السحابية",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-developer.md"
     },
     {
       "id": "google-cloud-developer/google-cloud-recipe-auth",
@@ -313,7 +449,11 @@
       "description": "Provides expert guidance on Identity and Access Management (IAM) and authenticating and authorizing to Google Cloud services and APIs, covering human users, service identities, Application Default Credentials (ADC), and best practices for secure access.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تأمين وإدارة صلاحيات المصادقة والهوية والصلاحيات عبر google-cloud-developer (cloud recipe auth).",
+      "use_case_ar": "عند الحاجة إلى تأمين وإدارة صلاحيات المصادقة والهوية والصلاحيات",
+      "plugin_ar": "أدوات مطوري Google Cloud والخدمات السحابية",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-developer.md"
     },
     {
       "id": "google-cloud-developer/google-cloud-recipe-onboarding",
@@ -322,7 +462,11 @@
       "description": "Guides a developer's first steps on Google Cloud, covering account creation, billing setup, project management, and deploying a first resource. Use when a new developer wants to initialize their first Google Cloud project, configure billing, and verify deployment. Don't use for enterprise organization setup (use Google Cloud Setup guided flow for that instead). Don't use for complex multi-project architectures.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق فواتير الموردين عبر google-cloud-developer (cloud recipe onboarding).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق فواتير الموردين",
+      "plugin_ar": "أدوات مطوري Google Cloud والخدمات السحابية",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-developer.md"
     },
     {
       "id": "google-cloud-developer/retrieving-developer-knowledge",
@@ -331,7 +475,11 @@
       "description": "Searches, retrieves, and synthesizes official Google developer documentation across Google Cloud, AI/Gemini, Android, Chrome, Web, Flutter, Go, Firebase, and other Google developer platforms. Integrates with the Developer Knowledge MCP server (search_documents, get_documents, answer_query) or the Developer Knowledge REST API fallback. Use when searching for gcloud CLI commands, API syntax, IAM permissions, official documentation, architectural comparisons, or product choice overviews. Don't use for local filesystem lookups or non-Google documentation.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تشغيل وإدارة الذكاء الاصطناعي والنماذج اللغوية عبر google-cloud-developer (retrieving developer knowledge).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "أدوات مطوري Google Cloud والخدمات السحابية",
+      "github_file": "categories/04-cloud-devops/plugins/google-cloud-developer.md"
     },
     {
       "id": "google_maps_platform/google-maps-platform",
@@ -340,7 +488,11 @@
       "description": "A collection of skills for architecting and implementing production-ready code using Google Maps Platform APIs and SDKs for any map, place, address, geocoding, routing/ETA (including eco-friendly routing), nearby search, 3D / Street View / static map, marker clustering, custom styling, drawing, geofencing, heatmap, or environmental (air-quality / pollen / solar / weather) feature — across Web, Android, iOS, and Web Services APIs. For prototyping, use the public Maps Demo Key — no billing setup and no Cloud project required, covering a growing set of the most popular Google Maps Platform APIs. For production, the skill prompts you to create and restrict your own key. All non-trivial code is grounded in freshly retrieved docs via the Google Maps Platform Code Assist service (no reliance on training-data memory).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء الخرائط والمواقع عبر google_maps_platform (google maps platform).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الخرائط والمواقع",
+      "plugin_ar": "خدمات الخرائط والمواقع والمسارات Google Maps",
+      "github_file": "categories/04-cloud-devops/plugins/google_maps_platform.md"
     },
     {
       "id": "harness-antigravity/ai-operations",
@@ -349,7 +501,11 @@
       "description": "Configure Harness AI-powered operations (AIDA) via MCP. Set up predictive failure analysis with ML models for memory leaks, disk exhaustion, connection pool saturation, and latency degradation. Configure intelligent alert correlation and noise reduction to reduce alert volume. Use when asked to set up predictive failure analysis, configure AI-powered alerting, reduce alert noise, or enable ML-based anomaly detection. Do NOT use for pipeline debugging (use debug-pipeline instead) or SLO management (use manage-slos instead). Trigger phrases: AIDA, predictive failure, alert correlation, noise reduction, anomaly detection, AI ops, predictive analysis, alert fatigue, ML alerting, intelligent alerting.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تشخيص وحل مشكلات الذكاء الاصطناعي والنماذج اللغوية عبر harness (ai operations).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/analyze-costs",
@@ -358,7 +514,11 @@
       "description": "Analyze cloud costs, find optimization opportunities, and track anomalies using Harness CCM via MCP. Use when user says \"cloud costs\", \"analyze costs\", \"cost optimization\", \"reduce spending\", \"cost report\", or asks about cloud bills.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تحليل ومراقبة وكلاء الذكاء الاصطناعي عبر harness (analyze costs).",
+      "use_case_ar": "عند الحاجة إلى تحليل ومراقبة وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/approve-exempt",
@@ -367,7 +527,11 @@
       "description": "Approve pending Harness STO security exemptions (waivers) at their current scope or elevate them to Project, Org, or Account scope. Users say \"approve\" for both in-scope approval and higher-scope elevation — do not require the word \"promote\". Supports approving one exemption or a mixed list where each row has a different approval scope. Default workflow lists pending exemptions in chat (paginated preview) so the user picks by row number — no copying from the Harness UI. Use when a user wants to approve, sign off on, or clear pending exemptions, waive approvals, org-wide approval, or account-wide approval. Trigger phrases: approve exempt, approve exemption, approve waiver, sign off exemption, clear pending exemption, approve for org, approve for account, org-wide approval, account-wide approval, pending exemptions.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "أتمتة وربط الأمن السيبراني والثغرات عبر harness (approve exempt).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط الأمن السيبراني والثغرات",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/audit-report",
@@ -376,7 +540,11 @@
       "description": "Generate audit reports and compliance trails using Harness audit trail data via MCP v2 tools. Track user actions, resource changes, authentication events, and access patterns across accounts, organizations, and projects. Use when asked to audit activity, generate compliance reports, investigate security incidents, review user actions, check change logs, or produce SOC2/GDPR/HIPAA audit evidence. Trigger phrases: audit report, audit trail, compliance audit, user activity log, change log, access audit, security investigation, who changed what, audit events.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق وكلاء الذكاء الاصطناعي عبر harness (audit report).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/chaos-dr-test",
@@ -385,7 +553,11 @@
       "description": "Use when working with Chaos Engineering steps inside a Harness pipeline. Covers ChaosFault, ChaosProbe, ChaosAction steps (DRTest stages), the Chaos step (DRTest stages), and DRTest stage/pipeline structure. Use when the user asks to add, modify, or create chaos steps, fault injection, probes, or disaster recovery test pipelines. Do not use for standalone Chaos Experiment create or edit; use chaos-experiment for those. Trigger phrases: DR test, DRTest pipeline, disaster recovery test, chaos step, ChaosFault step, ChaosProbe step, ChaosAction step.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "اختبار ومحاكاة الاختبارات البرمجية عبر harness (chaos dr test).",
+      "use_case_ar": "عند الحاجة إلى اختبار ومحاكاة الاختبارات البرمجية",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/chaos-experiment",
@@ -394,7 +566,11 @@
       "description": "Use when the user asks to create, edit, update, design, or configure a Harness Chaos Experiment — including faults, probes, actions, experiment YAML, fault injection, pod-delete, or resilience tests. Do not use for Chaos steps inside a pipeline or a DRTest stage; use chaos-dr-test for those. Do not use to run an experiment, list past runs, or inspect run results — call the Chaos MCP tools directly for those (see Performance Notes). Trigger phrases: chaos experiment, chaos engineering, resilience test, fault injection, pod-delete, chaos hub template.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق «chaos experiment» ضمن أتمتة خطوط التسليم المستمر CI/CD عبر Harness.",
+      "use_case_ar": "عند العمل على chaos experiment في harness",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/choose-metric",
@@ -403,7 +579,11 @@
       "description": "Recommend primary/guardrail metrics for an experiment or rollout, judged against a good-metric checklist. Checks existing metrics and event health, surfaces auto-created guardrails. Doesn't create or attach metrics — see create-metric / instrument-metric / manage-experiments. Trigger phrases: choose/pick a metric, primary metric, guardrail metric, what to monitor.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء المقاييس واللوحات والتحليلات عبر harness (choose metric).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء المقاييس واللوحات والتحليلات",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/cleanup-feature-flags",
@@ -412,7 +592,11 @@
       "description": "Remove a launched Harness FME feature flag from application code, keeping the treatment FME serves today, and open a pull request. Use when asked to remove a flag from code, hardcode the winning treatment after a rollout, or pay down flag debt for a specific flag. Do not use for finding stale flags (discover-feature-flags) or archiving and deleting flags in FME (manage-flag-lifecycle). Trigger phrases: remove flag from code, hardcode treatment, flag cleanup, flag debt, clean up feature flag.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "بحث واستخراج مفاتيح الميزات Feature Flags عبر harness (cleanup feature flags).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج مفاتيح الميزات Feature Flags",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/configure-agent-pr-attestation",
@@ -421,7 +605,11 @@
       "description": "Use when asked to set up PR attestation, install harness-scs attestation hook, configure agent attestor, troubleshoot why agent attestation isn't uploading, or reconfigure an existing attestation hook (different SCM, new cosign key, updated Harness identity). Trigger phrases: set up PR attestation, install harness-scs attestation hook, configure agent attestor, why isn't my agent attestation uploading, set up agent attestation, configure PR signing, install attestation hook, configure claude attestation.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إعداد وتخصيص وكلاء الذكاء الاصطناعي عبر harness (configure agent pr attestation).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/configure-container-scan",
@@ -430,7 +618,11 @@
       "description": "Add container image scanning steps to existing Harness pipelines using Harness STO scanners. Supports Harness SCA (default), Aqua Trivy, Grype, Snyk, Prisma Cloud, Anchore, Black Duck, and Wiz. Supports Docker Hub, ECR, GCR, and other Third-Party registries as well as Harness and Local registries. Can insert the scan step into an existing CI stage or create a dedicated SecurityTests stage. Use when asked to add container scanning, configure image scanning, set up SCA for Docker images, scan container images for vulnerabilities, or add container security checks to a pipeline. Trigger phrases: add container scan, scan docker image, configure image scanning, set up SCA, add vulnerability scan for container, scan container before deploy, add Trivy scan, add Grype scan, add Snyk container scan.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق الصور والرسوميات عبر harness (configure container scan).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الصور والرسوميات",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/configure-dast-scan",
@@ -439,7 +631,11 @@
       "description": "Add Dynamic Application Security Testing (DAST) steps to existing Harness pipelines using Harness STO scanners. Supports API DAST / Traceable (default), Burp Suite Enterprise, ZAP (OWASP), Nikto, and Nmap. Scans running application instances for vulnerabilities including API security issues, injection flaws, misconfigurations, and exposed services. Can insert the scan step into an existing CI or SecurityTests stage or create a dedicated SecurityTests stage. Use when asked to add DAST scanning, configure dynamic application testing, set up API security scanning, scan a running application, or add runtime security testing to a pipeline. Trigger phrases: add DAST scan, dynamic application security testing, API DAST, configure Traceable, scan running app, add Burp Suite scan, add ZAP scan, add Nikto scan, runtime security scan, API security scan.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق خطوط المعالجة وسير العمل عبر harness (configure dast scan).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق خطوط المعالجة وسير العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/configure-repo-scan",
@@ -448,7 +644,11 @@
       "description": "Configure code scanning in Harness pipelines using STO security scanners. Helps identify where to inject SAST/SCA scanning steps into existing pipelines, recommends appropriate scanners, and configures them with proper connector references. Use when asked to add code scanning, configure security scans, set up SAST/SCA, integrate vulnerability scanning, or add security checks to a pipeline. Trigger phrases: add code scanner, configure repo scan, set up SAST, add security scan, configure vulnerability scanning, integrate scanner.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق خطوط المعالجة وسير العمل عبر harness (configure repo scan).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق خطوط المعالجة وسير العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/configure-secret-scan",
@@ -457,7 +657,11 @@
       "description": "Add secret detection scanning steps to existing Harness pipelines using STO security scanners. Detects exposed credentials, API keys, tokens, and sensitive data in code repositories. Supports Harness Code (default, native, unified SAST/SCA/secret detection), Gitleaks (standalone secret scanner, open-source), Semgrep, Snyk, SonarQube, Checkmarx, Fossa, Aqua Trivy, and Wiz. Only works with existing pipelines that have a codebase connector configured. Use when asked to add secret scanning, detect exposed secrets, find leaked API keys, configure secret detection, or scan code for credentials. Trigger phrases: add secret scan, detect secrets, find leaked credentials, configure secret detection, scan for exposed API keys, add Gitleaks, secret scanning pipeline.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق المتغيرات وإعدادات البيئة عبر harness (configure secret scan).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق المتغيرات وإعدادات البيئة",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-agent",
@@ -466,7 +670,11 @@
       "description": "Create and update Harness AI agent instances - standalone templates for agentic workflows in pipelines. Use when asked to create agent, update agent, modify agent spec, build autonomous systems, or work with AI agents.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء وكلاء الذكاء الاصطناعي عبر harness (create agent).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-agent-template",
@@ -475,7 +683,11 @@
       "description": "Generate Harness Agent Template files for AI-powered automation agents. Produces metadata.json, pipeline.yaml (v1 syntax), and wiki.MD files. Agents automate tasks like code review, security scanning, test generation, and documentation. This is a YAML generation skill. Use when asked to create an agent template, build an AI agent, create an automation agent, generate agent pipeline files, or set up a Harness agent. Trigger phrases: create agent template, agent template, AI agent, automation agent, build agent, code review agent, security scanner agent, Harness agent.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء وكلاء الذكاء الاصطناعي عبر harness (create agent template).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-connector",
@@ -484,7 +696,11 @@
       "description": "Generate Harness Connector YAML for integrations and create/test via MCP. Use when user says \"create connector\", \"git connector\", \"aws connector\", \"docker connector\", \"cloud connector\", or wants to connect Harness to external services.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء وكلاء الذكاء الاصطناعي عبر harness (create connector).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-environment",
@@ -493,7 +709,11 @@
       "description": "Generate Harness Environment YAML for deployment targets and create via MCP. Supports PreProduction and Production types with environment variables, manifest overrides, and multi-environment setup (dev, staging, prod). Use when asked to create an environment, set up staging, configure production, define deployment targets, or manage environment overrides. Trigger phrases: create environment, deployment environment, setup dev, setup staging, setup production, environment variables, environment overrides.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء المتغيرات وإعدادات البيئة عبر harness (create environment).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء المتغيرات وإعدادات البيئة",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-experiment",
@@ -502,7 +722,11 @@
       "description": "Thin compatibility entrypoint for creating a new Harness FME experiment. Invokes manage-experiments' Create experiment flow directly - same scope, parent/environment resolution, hypothesis, metrics, treatments, window, and rule - and returns the created experiment id plus verification. Use when asked to create an experiment, set up an A/B test, or design a new experiment. Do NOT use for updating, pausing, resuming, completing, archiving, or deleting an experiment (manage-experiments), or for explaining results (review-experiment-results). Trigger phrases: create experiment, set up an A/B test, design an experiment, launch a test, new experiment for X.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء «create experiment» ضمن أتمتة خطوط التسليم المستمر CI/CD عبر Harness.",
+      "use_case_ar": "عند العمل على create experiment في harness",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-feature-flag",
@@ -511,7 +735,11 @@
       "description": "Create a new Harness FME feature flag and its per-environment definitions with a safe default, following the project's naming and tagging conventions. Use when asked to create a feature flag, add a flag, set up a new FME flag, or initialize flag targeting. Flag/definition writes only: does not gate application code (instrument-feature-flag) and is not a first-time onboarding entry point (feature-flag-onboarding). Do not use for updating existing flag targeting (update-flag-targeting), deep analysis of a single flag (explain-flag), listing/discovering flags (discover-feature-flags), flag lifecycle like archive/delete (manage-flag-lifecycle), segments (manage-segments), experiments (manage-experiments), pipeline rollouts (fme-pipeline), or removing flags from code (cleanup-feature-flags). Trigger phrases: create feature flag, add flag, new flag, set up flag, FME flag create, initialize flag.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء مفاتيح الميزات Feature Flags عبر harness (create feature flag).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء مفاتيح الميزات Feature Flags",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-infrastructure",
@@ -520,7 +748,11 @@
       "description": "Generate Harness Infrastructure Definition YAML for deployment targets and create via MCP. Use when user says \"create infrastructure\", \"infrastructure definition\", \"k8s cluster config\", \"deployment target\", or wants to configure where workloads run.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء وكلاء الذكاء الاصطناعي عبر harness (create infrastructure).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-metric",
@@ -529,7 +761,11 @@
       "description": "Create a Harness FME metric: helps decide what to measure, suggests candidate metrics from application code, resolves traffic type and event type IDs, drafts the payload, then creates. Use when asked to create or define a new metric, decide what to measure, or get metric suggestions from application code. Doesn't attach metrics to experiments (manage-experiments) or add the tracking call (instrument-metric). Trigger phrases: create/define a metric, new metric, what metrics should we create, suggest metrics.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء المقاييس واللوحات والتحليلات عبر harness (create metric).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء المقاييس واللوحات والتحليلات",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-pipeline",
@@ -538,7 +774,11 @@
       "description": "Generate Harness v0 Pipeline YAML for CI/CD workflows and create them via MCP. Supports CI stages (build, test, Docker push), CD stages (Kubernetes, Helm, ECS, serverless), approval gates, parallel execution, matrix strategies, and failure rollback. Use when asked to create a pipeline, build pipeline, deployment pipeline, CI/CD workflow, or set up Harness pipelines. Do NOT use for v1 simplified pipelines (use create-pipeline-v1) or FME flag rollout stages (use fme-pipeline). Trigger phrases: create pipeline, build pipeline, deployment pipeline, CI/CD, Harness pipeline, Kubernetes deploy pipeline.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء خطوط المعالجة وسير العمل عبر harness (create pipeline).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء خطوط المعالجة وسير العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-pipeline-v1",
@@ -547,7 +787,11 @@
       "description": "Generate Harness v1 simplified Pipeline YAML using the new concise syntax with flat structure, ${{ }} expressions, script field, and action steps. Supports CI stages (run, run-test, background), CD stages (service/environment with action steps for K8s, Helm, ECS), approval (stage-level and inline), parallel execution, matrix/for/while strategies, caching, volumes, and templates. Use when asked for a v1 pipeline, simplified pipeline, new pipeline format, or when user specifically requests v1 syntax. Do NOT use for v0/standard pipelines (use create-pipeline). Trigger phrases: v1 pipeline, simplified pipeline, new pipeline format, create v1, modern pipeline syntax.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء خطوط المعالجة وسير العمل عبر harness (create pipeline v1).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء خطوط المعالجة وسير العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-policy",
@@ -556,7 +800,11 @@
       "description": "Create OPA governance policies for Harness via MCP. Define policies that enforce compliance rules on pipelines, services, environments, feature flags, artifacts, code repositories, templates, SBOM, security tests, Terraform, GitOps, connectors, secrets, and more. Use when asked to create, write, fix, or explain an OPA policy, Rego rule, deny rule, governance policy, compliance rule, or policy-as-code for any Harness entity. Trigger phrases: create policy, OPA policy, governance policy, compliance rule, rego policy, deny rule, enforce policy, security policy, supply chain governance.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء وكلاء الذكاء الاصطناعي عبر harness (create policy).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-sbom",
@@ -565,7 +813,11 @@
       "description": "Add an SBOM (Software Bill of Materials) generation step to an existing Harness pipeline using Harness SCS SscaOrchestration (SBOM Orchestration). Supports container images and code repositories. Sources: docker, ECR, GCR, GAR, ACR, Harness AR (har), repository, and local workspace. Syft or cdxgen, SPDX or CycloneDX, optional SBOM attestation. Only works with existing pipelines. Use when asked to create an SBOM, generate a bill of materials, add SBOM to a pipeline, scan a container image or repo for components, or set up SBOM Orchestration. Trigger phrases: create SBOM, generate SBOM, add SBOM step, SBOM for image, SBOM for repo, scan for dependencies, SBOM Orchestration, add Generate SBOM step.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء فواتير الموردين عبر harness (create sbom).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء فواتير الموردين",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-secret",
@@ -574,7 +826,11 @@
       "description": "Generate Harness Secret definitions and manage secrets via MCP v2 tools. Supports SecretText, SecretFile, SSHKey, and WinRmCredentials types with configurable secret managers (Harness built-in, HashiCorp Vault, AWS Secrets Manager, Azure Key Vault, GCP Secret Manager). Use when asked to create a secret, store credentials, manage API keys, set up SSH keys, configure WinRM credentials, rotate secrets, or reference secrets in pipelines. Trigger phrases: create secret, secret text, secret file, SSH key, API key, password, credentials, secret manager, store secret.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء المتغيرات وإعدادات البيئة عبر harness (create secret).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء المتغيرات وإعدادات البيئة",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-service",
@@ -583,7 +839,11 @@
       "description": "Generate Harness Service YAML for deployable workloads and create via MCP. Supports Kubernetes, Helm, ECS, Serverless, SSH, and WinRm deployment types with artifact sources from Docker Hub, ECR, GCR, ACR, Nexus, and S3. Use when asked to create a service, define a Kubernetes service, set up a Helm chart deployment, configure an ECS service, or define what gets deployed. Trigger phrases: create service, service definition, Kubernetes service, Helm service, ECS service, deployment service, artifact source.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء وكلاء الذكاء الاصطناعي عبر harness (create service).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-template",
@@ -592,7 +852,11 @@
       "description": "Generate Harness v0 Template YAML for reusable pipeline components (Step, Stage, Pipeline, StepGroup) and create them via MCP. Use when asked to create a template, build a step template, stage template, pipeline template, or reusable step. Do NOT use for checking template usage or references (use template-usage instead). Trigger phrases: create template, step template, stage template, pipeline template, reusable step, template YAML.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء وكلاء الذكاء الاصطناعي عبر harness (create template).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/create-trigger",
@@ -601,7 +865,11 @@
       "description": "Generate Harness Trigger YAML for automated pipeline execution and create via MCP. Use when user says \"create trigger\", \"webhook trigger\", \"cron trigger\", \"scheduled build\", \"artifact trigger\", or wants pipelines to run automatically.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء وكلاء الذكاء الاصطناعي عبر harness (create trigger).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/dbops-changeset",
@@ -610,7 +878,11 @@
       "description": "Generates Liquibase database changesets via a structured workflow: resolve schema+instance (from context or via API discovery), confirm DB engine type, generate Liquibase YAML, and present for HITL review with Accept / Deny / Accept & Commit actions. Use when asked to create, modify, or drop database tables, columns, indexes, or constraints as a Liquibase changeset, generate a database migration, or fix a failed migration. Supports update mode (refine existing changeset) and error-recovery mode (fix a failed migration).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تشخيص وحل مشكلات قواعد البيانات عبر harness (dbops changeset).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات قواعد البيانات",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/debug-pipeline",
@@ -619,7 +891,11 @@
       "description": "Diagnose Harness pipeline executions via MCP. Analyzes any execution (failed or successful) to produce structured reports with stage/step breakdown, timing, bottlenecks, failure details, chained pipeline drill-down, and execution logs. Use when asked to debug a pipeline, investigate a failure, find out why a build failed, analyze pipeline errors, check execution logs, review execution performance, or find bottlenecks. Trigger phrases: debug pipeline, pipeline failed, why did my build fail, analyze failure, pipeline error, execution logs, fix pipeline, execution bottleneck, slow pipeline.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تشخيص وحل مشكلات خطوط المعالجة وسير العمل عبر harness (debug pipeline).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات خطوط المعالجة وسير العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/deployment-readiness",
@@ -628,7 +904,11 @@
       "description": "Assess deployment readiness via Harness MCP. Run pre-deployment readiness checks with go/no-go recommendations, analyze environment drift between source and target environments, and provide data-driven canary rollout decisions. Use when asked to check if a service is ready to deploy, compare environments before deployment, or decide whether to promote a canary. Do NOT use for running pipelines (use run-pipeline instead) or debugging failures (use debug-pipeline instead). Trigger phrases: deployment readiness, ready to deploy, pre-deploy check, environment drift, canary decision, promote canary, rollback canary, go no-go, deployment checklist, production readiness, canary analysis.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق النشر والـ CI/CD عبر harness (deployment readiness).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق النشر والـ CI/CD",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/discover-feature-flags",
@@ -637,7 +917,11 @@
       "description": "Audit Harness FME feature flags across a project. Read-only; never writes. Four modes: inventory (list flags with metadata), rollout-report (per-env rollout state with stalled-promotion detection across a confirmed env sequence), stale-audit (find flags with no impressions via lastImpressionAt), pattern-search (find flags whose rule conditions structurally match an attribute name, matcher type, literal value, segment reference, or flag dependency — not a text grep). Use when asked to \"show me all flags\", \"which flags are stale\", \"what flags are rolled out\", \"flag inventory\", \"flag health\", \"cleanup candidates\", \"find flags targeting segment X\", \"which flags depend on flag Y\", or \"find flags with rule matching attribute Z\". Do not use for single-flag deep dive (explain-flag), creating flags (create-feature-flag), updating targeting (update-flag-targeting), archiving/deleting (manage-flag-lifecycle), pipeline rollouts (fme-pipeline), or code removal (cleanup-feature-flags).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "بحث واستخراج مفاتيح الميزات Feature Flags عبر harness (discover feature flags).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج مفاتيح الميزات Feature Flags",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/dora-metrics",
@@ -646,7 +930,11 @@
       "description": "Generate DORA metrics and engineering performance reports using Harness SEI via MCP. Track deployment frequency, lead time, change failure rate, and MTTR. Use when user says \"DORA metrics\", \"deployment frequency\", \"lead time\", \"engineering metrics\", or asks about team performance.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء المقاييس واللوحات والتحليلات عبر harness (dora metrics).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء المقاييس واللوحات والتحليلات",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/enforce-sbom",
@@ -655,7 +943,11 @@
       "description": "Add an SBOM Policy Enforcement (SscaEnforcement / CdSscaEnforcement) step to an existing Harness pipeline to verify SBOM attestations and apply OPA SBOM policy sets. Supports CI, Security, and CD (Deployment) including CI-only pipelines — if no Deploy stage exists, add one via Phase 3b (service, environment, infra, containerized step group) then place CdSscaEnforcement before deploy. Supports container images and repositories from Artifact Registry, Third-Party registries (docker, ECR, GCR, GAR, ACR), and Git. Matches Pipeline Studio SBOM Policy Enforcement UI. Only works with existing pipelines (may append a Deploy stage). Use when asked to enforce SBOM policies, add SBOM policy enforcement, verify SBOM attestation in pipeline, or block non-compliant components. Trigger phrases: enforce SBOM, SBOM policy enforcement, SBOM policy step, verify SBOM policy, SscaEnforcement, add policy enforcement after SBOM.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق خطوط المعالجة وسير العمل عبر harness (enforce sbom).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق خطوط المعالجة وسير العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/enforce-slsa",
@@ -664,7 +956,11 @@
       "description": "Add an SLSA Verification (SlsaVerification) step to an existing Harness pipeline to verify SLSA provenance attestations and optionally enforce OPA policy sets on provenance data. Supports CI and CD (Deployment) including CI-only pipelines — append a Deploy stage via Phase 3b when verifying before deploy. Supports Docker, ECR, GCR, GAR, ACR, HAR, and Local artifacts. Only works with existing pipelines. Use when asked to verify SLSA, enforce SLSA policies, add SLSA verification step, validate SLSA attestation, or gate deploy on SLSA provenance. Trigger phrases: enforce SLSA, SLSA verification, verify SLSA, SLSA policy enforcement, SlsaVerification, verify SLSA attestation, add SLSA verify step.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق خطوط المعالجة وسير العمل عبر harness (enforce slsa).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق خطوط المعالجة وسير العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/exempt-vuln",
@@ -673,7 +969,11 @@
       "description": "Create Harness STO security exemptions (waivers) for vulnerabilities found by SAST, SCA, DAST, secret, container, or IaC scanners. Works from both entry points in the Harness UI: the Vulnerabilities tab of a specific pipeline execution (Target, Pipeline, or Project scope) and the All Issues page (Project scope only). Supports single creates with per-row error tolerance and bulk creates of up to 100 issues in one all-or-none transaction. The requester is derived automatically from the authenticated user. Use when a user wants to exempt a vulnerability, waive a CVE, suppress a security finding, mark a finding as a false positive, accept the risk, or exempt several vulnerabilities at once. Trigger phrases: exempt vuln, exempt vulnerability, exempt CVE, waive vulnerability, create exemption, suppress security issue, false positive, accept risk, ignore CVE, bulk exempt.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء المتغيرات وإعدادات البيئة عبر harness (exempt vuln).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء المتغيرات وإعدادات البيئة",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/explain-flag",
@@ -682,7 +982,11 @@
       "description": "Explain a single FME feature flag in plain language: purpose, default rule, and per-environment targeting state, flagging inconsistencies across environments inline. A quick-lookup/explain capability, not a search across many flags - disambiguates when the name/key given is ambiguous. Doesn't create, kill, or modify anything - see update-flag-targeting for targeting changes, manage-flag-lifecycle for metadata/archive, discover-feature-flags for multi-flag questions, manage-experiments for experiments. Trigger phrases: what does this flag do, explain this flag, how is X configured, is X on in prod, what's targeted for X.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء مفاتيح الميزات Feature Flags عبر harness (explain flag).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء مفاتيح الميزات Feature Flags",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/feature-flag-onboarding",
@@ -691,7 +995,11 @@
       "description": "Orchestrate first-time Harness FME onboarding for one application. Confirm an already-enabled FME account/project, then pick one verified non-production environment; if none exists, hand off to an admin, not creating one. Detect the codebase's language and framework, then delegate code integration to instrument-feature-flag — never duplicating its wrapper design or creating the same flag twice. Verify two distinct named-treatment outcomes live through separately approved targeting changes when needed, not just default/fallback responses. Resumes from live state and a non-secret progress summary instead of a checkpoint file; never recreates a flag from uncertain absence or reuses a stale approval. Use when asked to onboard FME for an app, set up feature flags end-to-end, or prove a flag works live. Not for flag creation alone (create-feature-flag), code gating alone (instrument-feature-flag), targeting alone (update-flag-targeting), or metric/experiment setup.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق مفاتيح الميزات Feature Flags عبر harness (feature flag onboarding).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق مفاتيح الميزات Feature Flags",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/fme-pipeline",
@@ -700,7 +1008,11 @@
       "description": "Generate Harness pipelines with FeatureFlag or Custom stages for flag rollout scenarios: progressive ramp, multi-env promotion, beta cohorts, config promotion, bootstrap, retirement, segment sync, test targeting. Composes FmeFlag* steps with optional HarnessApproval/Wait/Jira/ServiceNow/metric gates. Use when asked to build a flag rollout pipeline, promote flags across environments, or automate flag lifecycle. Do not use for direct flag operations (update-flag-targeting) or general CI/CD (create-pipeline). Related: create-trigger (automate), run-pipeline (execute). Trigger phrases: FME pipeline, feature flag pipeline, flag rollout pipeline, progressive rollout, multi-environment promotion, flag bootstrap.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "أتمتة وربط خطوط المعالجة وسير العمل عبر harness (fme pipeline).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط خطوط المعالجة وسير العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/generate-slsa",
@@ -709,7 +1021,11 @@
       "description": "Add a SLSA Generation step (YAML type: provenance) to an existing Harness pipeline to generate SLSA provenance and optionally attest with Cosign (keyless, key-based, or Vault). Supports container images (Docker, ECR, GCR, GAR, ACR, HAR) and Harness Local Stage artifacts. Place after image build/push; run sequentially after SBOM steps, not in parallel. Only works with existing pipelines. Use when asked to generate SLSA, add SLSA provenance, SLSA Generation step, attest SLSA, or configure SLSA Level 3 provenance in a pipeline. Trigger phrases: generate SLSA, SLSA generation, add SLSA step, SLSA provenance, attest SLSA, SlsaGeneration, provenance step, SLSA attestation, add provenance step.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء خطوط المعالجة وسير العمل عبر harness (generate slsa).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء خطوط المعالجة وسير العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/gitops-status",
@@ -718,7 +1034,11 @@
       "description": "Monitor GitOps application health, sync status, and manage ArgoCD deployments via Harness MCP. Use when user says \"gitops status\", \"argocd status\", \"application sync\", \"gitops health\", \"is my app in sync\", or asks about GitOps applications.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تحليل ومراقبة وكلاء الذكاء الاصطناعي عبر harness (gitops status).",
+      "use_case_ar": "عند الحاجة إلى تحليل ومراقبة وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/incident-response",
@@ -727,7 +1047,11 @@
       "description": "Incident response and analysis via Harness MCP. Correlate incidents with recent deployments, assess blast radius and downstream service impact, and generate comprehensive postmortem documents. Use when asked to investigate an incident, determine if a deployment caused an issue, assess blast radius, or create a postmortem. Do NOT use for pipeline debugging (use debug-pipeline instead) or SLO management (use manage-slos instead). Trigger phrases: incident, deployment correlation, blast radius, postmortem, root cause, service impact, outage analysis, rollback decision, incident timeline, deployment caused, which deploy.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تشخيص وحل مشكلات الحوادث والاستجابة للأعطال عبر harness (incident response).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات الحوادث والاستجابة للأعطال",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/instrument-feature-flag",
@@ -736,7 +1060,11 @@
       "description": "Gate application code behind an existing Harness FME feature flag. Detect the app's language, framework and any existing flag wrapper first; ask only what that can't resolve (target app, subject identity, gating point, treatment/config/fallback names, extension needs). Prefer an existing wrapper; otherwise propose a thin, customer-extensible facade or hook — never a new framework or second SDK client — approved before editing. Map named treatments to branches with a safe, non-boolean-coerced fallback, then add tests at the wrapper and call-site boundary. New flags delegate to create-feature-flag with the one environment actually selected; missing targeting delegates to update-flag-targeting under fresh approval. Not for flag creation alone, metrics (choose-metric, create-metric, instrument-metric), or first-time onboarding (feature-flag-onboarding). Trigger phrases: gate this code behind a flag, add flag check, wire up getTreatment, add SDK evaluation call.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق مفاتيح الميزات Feature Flags عبر harness (instrument feature flag).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق مفاتيح الميزات Feature Flags",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/instrument-metric",
@@ -745,7 +1073,11 @@
       "description": "Wire up a track() call for a metric's event, placed at the real outcome, and verify it arrives. Doesn't create the metric (create-metric) or choose it (choose-metric). Trigger phrases: instrument this event, add a track call, wire up tracking, verify the event arrives.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق المقاييس واللوحات والتحليلات عبر harness (instrument metric).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق المقاييس واللوحات والتحليلات",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-artifacts",
@@ -754,7 +1086,11 @@
       "description": "Manage Harness Artifact Registry (AR) via MCP. Configure private registries for Docker, Helm, Maven, npm, and PyPI artifacts, set up upstream proxies for caching public images, configure RBAC and cross-region replication, and define security scanning policies with CVE thresholds and license compliance checks. Use when asked to set up an artifact registry, configure Docker or Helm repositories, manage artifact security scanning, or set up replication. Do NOT use for creating connectors to external registries (use create-connector instead). Trigger phrases: artifact registry, docker registry, helm repository, artifact security, image scanning, private registry, artifact replication, CVE threshold, license compliance, SBOM.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم وكلاء الذكاء الاصطناعي عبر harness (manage artifacts).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-cde",
@@ -763,7 +1099,11 @@
       "description": "Manage Harness Cloud Development Environments (CDE) via MCP. Configure on-demand development environments with pre-installed tooling, design standardized workspace templates for teams, set up auto-hibernation and cost controls, and manage environment lifecycle. Use when asked to set up cloud dev environments, create workspace templates, configure remote development, or manage CDE lifecycle and costs. Trigger phrases: cloud dev environment, CDE, remote development, workspace template, dev environment, gitpod, codespace, auto-hibernation, developer workspace, ephemeral environment.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم وكلاء الذكاء الاصطناعي عبر harness (manage cde).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-delegates",
@@ -772,7 +1112,11 @@
       "description": "Monitor and manage Harness Delegates via MCP. List delegates and check health status, manage delegate registration tokens (create, revoke, delete), and find which delegates are associated with a token. Use when asked about delegate status, delegate health, delegate connectivity, delegate tokens, or troubleshooting delegate issues. Trigger phrases: delegate status, delegate health, list delegates, delegate token, delegate connectivity, delegate troubleshooting, delegate down.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم وكلاء الذكاء الاصطناعي عبر harness (manage delegates).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-experiments",
@@ -781,7 +1125,11 @@
       "description": "Create, update (metrics, dates, description, hypothesis, baseline/comparison treatments, status), or delete Harness FME feature-flag experiments. Delegates metric selection to choose-metric, metric creation to create-metric, event wiring to instrument-metric, results to review-experiment-results, flag/definition prep to create-feature-flag and update-flag-targeting. Use when asked to create, modify, pause, resume, complete, or delete an experiment. Do not use for explaining results (review-experiment-results). Trigger phrases: create experiment, set up A/B test, design experiment, launch test, update experiment, pause/resume/complete experiment, delete experiment.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم مفاتيح الميزات Feature Flags عبر harness (manage experiments).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم مفاتيح الميزات Feature Flags",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-flag-lifecycle",
@@ -790,7 +1138,11 @@
       "description": "Manage metadata and lifecycle for a Harness FME feature flag: update description, tags, owners, rollout status; assess archive readiness (usage, experiments, dependents); archive/unarchive; delete definitions in one environment; delete the flag. Supports single flags or explicit small lists (≤ 20). Use when asked to change flag metadata, archive a flag, check if a flag is safe to archive, unarchive a flag, or delete a flag/definition. Do not use for targeting changes (update-flag-targeting), creating flags (create-feature-flag), discovering stale flags across a project (discover-feature-flags), removing flag code (cleanup-feature-flags), or rollout pipelines (fme-pipeline). Trigger phrases: update flag description, flag metadata, archive flag, unarchive flag, delete flag, archive readiness, is flag safe to archive, flag lifecycle.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم مفاتيح الميزات Feature Flags عبر harness (manage flag lifecycle).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم مفاتيح الميزات Feature Flags",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-freeze-windows",
@@ -799,7 +1151,11 @@
       "description": "Manage Harness deployment freeze windows via MCP. Create, list, get, update, and delete project-level freeze windows; toggle them Enabled/Disabled; and get or enable/disable the project-level global freeze. Use when asked about freeze windows, deployment freezes, change freezes, release blackouts, maintenance windows, holiday freezes, or to pause deployments. Trigger phrases: freeze window, deployment freeze, change freeze, release blackout, maintenance window, holiday freeze, pause deployments, block pipeline execution, global freeze.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم وكلاء الذكاء الاصطناعي عبر harness (manage freeze windows).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-iacm",
@@ -808,7 +1164,11 @@
       "description": "Manage Harness Infrastructure as Code Management (IaCM) via MCP. Configure Terraform workspaces with remote state and RBAC, set up continuous drift detection with auto-remediation, design multi-tier change approval workflows, and estimate infrastructure costs before deployment. Use when asked to manage Terraform workspaces, detect infrastructure drift, set up approval workflows for infrastructure changes, or estimate Terraform costs. Do NOT use for creating Harness infrastructure definitions (use create-infrastructure instead) or OPA policies (use create-policy instead). Trigger phrases: terraform, workspace, drift detection, infrastructure cost, IaCM, state management, change approval, terraform plan, infracost, infrastructure governance.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم وكلاء الذكاء الاصطناعي عبر harness (manage iacm).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-idp",
@@ -817,7 +1177,11 @@
       "description": "Manage Harness Internal Developer Portal (IDP) resources via MCP. Create service catalog templates, configure self-service environment provisioning workflows, generate service documentation, create Architecture Decision Records (ADRs), and design developer onboarding workflows. Use when asked to set up a service catalog, create self-service workflows, generate service docs, write ADRs, or onboard new developers. Do NOT use for service scorecards (use scorecard-review instead). Trigger phrases: service catalog, self-service, developer portal, IDP, onboarding workflow, ADR, architecture decision, service documentation, catalog template, developer experience, backstage.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم وكلاء الذكاء الاصطناعي عبر harness (manage idp).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-pull-requests",
@@ -826,7 +1190,11 @@
       "description": "Manage Harness Code pull requests via MCP. List, create, update, and merge PRs; add reviewers and submit review decisions (approve / request changes); post, update, and delete comments; read the discussion timeline; and check CI status. Use when asked to open a PR, merge a PR, approve a PR, leave a code review comment, request changes, assign reviewers, or inspect PR checks and activity. Trigger phrases: pull request, PR review, merge PR, approve PR, request changes, add reviewer, PR comments, PR checks, PR activity, code review.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم مجموعات وطلبات الـ API عبر harness (manage pull requests).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم مجموعات وطلبات الـ API",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-roles",
@@ -835,7 +1203,11 @@
       "description": "Manage Harness RBAC roles, role assignments, permissions, and resource groups via MCP v2 tools. List, create, update, and delete custom roles. View role assignments and permissions for users, groups, and service accounts. Use when asked to manage access control, assign roles, check permissions, create custom roles, review RBAC configuration, onboard users, or audit access. Trigger phrases: manage roles, RBAC, role assignment, user permissions, access control, custom role, resource group, who has access, grant access, revoke access.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم وكلاء الذكاء الاصطناعي عبر harness (manage roles).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-segments",
@@ -844,7 +1216,11 @@
       "description": "Create, inspect, and maintain Harness FME segments (STANDARD, LARGE, RULE_BASED). Manage metadata, select type-specific definition and membership workflows, and check referencing flags before every mutation. Use when asked to create a segment, add keys to a segment, list segments, update segment metadata, remove keys, replace keys, check segment usage, or delete segments. Do not use for making a flag USE a segment (update-flag-targeting), flag CRUD (create-feature-flag, manage-flag-lifecycle), or flag discovery (discover-feature-flags). Trigger phrases: create segment, add keys, list segments, segment membership, segment targeting, update segment, remove keys, replace segment keys, segment definition, check segment usage, delete segment.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم «manage segments» ضمن أتمتة خطوط التسليم المستمر CI/CD عبر Harness.",
+      "use_case_ar": "عند العمل على manage segments في harness",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-slos",
@@ -853,7 +1229,11 @@
       "description": "Assist with Harness Service Reliability Management (SRM) tasks that the MCP server currently supports: pulling recent deployments for incident correlation, generating on-call handover reports from deployment/execution history, and drafting operational runbooks. Use when asked about SLOs, error budgets, burn-rate alerts, on-call handover, runbooks, or incident triage. Do NOT use for DORA metrics (use dora-metrics instead) or chaos experiments (use chaos-experiment instead). Trigger phrases: SLO, SLI, error budget, burn rate, on-call handover, runbook, service reliability, incident response, on-call shift.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم المهام وقوائم العمل عبر harness (manage slos).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم المهام وقوائم العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-supply-chain",
@@ -862,7 +1242,11 @@
       "description": "Manage Harness Software Supply Chain Assurance (SSCA) via MCP. Configure automated SBOM generation with CycloneDX or SPDX formats, set up artifact signing and attestation with Cosign, define supply chain security policies using OPA, and track SLSA provenance levels. Use when asked to generate SBOMs, sign artifacts, enforce supply chain policies, track software provenance, or manage SLSA compliance. Do NOT use for OPA pipeline governance policies (use create-policy instead) or vulnerability scanning (use security-report instead). Trigger phrases: SBOM, software bill of materials, supply chain security, SLSA, artifact signing, cosign, provenance, attestation, CycloneDX, SPDX, supply chain policy.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم وكلاء الذكاء الاصطناعي عبر harness (manage supply chain).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/manage-users",
@@ -871,7 +1255,11 @@
       "description": "Manage Harness users, user groups, and service accounts via MCP. List and search users, create and manage user groups for team-based access, create service accounts for API automation, and view available permissions. Use when asked to list users, create a user group, manage service accounts, check who has access, or set up team permissions. Do NOT use for role assignments or resource groups (use manage-roles instead). Trigger phrases: list users, user group, service account, who has access, team permissions, add user to group, create service account.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إدارة وتنظيم وكلاء الذكاء الاصطناعي عبر harness (manage users).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/migrate-pipeline",
@@ -880,7 +1268,11 @@
       "description": "Migrate Harness pipelines from v0 to v1 simplified format via MCP tools. Converts expressions from angle-bracket to ${{ }} syntax, lowercases type names, simplifies structure, and preserves variables, failure strategies, and conditional logic. Use when asked to migrate a pipeline, convert v0 to v1, upgrade pipeline format, modernize pipeline syntax, or compare v0 vs v1. Trigger phrases: migrate pipeline, convert to v1, upgrade pipeline, v0 to v1, modernize pipeline, simplified format.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إعداد وتخصيص خطوط المعالجة وسير العمل عبر harness (migrate pipeline).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص خطوط المعالجة وسير العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/optimize-pipeline",
@@ -889,7 +1281,11 @@
       "description": "Optimize Harness CI/CD pipeline performance via MCP. Configure parallel test execution with Test Intelligence, design multi-layer caching strategies, analyze pipeline bottlenecks with stage-level timing breakdowns, optimize cache hit rates, and design monorepo CI pipelines with selective builds. Use when asked to speed up pipelines, improve cache hit rates, set up parallel testing, optimize build times, or configure monorepo builds. Do NOT use for creating new pipelines (use create-pipeline instead) or debugging failures (use debug-pipeline instead). Trigger phrases: pipeline speed, slow pipeline, cache hit rate, parallel tests, test intelligence, build optimization, caching strategy, monorepo pipeline, pipeline bottleneck, build speed.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "أتمتة وربط خطوط المعالجة وسير العمل وتحسين الأداء والسرعة عبر harness (optimize pipeline).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط خطوط المعالجة وسير العمل وتحسين الأداء والسرعة",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/pr-analysis",
@@ -898,7 +1294,11 @@
       "description": "Analyze pull request impact on Harness pipelines via MCP. Assess PR pipeline impact by identifying which pipelines, services, and environments are affected by code changes. Perform security-focused PR reviews checking for secrets, vulnerabilities, and compliance. Track PRs from merge through deployment to production verification. Use when asked to analyze PR impact, review PR security, or track a PR to production. Trigger phrases: PR impact, pull request analysis, PR security review, PR to production, merge impact, deployment tracking, code change impact, PR pipeline, which pipelines affected.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تحليل ومراقبة مجموعات وطلبات الـ API عبر harness (pr analysis).",
+      "use_case_ar": "عند الحاجة إلى تحليل ومراقبة مجموعات وطلبات الـ API",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/review-experiment-results",
@@ -907,7 +1307,11 @@
       "description": "Explain Harness FME experiment results: winner determination, statistical significance, guardrail metric impact, and data-quality caveats (low sample size, missing data). Classifies each metric's outcome and produces plain-language readout by default, surfacing underlying stats (p-value, CI, sample size) on request. Use when asked to explain, review, or interpret experiment results; \"did treatment X win\"; \"is this experiment significant\"; \"what happened to metric Y in this experiment\"; or \"should we ship this experiment\". Do NOT use for changing experiments (manage-experiments), choosing metrics (choose-metric), or diagnosing bias (SRM root cause, peeking, Simpson's paradox). Trigger phrases: experiment results, readout, winner, statistical significance, guardrail metric, ship this experiment.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إرشاد ومراجعة المقاييس واللوحات والتحليلات عبر harness (review experiment results).",
+      "use_case_ar": "عند الحاجة إلى إرشاد ومراجعة المقاييس واللوحات والتحليلات",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/run-pipeline",
@@ -916,7 +1320,11 @@
       "description": "Execute and monitor Harness pipeline runs via MCP tools. Find pipelines, provide runtime inputs, trigger executions, monitor progress, handle approvals, retry failures, and abort running or stuck executions. Use when asked to run a pipeline, execute a deployment, trigger a build, start a pipeline, deploy a service, check execution status, approve a pipeline, or abort/stop/interrupt executions. Trigger phrases: run pipeline, execute pipeline, deploy, start build, trigger pipeline, check execution, approve deployment, retry failed pipeline, abort execution, stop pipeline, interrupt execution, kill stuck pipeline.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "أتمتة وربط خطوط المعالجة وسير العمل عبر harness (run pipeline).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط خطوط المعالجة وسير العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/scorecard-review",
@@ -925,7 +1333,11 @@
       "description": "Review service maturity scorecards and compliance using Harness IDP via MCP. Check production readiness, security, and documentation scores. Use when user says \"scorecard\", \"service maturity\", \"production readiness\", \"compliance score\", or asks about service health scores.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إرشاد ومراجعة وكلاء الذكاء الاصطناعي عبر harness (scorecard review).",
+      "use_case_ar": "عند الحاجة إلى إرشاد ومراجعة وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/security-report",
@@ -934,7 +1346,11 @@
       "description": "Generate security compliance reports using Harness SCS and STO via MCP. Analyze vulnerabilities, SBOMs, and manage exemptions. Use when user says \"security report\", \"vulnerabilities\", \"SBOM\", \"security scan\", \"compliance check\", or asks about application security.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "تحليل ومراقبة الأمن السيبراني والثغرات عبر harness (security report).",
+      "use_case_ar": "عند الحاجة إلى تحليل ومراقبة الأمن السيبراني والثغرات",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/sei-analytics",
@@ -943,7 +1359,11 @@
       "description": "Advanced engineering analytics via Harness Software Engineering Insights (SEI) MCP. Configure sprint velocity and estimation accuracy tracking, engineering investment allocation breakdowns, sprint planning with capacity forecasts, and release readiness assessments. Use when asked about sprint analytics, investment allocation, sprint planning, capacity forecasting, or release readiness. Do NOT use for DORA metrics (use dora-metrics instead). Trigger phrases: sprint velocity, sprint analytics, investment allocation, capacity planning, sprint forecast, release readiness, engineering productivity, estimation accuracy, sprint planning, scope creep, code quality trends.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "نشر وإطلاق المقاييس واللوحات والتحليلات عبر harness (sei analytics).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق المقاييس واللوحات والتحليلات",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/sign-artifact",
@@ -952,7 +1372,11 @@
       "description": "Add an Artifact Signing (SscaArtifactSigning) step to an existing Harness pipeline to Cosign-sign container or local-stage artifacts with keyless, key-based, or Vault signing. Supports Third-Party registries (Docker, ECR, GCR, GAR, ACR), Harness Artifact Registry (HAR), and Harness Local Stage artifacts. Place after image build/push; optionally upload .sig to the registry. Only works with existing pipelines. Use when asked to sign artifacts, add artifact signing, Cosign sign image, attach signature to registry, or configure SscaArtifactSigning. Trigger phrases: sign artifact, artifact signing, sign image, Cosign sign, add signing step, SscaArtifactSigning, attach signature, sign container image, HAR signing.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء خطوط المعالجة وسير العمل عبر harness (sign artifact).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء خطوط المعالجة وسير العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/template-usage",
@@ -961,7 +1385,11 @@
       "description": "Track Harness template dependencies, usage, and adoption via MCP v2 tools. Find which pipelines or other templates reference a given template, analyze update impact, identify unused templates, and compare version adoption. Use when asked about template usage, template references, template dependencies, impact analysis before updating a template, finding unused templates, or tracking template adoption across projects. Trigger phrases: template usage, who uses template, template references, template dependencies, template impact, unused templates, template adoption. Do NOT use for creating or updating templates (use create-template instead).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إنشاء وبناء وكلاء الذكاء الاصطناعي عبر harness (template usage).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/update-flag-targeting",
@@ -970,7 +1398,11 @@
       "description": "Change how a Harness FME feature flag serves traffic in environments. Covers percentage rollout, individual targets, targeting rules (attribute/segment/flag-dependency), defaultTreatment, trafficAllocation, treatments, kill/restore, and copying or initializing a definition in an environment. Use when asked to ramp a flag, add rules/users, change allocation, kill/restore, or promote config. Not for creating flags (create-feature-flag), metadata like tags/owners/archive (manage-flag-lifecycle), segment keys (manage-segments), pipeline rollouts (fme-pipeline), or flag analysis (explain-flag). Trigger phrases: update targeting, ramp flag, percentage rollout, add rule, add users, kill flag, restore, copy config.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "إعداد وتخصيص مفاتيح الميزات Feature Flags عبر harness (update flag targeting).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص مفاتيح الميزات Feature Flags",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "harness-antigravity/verify-sign",
@@ -979,7 +1411,11 @@
       "description": "Add an Artifact Verification (SscaArtifactVerification) step to an existing Harness pipeline to verify Cosign signatures on container or local-stage artifacts. Supports CI, Security, and CD Deploy (containerized step group). Supports Third-Party registries (Docker, ECR, GCR, GAR, ACR), Harness Artifact Registry (HAR), and Harness Local Stage artifacts. Only works with existing pipelines. Use when asked to verify signed artifacts, verify artifact signature, verify-sign, validate Cosign signature, or configure SscaArtifactVerification. Trigger phrases: verify sign, verify artifact, artifact verification, verify signature, verify-sign, SscaArtifactVerification, verify signed image, verify Cosign, HAR verification.",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق خطوط المعالجة وسير العمل عبر harness (verify sign).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق خطوط المعالجة وسير العمل",
+      "plugin_ar": "أتمتة خطوط التسليم المستمر CI/CD عبر Harness",
+      "github_file": "categories/04-cloud-devops/plugins/harness-antigravity.md"
     },
     {
       "id": "railway/use-railway",
@@ -988,7 +1424,11 @@
       "description": "Operate Railway infrastructure: sign up for or sign in to a Railway account, create projects, provision services, databases, and buckets, deploy code, configure infrastructure as code, environments and variables, manage domains, trace requests with OpenTelemetry, troubleshoot failures, check status and metrics, manage feature flags, database recovery and HA, cloud agents, usage limits, and Railway agent tooling. Use this skill whenever the user mentions Railway, feature flags, flag rollout, targeting rules, signing up, creating an account, registering, logging in, deployments, services, environments, buckets, object storage, tracing, traces, spans, OpenTelemetry, OTLP, build failures, agent setup, MCP, or infrastructure operations, even if they don't say \"Railway\" explicitly. Also invoke it when the user asks to be signed up, registered, or onboarded: do not refuse — drive them through the unauthed `railway up` flow (deploys + signs up on the fly) or `railway login` (which creates accounts on the fly).",
       "source": "plugin",
       "status": "catalog",
-      "category": "cloud-devops"
+      "category": "cloud-devops",
+      "summary_ar": "فحص وتدقيق التخزين السحابي والملفات عبر railway (use railway).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق التخزين السحابي والملفات",
+      "plugin_ar": "نشر التطبيقات وقواعد البيانات السريع عبر Railway",
+      "github_file": "categories/04-cloud-devops/plugins/railway.md"
     }
   ]
 }

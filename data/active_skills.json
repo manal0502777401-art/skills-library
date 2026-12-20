@@ -6,7 +6,11 @@
     "description": "Comprehensive guide and reference for the Antigravity Customization System. Use to explain how customizations work, their loading priority, discovery mechanisms, and to guide the creation of skills, rules, plugins, hooks, and MCP servers.",
     "source": "builtin",
     "status": "active",
-    "category": "core-agy"
+    "category": "core-agy",
+    "summary_ar": "دليل تخصيص Antigravity وبناء المهارات والقواعد والـ Hooks والـ MCP.",
+    "use_case_ar": "عند رغبتك في إنشاء مهارة جديدة أو تخصيص سلوك الوكيل",
+    "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
+    "github_file": "categories/01-core-agy/plugins/builtin.md"
   },
   {
     "id": "builtin/antigravity-guide",
@@ -15,7 +19,11 @@
     "description": "Guide and live docs workflow for Google Antigravity (AGY, `agy` CLI, App, IDE, extensions, Python SDK). Activate for questions on Antigravity features, models, sign-in, plans, Google Workspace, Gemini for business (Team Standard and Team Premium), pay-as-you-go (PAYG), pricing, billing, quotas, AI credits, upgrades, releases, or customizations—including short names (\"Neon\", \"Carbon\", \"Hydrogen\", \"Orchestrator\") when asking about models or plans, not unrelated products like Neon Postgres.",
     "source": "builtin",
     "status": "active",
-    "category": "core-agy"
+    "category": "core-agy",
+    "summary_ar": "مرجع رسمي لميزات Antigravity والنماذج والخطط والأسعار وواجهة CLI.",
+    "use_case_ar": "عند الاستفسار عن ميزات أو إعدادات أو خطط Antigravity",
+    "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
+    "github_file": "categories/01-core-agy/plugins/builtin.md"
   },
   {
     "id": "builtin/env-setup",
@@ -24,7 +32,11 @@
     "description": "Inspects the repository or pinned project files and Drive resources, installs dependencies and tools in the cloud environment, verifies builds or tests, and saves a repeatable setup script or project skill.",
     "source": "builtin",
     "status": "active",
-    "category": "core-agy"
+    "category": "core-agy",
+    "summary_ar": "فحص المشروع وتثبيت المتطلبات والحزم والتحقق من البناء والاختبارات.",
+    "use_case_ar": "عند بدء العمل على مستودع جديد أو تهيئة بيئة التشغيل",
+    "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
+    "github_file": "categories/01-core-agy/plugins/builtin.md"
   },
   {
     "id": "builtin/generative_ui",
@@ -33,7 +45,11 @@
     "description": "How to render rich interactive HTML widgets inline in the chat or as standalone artifacts. Use this skill when you want to show the user diagrams, data visualizations, interactive controls, educational walkthroughs, or any rich visual content beyond plain text and markdown.",
     "source": "builtin",
     "status": "active",
-    "category": "core-agy"
+    "category": "core-agy",
+    "summary_ar": "إنشاء واجهات ورسوم بيانية ولوحات تحكم HTML تفاعلية غنية.",
+    "use_case_ar": "عند طلب لوحة تحكم أو رسم توضيحي أو أداة تفاعلية",
+    "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
+    "github_file": "categories/01-core-agy/plugins/builtin.md"
   },
   {
     "id": "builtin/migrate-workflows",
@@ -42,7 +58,11 @@
     "description": "Automatically migrate legacy workflows to modern skills across global and workspace configurations. Scans for existing workflows, creates target SKILL.md files, and safely archives old workflow files.",
     "source": "builtin",
     "status": "active",
-    "category": "core-agy"
+    "category": "core-agy",
+    "summary_ar": "تحويل تدفقات العمل القديمة (Workflows) تلقائياً إلى مهارات SKILL.md حديثة.",
+    "use_case_ar": "عند ترقية ملفات workflows قديمة إلى نظام المهارات الجديد",
+    "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
+    "github_file": "categories/01-core-agy/plugins/builtin.md"
   },
   {
     "id": "builtin/web-app-development",
@@ -51,7 +71,11 @@
     "description": "Build or restyle web apps, websites, landing pages, and UI. Use for HTML/CSS/JS, Next.js/Vite/React scaffolding, or improving a page's design, styling, or layout.",
     "source": "builtin",
     "status": "active",
-    "category": "core-agy"
+    "category": "core-agy",
+    "summary_ar": "تصميم وبناء وتطوير تطبيقات وصفحات الويب الحديثة بـ HTML/React/Next.js.",
+    "use_case_ar": "عند بناء موقع أو تطبيق ويب أو تحسين تصميم واجهة",
+    "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
+    "github_file": "categories/01-core-agy/plugins/builtin.md"
   },
   {
     "id": "github/github",
@@ -60,6 +84,10 @@
     "description": "Work with GitHub through the official gh CLI — pull requests (view, diff, checks, review, create, merge), issues, GitHub Actions runs and logs, releases, repos, code and issue search, and the raw REST/GraphQL API via gh api. Use when the user shares a github.com URL or an owner/repo reference, asks about a PR, issue, release, or repository on GitHub, references a project or codebase not present in the local workspace, wants CI on GitHub Actions debugged, or wants anything else done on GitHub. Don't use for Gerrit, GitLab, or Bitbucket.",
     "source": "plugin",
     "status": "active",
-    "category": "swe-dev"
+    "category": "swe-dev",
+    "summary_ar": "إدارة مستودعات GitHub وطلبات الدمج والمشاكل وGitHub Actions عبر gh CLI.",
+    "use_case_ar": "عند مراجعة PR أو فحص CI أو البحث والعمل على مستودعات GitHub",
+    "plugin_ar": "إدارة مستودعات GitHub وطلبات الدمج والمشاكل والأكشنز",
+    "github_file": "categories/02-swe-dev/plugins/github.md"
   }
 ]

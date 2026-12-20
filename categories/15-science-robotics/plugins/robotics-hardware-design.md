@@ -1,20 +1,20 @@
-# 📦 `robotics-hardware-design`
+# 📦 `robotics-hardware-design` — تصميم العتاد والمكونات الميكانيكية والإلكترونية للروبوتات
 
-- **التصنيف:** 🔬 [العلوم والأبحاث الحيوية والروبوتات والتعليم](../README.md) (`Science, Biotech, Robotics & EdTech`)
-- **عدد المهارات:** 2
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 🔬 [العلوم والأبحاث الحيوية والروبوتات والتعليم](../README.md) (`Science, Biotech, Robotics & EdTech`)
+- **عدد المهارات:** 2 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `robotics-hardware-design` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=robotics-hardware-design)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`hardware-skill-codesign`** | 📦 إضافة | Co-designs 3D-printable robot tools, jigs, fixtures, and articulated desktop robots with manipulation skills, dual-source electrical/BOM checks, modular swappable parts, fail-early photo/coupon/multimeter gates, and IKEA-simple hobbyist build packs. Use when building or iterating custom robot hardware with skills or sim. Don't use for fixed-hardware control (sim2real-iteration, pick-and-place), standalone CAD, or GPU RL (mujoco-playground-rl). |
-| **`printable-cad-to-mujoco`** | 📦 إضافة | Bridges 3D-printable CAD parts (build123d or binary STL) to physics-ready MuJoCo MJCF assets and ManipulationAssetBundle manifests with FDM printability checks, concave convex-hull decomposition, and cavity clearance probes (check_print_and_export.py). Use only when preparing 3D-printable CAD parts for MuJoCo robot simulation. Don't use for standalone CAD/3D-printing without MuJoCo, Blender PBR assets (blender-creation), or pure MJCF audits (mujoco-audit). |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`hardware-skill-codesign`** | إنشاء وبناء النماذج ثلاثية الأبعاد عبر robotics-hardware-design (hardware skill codesign). | عند الحاجة إلى إنشاء وبناء النماذج ثلاثية الأبعاد | Co-designs 3D-printable robot tools, jigs, fixtures, and articulated desktop robots with manipulation skills, dual-source electrical/BOM che... |
+| **`printable-cad-to-mujoco`** | فحص وتدقيق التصميم الهندسي CAD عبر robotics-hardware-design (printable cad to mujoco). | عند الحاجة إلى فحص وتدقيق التصميم الهندسي CAD | Bridges 3D-printable CAD parts (build123d or binary STL) to physics-ready MuJoCo MJCF assets and ManipulationAssetBundle manifests with FDM ... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة robotics-hardware-design ضمن تصنيف العلوم والأبحاث الحيوية والروبوتات والتعليم لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة robotics-hardware-design (تصميم العتاد والمكونات الميكانيكية والإلكترونية للروبوتات) ضمن قسم العلوم والأبحاث الحيوية والروبوتات والتعليم لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

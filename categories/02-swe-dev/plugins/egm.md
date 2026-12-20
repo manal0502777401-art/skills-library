@@ -1,25 +1,25 @@
-# 📦 `egm`
+# 📦 `egm` — منهجية EGM للعصف الذهني وصياغة وثائق التصميم
 
-- **التصنيف:** 💻 [هندسة البرمجيات وجودة الكود و GitHub](../README.md) (`Software Engineering, QA & GitHub`)
-- **عدد المهارات:** 7
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 💻 [هندسة البرمجيات وجودة الكود و GitHub](../README.md) (`Software Engineering, QA & GitHub`)
+- **عدد المهارات:** 7 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `egm` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=egm)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`egm-bootstrap`** | 📦 إضافة | Bootstrap directory README.md files across a repository subtree. |
-| **`egm-brainstorm`** | 📦 إضافة | Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked concepts into structured hypotheses via clarifying questions, review, and iterative refinement. Produces an RFC summary for human review or more detailed design with egm-draft. |
-| **`egm-draft`** | 📦 إضافة | Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes). This is the second step in the Elephant-Goldfish (EGM) feature flow. Use when you are ready to write a design doc after aligning on requirements + solution. |
-| **`egm-drift-report`** | 📦 إضافة | Runs drift detection on all design documents to check for document and code consistency. Produces an actionable report with differences. Use when the user asks to detect drift or check for consistency across all design documents or READMEs in a directory. |
-| **`egm-resolve`** | 📦 إضافة | The Elephant resolution skill. Ingests flat deficiency reports from concurrent Goldfish reviewers, applies automated fixes for PROPOSE FIX items via UI multiple-choice gates, and presents interactive negotiation/re-sync checkpoints. |
-| **`egm-review`** | 📦 إضافة | Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM process to perform design document reviews. Executes five review phases: Initial Zoom Out Review, Comprehension Review, Design Critique, Intermediate Zoom Out Review, and Implementation Readiness. |
-| **`egm-review-loop`** | 📦 إضافة | Executes the Antagonistic-Review process from the Elephant-Goldfish Model (EGM) via an automated multi-agent review loop to audit documents against qualitative standards and structural templates, and automatically apply approved fixes. Use when reviewing design docs, READMEs, feature specifications, implementation plans, or verifying document completeness and tone. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`egm-bootstrap`** | إنشاء وبناء المستندات والتوثيق عبر egm (bootstrap). | عند الحاجة إلى إنشاء وبناء المستندات والتوثيق | Bootstrap directory README.md files across a repository subtree. |
+| **`egm-brainstorm`** | إرشاد ومراجعة «brainstorm» ضمن منهجية EGM للعصف الذهني وصياغة وثائق التصميم. | عند العمل على brainstorm في egm | Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked concepts into structured hypothe... |
+| **`egm-draft`** | إنشاء وبناء المستندات والتوثيق عبر egm (draft). | عند الحاجة إلى إنشاء وبناء المستندات والتوثيق | Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes). This is the second step in the Ele... |
+| **`egm-drift-report`** | تحليل ومراقبة المستندات والتوثيق عبر egm (drift report). | عند الحاجة إلى تحليل ومراقبة المستندات والتوثيق | Runs drift detection on all design documents to check for document and code consistency. Produces an actionable report with differences. Use... |
+| **`egm-resolve`** | تشخيص وحل مشكلات «resolve» ضمن منهجية EGM للعصف الذهني وصياغة وثائق التصميم. | عند العمل على resolve في egm | The Elephant resolution skill. Ingests flat deficiency reports from concurrent Goldfish reviewers, applies automated fixes for PROPOSE FIX i... |
+| **`egm-review`** | إرشاد ومراجعة «review» ضمن منهجية EGM للعصف الذهني وصياغة وثائق التصميم. | عند العمل على review في egm | Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM process to perform design document reviews. Executes five review phas... |
+| **`egm-review-loop`** | إرشاد ومراجعة وكلاء الذكاء الاصطناعي عبر egm (review loop). | عند الحاجة إلى إرشاد ومراجعة وكلاء الذكاء الاصطناعي | Executes the Antagonistic-Review process from the Elephant-Goldfish Model (EGM) via an automated multi-agent review loop to audit documents ... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة egm ضمن تصنيف هندسة البرمجيات وجودة الكود و GitHub لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة egm (منهجية EGM للعصف الذهني وصياغة وثائق التصميم) ضمن قسم هندسة البرمجيات وجودة الكود و GitHub لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

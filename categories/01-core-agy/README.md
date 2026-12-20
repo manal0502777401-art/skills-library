@@ -1,48 +1,52 @@
 # ✨ المهارات الأساسية وتخصيص Antigravity (Core & Antigravity Platform)
 
-> المهارات المدمجة الأساسية، تخصيص الوكيل، بناء واجهات تفاعلية، وتهيئة بيئة العمل.
+[🖥️ فتح هذا القسم في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#cat=core-agy) | [← الصفحة الرئيسية](../../README.md) | [🧩 دليل الإضافات](../../plugins/README.md)
 
-[← العودة إلى الصفحة الرئيسية](../../README.md) | [المهارات المفعّلة](../../00-active-skills/README.md) | [دليل الإضافات](../../plugins/README.md)
+## 💡 شرح القسم قبل الاستعمال
 
-## ملخص التصنيف
+يضم هذا القسم المهارات الأساسية المدمجة في منصة Antigravity لبناء واجهات تفاعلية، تهيئة بيئات العمل، إنشاء وتخصيص مهارات وقواعد جديدة، ونشر التطبيقات.
 
-| المؤشر | القيمة |
-| :--- | :---: |
-| إجمالي المهارات | **11** |
-| عدد الإضافات | **4** |
-| المهارات المفعّلة الآن | **6** |
-| ملف البيانات | [`skills.json`](./skills.json) |
+**متى تستعين بهذا القسم؟**
+- عند الرغبة في إنشاء مهارة جديدة (SKILL.md) أو قاعدة أو تخصيص سلوك الوكيل.
+- عند بناء لوحات تحكم أو رسوم تفاعلية (Generative UI) أو تهيئة بيئة مشروع جديد.
+- عند الاستفسار عن ميزات Antigravity أو نشر تطبيق سحابي سريع.
 
-## الإضافات داخل هذا التصنيف
+## 📊 ملخص القسم
 
-| الإضافة (Plugin) | عدد المهارات | الحالة | ملف المهارات |
-| :--- | :---: | :---: | :--- |
-| **`antigravity-apps`** | 2 | 📦 متاحة بالكتالوج | [plugins/antigravity-apps.md](./plugins/antigravity-apps.md) |
-| **`builtin`** | 7 | ✅ مفعّلة (6) | [plugins/builtin.md](./plugins/builtin.md) |
-| **`forge-agent-lens`** | 1 | 📦 متاحة بالكتالوج | [plugins/forge-agent-lens.md](./plugins/forge-agent-lens.md) |
-| **`google-antigravity-sdk`** | 1 | 📦 متاحة بالكتالوج | [plugins/google-antigravity-sdk.md](./plugins/google-antigravity-sdk.md) |
+| إجمالي المهارات | عدد الإضافات | المهارات المفعّلة | ملف البيانات |
+| :---: | :---: | :---: | :---: |
+| **11** | **4** | **6** | [`skills.json`](./skills.json) |
 
-## استعراض سريع لجميع المهارات
+## 🧩 الإضافات داخل هذا القسم
 
-### `antigravity-apps` (2)
+| الإضافة | شرح الإضافة بالعربية | عدد المهارات | الحالة | ملف المهارات |
+| :--- | :--- | :---: | :---: | :--- |
+| **`antigravity-apps`** | تطبيقات ونشر Antigravity السحابية | 2 | 📦 كتالوج | [عرض المهارات](./plugins/antigravity-apps.md) |
+| **`builtin`** | المهارات المدمجة الأساسية في Antigravity | 7 | ✅ مفعّلة (6) | [عرض المهارات](./plugins/builtin.md) |
+| **`forge-agent-lens`** | تتبع ومراقبة جلسات الوكيل عبر Forge Agent Lens | 1 | 📦 كتالوج | [عرض المهارات](./plugins/forge-agent-lens.md) |
+| **`google-antigravity-sdk`** | حزمة تطوير Antigravity SDK | 1 | 📦 كتالوج | [عرض المهارات](./plugins/google-antigravity-sdk.md) |
 
-- **`deploy-app`**: Deploy full-stack web apps to Cloud Run, map free .cloud.run custom domains, and configure Firestore and Firebase Auth Google Sign-In using gcloud alpha.
-- **`manage-project`**: Select an existing Google Cloud project, provision an isolated zero-card Starter Tier sandbox, or upgrade a Starter Tier project to standard billing via gcloud alpha.
+## 🔎 دليل سريع لوظيفة كل مهارة في القسم
 
-### `builtin` (7)
+### `antigravity-apps` — تطبيقات ونشر Antigravity السحابية (2)
 
-- **`agy-customizations`** ✅: Comprehensive guide and reference for the Antigravity Customization System. Use to explain how customizations work, their loading priority, discovery mechanisms, and to guide the c...
-- **`antigravity-guide`** ✅: Guide and live docs workflow for Google Antigravity (AGY, `agy` CLI, App, IDE, extensions, Python SDK). Activate for questions on Antigravity features, models, sign-in, plans, Goog...
-- **`env-setup`** ✅: Inspects the repository or pinned project files and Drive resources, installs dependencies and tools in the cloud environment, verifies builds or tests, and saves a repeatable setu...
-- **`generative_ui`** ✅: How to render rich interactive HTML widgets inline in the chat or as standalone artifacts. Use this skill when you want to show the user diagrams, data visualizations, interactive ...
-- **`migrate-workflows`** ✅: Automatically migrate legacy workflows to modern skills across global and workspace configurations. Scans for existing workflows, creates target SKILL.md files, and safely archives...
-- **`run-workflow`**: How to write and run a dynamic workflow script with the `run_workflow` tool: a Python script that orchestrates many agents with `agent`, `parallel`, `pipeline`, and `phase`. Use wh...
-- **`web-app-development`** ✅: Build or restyle web apps, websites, landing pages, and UI. Use for HTML/CSS/JS, Next.js/Vite/React scaffolding, or improving a page's design, styling, or layout.
+- **`deploy-app`**: نشر وإطلاق النشر والـ CI/CD عبر antigravity-apps (deploy app).
+- **`manage-project`**: إدارة وتنظيم بيئات التشغيل المعزولة Sandbox عبر antigravity-apps (manage project).
 
-### `forge-agent-lens` (1)
+### `builtin` — المهارات المدمجة الأساسية في Antigravity (7)
 
-- **`agent-lens-setup`**: Verify, configure, or troubleshoot the CoreWeave Forge Agent Lens plugin, which sends each Antigravity turn to Agent Lens as a trace. Use when the user asks to check their Agent Le...
+- **`agy-customizations`** ✅: دليل تخصيص Antigravity وبناء المهارات والقواعد والـ Hooks والـ MCP.
+- **`antigravity-guide`** ✅: مرجع رسمي لميزات Antigravity والنماذج والخطط والأسعار وواجهة CLI.
+- **`env-setup`** ✅: فحص المشروع وتثبيت المتطلبات والحزم والتحقق من البناء والاختبارات.
+- **`generative_ui`** ✅: إنشاء واجهات ورسوم بيانية ولوحات تحكم HTML تفاعلية غنية.
+- **`migrate-workflows`** ✅: تحويل تدفقات العمل القديمة (Workflows) تلقائياً إلى مهارات SKILL.md حديثة.
+- **`run-workflow`**: تشغيل وتنفيذ تدفقات العمل المعرّفة خطوة بخطوة داخل مساحة العمل.
+- **`web-app-development`** ✅: تصميم وبناء وتطوير تطبيقات وصفحات الويب الحديثة بـ HTML/React/Next.js.
 
-### `google-antigravity-sdk` (1)
+### `forge-agent-lens` — تتبع ومراقبة جلسات الوكيل عبر Forge Agent Lens (1)
 
-- **`google-antigravity-sdk`**: Design, implement, and debug autonomous AI agents and multi-agent systems using the Google Antigravity (AGY) SDK. ACTIVATE this skill when the user wants to create, configure, or o...
+- **`agent-lens-setup`**: إعداد وتخصيص وكلاء الذكاء الاصطناعي عبر forge-agent-lens (agent lens setup).
+
+### `google-antigravity-sdk` — حزمة تطوير Antigravity SDK (1)
+
+- **`google-antigravity-sdk`**: تشخيص وحل مشكلات حزمة التطوير SDK عبر google-sdk (antigravity sdk).

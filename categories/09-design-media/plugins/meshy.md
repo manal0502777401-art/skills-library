@@ -1,19 +1,19 @@
-# 📦 `meshy`
+# 📦 `meshy` — توليد النماذج ثلاثية الأبعاد بالذكاء الاصطناعي Meshy
 
-- **التصنيف:** 🎨 [التصميم والوسائط والفيديو والـ 3D](../README.md) (`Design, UI/UX, Video & 3D/CAD`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 🎨 [التصميم والوسائط والفيديو والـ 3D](../README.md) (`Design, UI/UX, Video & 3D/CAD`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `meshy` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=meshy)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`meshy`** | 📦 إضافة | Generates 3D models and reference images with Meshy (text to 3D, image to 3D, texturing) with explicit credit-cost confirmation, then downloads GLB, FBX, OBJ or USDZ files. Use when the user asks to create, texture or export a 3D model with Meshy. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`meshy`** | إنشاء وبناء الصور والرسوميات عبر meshy (meshy). | عند الحاجة إلى إنشاء وبناء الصور والرسوميات | Generates 3D models and reference images with Meshy (text to 3D, image to 3D, texturing) with explicit credit-cost confirmation, then downlo... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة meshy ضمن تصنيف التصميم والوسائط والفيديو والـ 3D لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة meshy (توليد النماذج ثلاثية الأبعاد بالذكاء الاصطناعي Meshy) ضمن قسم التصميم والوسائط والفيديو والـ 3D لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

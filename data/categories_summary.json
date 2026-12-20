@@ -13,7 +13,15 @@
       "builtin",
       "forge-agent-lens",
       "google-antigravity-sdk"
-    ]
+    ],
+    "folder": "categories/01-core-agy",
+    "guide_ar": "يضم هذا القسم المهارات الأساسية المدمجة في منصة Antigravity لبناء واجهات تفاعلية، تهيئة بيئات العمل، إنشاء وتخصيص مهارات وقواعد جديدة، ونشر التطبيقات.",
+    "when_to_use_ar": [
+      "عند الرغبة في إنشاء مهارة جديدة (SKILL.md) أو قاعدة أو تخصيص سلوك الوكيل.",
+      "عند بناء لوحات تحكم أو رسوم تفاعلية (Generative UI) أو تهيئة بيئة مشروع جديد.",
+      "عند الاستفسار عن ميزات Antigravity أو نشر تطبيق سحابي سريع."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/01-core-agy"
   },
   {
     "id": "swe-dev",
@@ -37,7 +45,15 @@
       "sonarqube",
       "superpowers",
       "testmu-ai"
-    ]
+    ],
+    "folder": "categories/02-swe-dev",
+    "guide_ar": "مركز هندسة البرمجيات الشامل: إدارة مستودعات GitHub وطلبات الدمج، مراجعة الكود تلقائياً، كتابة الاختبارات، فحص الجودة، واختبار واجهات APIs والمتصفح.",
+    "when_to_use_ar": [
+      "عند إدارة مستودعات GitHub أو الـ PRs أو تصحيح أخطاء GitHub Actions.",
+      "عند الحاجة لمراجعة جودة الكود وأمنه عبر SonarQube أو CodeRabbit أو Qodo.",
+      "عند اختبار APIs عبر Postman أو تشخيص المتصفح بـ Chrome DevTools أو تخطيط معماري."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/02-swe-dev"
   },
   {
     "id": "web-mobile",
@@ -63,7 +79,15 @@
       "vercel-plugin",
       "wix",
       "wordpress"
-    ]
+    ],
+    "folder": "categories/03-web-mobile",
+    "guide_ar": "أكبر أقسام المكتبة لتطوير ونشر مواقع الويب وتطبيقات الجوال (Flutter / Expo / Android) ومنصات إدارة المحتوى (WordPress / Wix) ومحرك الألعاب Unity.",
+    "when_to_use_ar": [
+      "عند بناء ونشر مواقع ويب حديثة على Vercel أو Netlify أو Cloudflare.",
+      "عند تطوير تطبيقات جوال متعددة المنصات بـ Flutter أو React Native/Expo أو Android.",
+      "عند إنشاء مواقع سريعة على WordPress أو Wix أو دمج مسح الباركود بـ Scandit."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/03-web-mobile"
   },
   {
     "id": "cloud-devops",
@@ -81,7 +105,15 @@
       "google_maps_platform",
       "harness-antigravity",
       "railway"
-    ]
+    ],
+    "folder": "categories/04-cloud-devops",
+    "guide_ar": "إدارة البنية التحتية السحابية والنشر المستمر CI/CD عبر Google Cloud و Firebase و Railway و Harness، بالإضافة إلى خدمات الخرائط والمواقع Google Maps.",
+    "when_to_use_ar": [
+      "عند نشر تطبيقات Backend أو قواعد بيانات ومصادقة على Google Cloud أو Firebase.",
+      "عند أتمتة خطوط البناء والنشر (CI/CD Pipelines) والاختبارات السحابية.",
+      "عند دمج الخرائط وتحديد المواقع والمسارات عبر Google Maps Platform."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/04-cloud-devops"
   },
   {
     "id": "data-db",
@@ -101,7 +133,15 @@
       "mongodb-atlas",
       "neo4j",
       "supabase"
-    ]
+    ],
+    "folder": "categories/05-data-db",
+    "guide_ar": "قواعد البيانات الحديثة وهندسة وتحليلات البيانات الضخمة: BigQuery و Databricks و Looker و MongoDB Atlas و Neo4j و Supabase و Aiven وتحليل الإعلانات.",
+    "when_to_use_ar": [
+      "عند كتابة استعلامات SQL أو BigQuery أو بناء خطوط بيانات وتعلّم آلي على Databricks.",
+      "عند تصميم وإدارة قواعد بيانات علائقية أو وثائقية أو رسومية (Supabase / MongoDB / Neo4j).",
+      "عند بناء لوحات تقارير ذكاء الأعمال عبر Looker أو تحليل حملات التسويق."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/05-data-db"
   },
   {
     "id": "observability",
@@ -120,7 +160,15 @@
       "grafana-cloud-mcp",
       "incident-io",
       "sentry"
-    ]
+    ],
+    "folder": "categories/06-observability",
+    "guide_ar": "مراقبة الأنظمة الحية، تتبع الأخطاء والأداء (APM)، مراقبة نماذج الذكاء الاصطناعي، وإدارة الحوادث والإنذارات الفورية عبر Datadog و Dynatrace و Sentry و Grafana.",
+    "when_to_use_ar": [
+      "عند تتبع الأعطال الإنتاجية واستكشاف الأخطاء في الخوادم والتطبيقات عبر Sentry أو Datadog.",
+      "عند بناء لوحات مراقبة وقياسات الأداء والسجلات في Grafana أو Dynatrace أو BetterStack.",
+      "عند إدارة حوادث التشغيل الحرجة (Incident.io) أو تقييم ومراقبة مخرجات الذكاء الاصطناعي (Arize)."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/06-observability"
   },
   {
     "id": "security-iam",
@@ -138,7 +186,15 @@
       "ping-identity-pingone",
       "soc",
       "virustotal"
-    ]
+    ],
+    "folder": "categories/07-security-iam",
+    "guide_ar": "حماية التطبيقات وإدارة الهوية وتسجيل الدخول (Auth0 / Clerk / PingOne)، فحص ثغرات المكتبات البرمجية، تحليل التهديدات، وعمليات مركز الأمن السيبراني (SOC).",
+    "when_to_use_ar": [
+      "عند إضافة تسجيل الدخول والصلاحيات والمصادقة المتعددة عبر Clerk أو Auth0 أو PingOne.",
+      "عند فحص الاعتماديات والثغرات الأمنية في الكود عبر Endor Labs أو تحليل الملفات بـ VirusTotal.",
+      "عند فرز وتحقيق التنبيهات الأمنية وضبط قواعد الاكتشاف في مركز العمليات الأمنية (SOC)."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/07-security-iam"
   },
   {
     "id": "ai-research",
@@ -158,7 +214,15 @@
       "mumo",
       "tavily",
       "whywontai"
-    ]
+    ],
+    "folder": "categories/08-ai-research",
+    "guide_ar": "تطوير تطبيقات الذكاء الاصطناعي بواجهة Gemini API، البحث المعمّق واستخلاص البيانات من الويب، مقارنة آراء عدة نماذج، وفحص ظهور المواقع في محركات الذكاء الاصطناعي.",
+    "when_to_use_ar": [
+      "عند بناء ميزات ذكاء اصطناعي وتوليد نصوص/صور/فيديو باستخدام Gemini API.",
+      "عند إجراء أبحاث ويب موثّقة واستخراج جداول ومعلومات من صفحات متعددة (Tavily / Firecrawl / Keenable).",
+      "عند تحليل القرارات المعقدة عبر عدة نماذج (Mumo) أو فحص جاهزية موقعك لمحركات AI (WhyWontAI)."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/08-ai-research"
   },
   {
     "id": "design-media",
@@ -179,7 +243,15 @@
       "meshy",
       "mobbin",
       "tripo-3d"
-    ]
+    ],
+    "folder": "categories/09-design-media",
+    "guide_ar": "تصميم الواجهات والهويات البصرية عبر Figma و Canva و Mobbin، إنتاج وتحرير الفيديو بالذكاء الاصطناعي (InVideo / Kling AI)، والنمذجة ثلاثية الأبعاد والـ CAD.",
+    "when_to_use_ar": [
+      "عند تحويل تصاميم Figma إلى كود أو إنشاء عروض وتصاميم تسويقية عبر Canva.",
+      "عند توليد فيديوهات احترافية أو إعلانية باستخدام Kling AI أو InVideo.",
+      "عند توليد نماذج ثلاثية الأبعاد (Meshy / Tripo 3D) أو تصميم قطع هندسية ثلاثية الأبعاد (CAD)."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/09-design-media"
   },
   {
     "id": "productivity",
@@ -203,7 +275,15 @@
       "obsidian",
       "pandadoc",
       "scriptivox"
-    ]
+    ],
+    "folder": "categories/10-productivity",
+    "guide_ar": "إدارة البريد والتقويم والمستندات وجداول البيانات والعروض عبر Google Workspace، وتنظيم المعرفة في Notion و Obsidian، والتوقيع الإلكتروني وتفريغ المحاضرات والاجتماعات.",
+    "when_to_use_ar": [
+      "عند العمل مع Gmail و Google Drive و Docs و Sheets و Slides و Calendar.",
+      "عند بناء قواعد معرفة وملاحظات منظمة في Notion أو Obsidian أو إدارة ملفات Dropbox.",
+      "عند إرسال العقود للتوقيع (DocuSign / PandaDoc) أو تلخيص الاجتماعات والمحاضرات الصوتية (Scriptivox)."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/10-productivity"
   },
   {
     "id": "project-mgmt",
@@ -221,7 +301,15 @@
       "monday",
       "trello",
       "zoho-projects"
-    ]
+    ],
+    "folder": "categories/11-project-mgmt",
+    "guide_ar": "تنظيم الفرق والمشاريع والسباقات البرمجية والمهام اليومية عبر Jira/Atlassian و ClickUp و Monday و Trello و Zoho Projects، وإدارة الفعاليات عبر Comethru.",
+    "when_to_use_ar": [
+      "عند تتبع المهام والتذاكر والخطط الزمنية في Jira أو ClickUp أو Monday أو Trello.",
+      "عند إدارة مراحل المشاريع وساعات العمل والفرق عبر Zoho Projects.",
+      "عند تنظيم الفعاليات وإدارة تسجيل الحضور عبر Comethru."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/11-project-mgmt"
   },
   {
     "id": "automation-comms",
@@ -239,7 +327,15 @@
       "sinch",
       "zapier",
       "zoho-desk-antigravity"
-    ]
+    ],
+    "folder": "categories/12-automation-comms",
+    "guide_ar": "أتمتة العمليات وربط التطبيقات بدون تعقيد (n8n / Zapier)، إرسال الرسائل والاتصالات (Sinch / Bird)، وإدارة تذاكر الدعم وخدمة العملاء (Intercom / Zoho Desk).",
+    "when_to_use_ar": [
+      "عند بناء تدفقات أتمتة تلقائية تربط التطبيقات عبر n8n أو Zapier.",
+      "عند إرسال رسائل SMS أو WhatsApp أو بريد وفحص سجل الإيميل عبر Sinch أو Bird.",
+      "عند تنظيم تذاكر الدعم الفني وأولويات العملاء ومؤشرات SLA عبر Intercom أو Zoho Desk."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/12-automation-comms"
   },
   {
     "id": "business-finance",
@@ -256,7 +352,15 @@
       "zoho-bigin",
       "zoho-crm-plugin",
       "zohobooks-antigravity"
-    ]
+    ],
+    "folder": "categories/13-business-finance",
+    "guide_ar": "إدارة علاقات العملاء والمبيعات (Zoho CRM / Bigin)، المحاسبة والفواتير والمصروفات والضرائب (Zoho Books)، وتحليل المنافسين وتحسين محركات البحث (Semrush) وبيانات الرواتب.",
+    "when_to_use_ar": [
+      "عند متابعة الصفقات والعملاء المحتملين وخطوط المبيعات في Zoho CRM أو Bigin.",
+      "عند إصدار الفواتير ومراجعة الحسابات البنكية والمصروفات والتقارير المالية في Zoho Books.",
+      "عند تحليل الكلمات المفتاحية والـ SEO والمنافسين عبر Semrush أو مقارنة رواتب السوق عبر Levels.fyi."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/13-business-finance"
   },
   {
     "id": "legal-compliance",
@@ -275,7 +379,15 @@
       "directcase-legal-search",
       "gc-ai",
       "legal-data-hunter"
-    ]
+    ],
+    "folder": "categories/14-legal-compliance",
+    "guide_ar": "البحث في التشريعات والسوابق القضائية واللوائح التنظيمية، مساعدة المستشارين القانونيين في مراجعة العقود، والتعامل مع إجراءات التراخيص المهنية والمحاكم.",
+    "when_to_use_ar": [
+      "عند البحث عن سوابق قضائية وتشريعات موثّقة عبر CourtListener أو Alizé أو DirectCase.",
+      "عند مراجعة العقود والسياسات القانونية للشركات بمساعدة GC AI.",
+      "عند متابعة قضايا التراخيص المهنية والامتثال والتقاضي الذاتي (Boardwise / Courtroom5)."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/14-legal-compliance"
   },
   {
     "id": "science-robotics",
@@ -300,6 +412,14 @@
       "science-overview",
       "scientific-literature",
       "structural-biology"
-    ]
+    ],
+    "folder": "categories/15-science-robotics",
+    "guide_ar": "أبحاث علمية متقدمة في الكيمياء والجينوم والبيولوجيا البنيوية وعلوم الأرض والمطيافية، وهندسة ومحاكاة والتحكم في الروبوتات، بالإضافة لبناء المحتوى والتقييمات التعليمية.",
+    "when_to_use_ar": [
+      "عند تحليل الأوراق العلمية والبيانات الحيوية والكيميائية والجينومية وعلوم الأرض.",
+      "عند تصميم العتاد أو تخطيط الحركة والمحاكاة والتفاعل البشري للروبوتات.",
+      "عند بناء اختبارات وأسئلة ومحتوى تعليمي تفاعلي عبر Learnosity."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/15-science-robotics"
   }
 ]

@@ -1,25 +1,25 @@
-# 📦 `builtin`
+# 📦 `builtin` — المهارات المدمجة الأساسية في Antigravity
 
-- **التصنيف:** ✨ [المهارات الأساسية وتخصيص Antigravity](../README.md) (`Core & Antigravity Platform`)
-- **عدد المهارات:** 7
-- **الحالة:** ✅ مفعّلة (6)
+- **القسم:** ✨ [المهارات الأساسية وتخصيص Antigravity](../README.md) (`Core & Antigravity Platform`)
+- **عدد المهارات:** 7 | **الحالة:** ✅ مفعّلة (6)
+- **فتح في الداش بورد:** [عرض مهارات `builtin` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=builtin)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`agy-customizations`** | ✅ مفعّلة | Comprehensive guide and reference for the Antigravity Customization System. Use to explain how customizations work, their loading priority, discovery mechanisms, and to guide the creation of skills, rules, plugins, hooks, and MCP servers. |
-| **`antigravity-guide`** | ✅ مفعّلة | Guide and live docs workflow for Google Antigravity (AGY, `agy` CLI, App, IDE, extensions, Python SDK). Activate for questions on Antigravity features, models, sign-in, plans, Google Workspace, Gemini for business (Team Standard and Team Premium), pay-as-you-go (PAYG), pricing, billing, quotas, AI credits, upgrades, releases, or customizations—including short names ("Neon", "Carbon", "Hydrogen", "Orchestrator") when asking about models or plans, not unrelated products like Neon Postgres. |
-| **`env-setup`** | ✅ مفعّلة | Inspects the repository or pinned project files and Drive resources, installs dependencies and tools in the cloud environment, verifies builds or tests, and saves a repeatable setup script or project skill. |
-| **`generative_ui`** | ✅ مفعّلة | How to render rich interactive HTML widgets inline in the chat or as standalone artifacts. Use this skill when you want to show the user diagrams, data visualizations, interactive controls, educational walkthroughs, or any rich visual content beyond plain text and markdown. |
-| **`migrate-workflows`** | ✅ مفعّلة | Automatically migrate legacy workflows to modern skills across global and workspace configurations. Scans for existing workflows, creates target SKILL.md files, and safely archives old workflow files. |
-| **`run-workflow`** | 📦 إضافة | How to write and run a dynamic workflow script with the `run_workflow` tool: a Python script that orchestrates many agents with `agent`, `parallel`, `pipeline`, and `phase`. Use when a task splits into many independent or staged pieces of agent work (fan out over files, modules, bugs, or review angles, then aggregate), or when the user asks for a workflow. Don't use for a single delegated task (use a subagent) or for legacy workflow files (see migrate-workflows). |
-| **`web-app-development`** | ✅ مفعّلة | Build or restyle web apps, websites, landing pages, and UI. Use for HTML/CSS/JS, Next.js/Vite/React scaffolding, or improving a page's design, styling, or layout. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`agy-customizations`** | دليل تخصيص Antigravity وبناء المهارات والقواعد والـ Hooks والـ MCP. | عند رغبتك في إنشاء مهارة جديدة أو تخصيص سلوك الوكيل | Comprehensive guide and reference for the Antigravity Customization System. Use to explain how customizations work, their loading priority, ... |
+| **`antigravity-guide`** | مرجع رسمي لميزات Antigravity والنماذج والخطط والأسعار وواجهة CLI. | عند الاستفسار عن ميزات أو إعدادات أو خطط Antigravity | Guide and live docs workflow for Google Antigravity (AGY, `agy` CLI, App, IDE, extensions, Python SDK). Activate for questions on Antigravit... |
+| **`env-setup`** | فحص المشروع وتثبيت المتطلبات والحزم والتحقق من البناء والاختبارات. | عند بدء العمل على مستودع جديد أو تهيئة بيئة التشغيل | Inspects the repository or pinned project files and Drive resources, installs dependencies and tools in the cloud environment, verifies buil... |
+| **`generative_ui`** | إنشاء واجهات ورسوم بيانية ولوحات تحكم HTML تفاعلية غنية. | عند طلب لوحة تحكم أو رسم توضيحي أو أداة تفاعلية | How to render rich interactive HTML widgets inline in the chat or as standalone artifacts. Use this skill when you want to show the user dia... |
+| **`migrate-workflows`** | تحويل تدفقات العمل القديمة (Workflows) تلقائياً إلى مهارات SKILL.md حديثة. | عند ترقية ملفات workflows قديمة إلى نظام المهارات الجديد | Automatically migrate legacy workflows to modern skills across global and workspace configurations. Scans for existing workflows, creates ta... |
+| **`run-workflow`** | تشغيل وتنفيذ تدفقات العمل المعرّفة خطوة بخطوة داخل مساحة العمل. | عند تشغيل workflow محفوظ مسبقاً في المشروع | How to write and run a dynamic workflow script with the `run_workflow` tool: a Python script that orchestrates many agents with `agent`, `pa... |
+| **`web-app-development`** | تصميم وبناء وتطوير تطبيقات وصفحات الويب الحديثة بـ HTML/React/Next.js. | عند بناء موقع أو تطبيق ويب أو تحسين تصميم واجهة | Build or restyle web apps, websites, landing pages, and UI. Use for HTML/CSS/JS, Next.js/Vite/React scaffolding, or improving a page's desig... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة builtin ضمن تصنيف المهارات الأساسية وتخصيص Antigravity لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة builtin (المهارات المدمجة الأساسية في Antigravity) ضمن قسم المهارات الأساسية وتخصيص Antigravity لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

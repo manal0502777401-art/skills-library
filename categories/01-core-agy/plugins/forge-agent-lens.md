@@ -1,19 +1,19 @@
-# 📦 `forge-agent-lens`
+# 📦 `forge-agent-lens` — تتبع ومراقبة جلسات الوكيل عبر Forge Agent Lens
 
-- **التصنيف:** ✨ [المهارات الأساسية وتخصيص Antigravity](../README.md) (`Core & Antigravity Platform`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** ✨ [المهارات الأساسية وتخصيص Antigravity](../README.md) (`Core & Antigravity Platform`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `forge-agent-lens` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=forge-agent-lens)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`agent-lens-setup`** | 📦 إضافة | Verify, configure, or troubleshoot the CoreWeave Forge Agent Lens plugin, which sends each Antigravity turn to Agent Lens as a trace. Use when the user asks to check their Agent Lens setup, turn content capture on or off, or find out why traces are missing. Don't use for general coding, for adding tracing to the user's own application, or for W&B questions unrelated to this plugin. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`agent-lens-setup`** | إعداد وتخصيص وكلاء الذكاء الاصطناعي عبر forge-agent-lens (agent lens setup). | عند الحاجة إلى إعداد وتخصيص وكلاء الذكاء الاصطناعي | Verify, configure, or troubleshoot the CoreWeave Forge Agent Lens plugin, which sends each Antigravity turn to Agent Lens as a trace. Use wh... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة forge-agent-lens ضمن تصنيف المهارات الأساسية وتخصيص Antigravity لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة forge-agent-lens (تتبع ومراقبة جلسات الوكيل عبر Forge Agent Lens) ضمن قسم المهارات الأساسية وتخصيص Antigravity لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

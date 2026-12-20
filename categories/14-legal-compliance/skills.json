@@ -16,7 +16,15 @@
       "directcase-legal-search",
       "gc-ai",
       "legal-data-hunter"
-    ]
+    ],
+    "folder": "categories/14-legal-compliance",
+    "guide_ar": "البحث في التشريعات والسوابق القضائية واللوائح التنظيمية، مساعدة المستشارين القانونيين في مراجعة العقود، والتعامل مع إجراءات التراخيص المهنية والمحاكم.",
+    "when_to_use_ar": [
+      "عند البحث عن سوابق قضائية وتشريعات موثّقة عبر CourtListener أو Alizé أو DirectCase.",
+      "عند مراجعة العقود والسياسات القانونية للشركات بمساعدة GC AI.",
+      "عند متابعة قضايا التراخيص المهنية والامتثال والتقاضي الذاتي (Boardwise / Courtroom5)."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/14-legal-compliance"
   },
   "skills": [
     {
@@ -26,7 +34,11 @@
       "description": "Research the law with Alizé: find, read and cite official legislation, case law, regulatory publications and parliamentary documents. Use whenever the user asks a legal question, asks what a statute, article, judgment, circular or directive says, or needs a legal answer backed by sources, in particular for the European Union, Luxembourg, Belgium, Spain and France. Don't use it for jurisdictions Alizé does not cover (list_jurisdictions names those it does), for the user's own private or internal documents, or for questions that are not legal.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "بحث واستخراج القضايا والتشريعات القانونية عبر alize (legal research).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج القضايا والتشريعات القانونية",
+      "plugin_ar": "البحث في التشريعات والقوانين واللوائح Alizé",
+      "github_file": "categories/14-legal-compliance/plugins/alize.md"
     },
     {
       "id": "boardwise/boardwise-matter-navigator",
@@ -35,7 +47,11 @@
       "description": "Guide licensed professionals through licensing-board complaints, investigations, notices, CEU audits, document questions, deadlines, delivery options, and procedural next steps using BoardWise MCP tools. Use for general board-matter navigation; do not use for unrelated legal matters or to provide individualized legal advice.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "إرشاد ومراجعة المستندات والتوثيق عبر boardwise (matter navigator).",
+      "use_case_ar": "عند الحاجة إلى إرشاد ومراجعة المستندات والتوثيق",
+      "plugin_ar": "توجيه التراخيص المهنية والامتثال والتدقيق Boardwise",
+      "github_file": "categories/14-legal-compliance/plugins/boardwise.md"
     },
     {
       "id": "courtlistener/courtlistener",
@@ -44,7 +60,11 @@
       "description": "Foundation skill for the CourtListener MCP server. Load it before the first CourtListener tool call in a conversation. Covers which search type to use, how to keep calls few, how to handle rate limits and sign-in errors, when the account-changing tools may be used, and how to report results. Use when the user asks to find a court opinion, case, docket, filing, judge, or oral argument, asks about U.S. case law, or mentions CourtListener, RECAP, or PACER. Don't use for legal advice or for courts outside the United States.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "بحث واستخراج القضايا والتشريعات القانونية عبر courtlistener (courtlistener).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج القضايا والتشريعات القانونية",
+      "plugin_ar": "البحث في السوابق القضائية والأحكام CourtListener",
+      "github_file": "categories/14-legal-compliance/plugins/courtlistener.md"
     },
     {
       "id": "courtlistener/courtlistener-docket-research",
@@ -53,7 +73,11 @@
       "description": "Finds and reads federal court dockets and filings in CourtListener's RECAP archive of PACER records. Use when the user asks for a docket, the filings or latest activity in a federal case, a complaint, motion, order, or brief, cases involving a party or attorney, or cases before a particular judge, wants to follow a case or get docket alerts, or mentions RECAP or PACER. Load the `courtlistener` skill first. Don't use for finding case law by topic; use an opinion search for that.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "بحث واستخراج القضايا والتشريعات القانونية عبر courtlistener (docket research).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج القضايا والتشريعات القانونية",
+      "plugin_ar": "البحث في السوابق القضائية والأحكام CourtListener",
+      "github_file": "categories/14-legal-compliance/plugins/courtlistener.md"
     },
     {
       "id": "courtlistener/courtlistener-judge-research",
@@ -62,7 +86,11 @@
       "description": "Researches a U.S. judge with CourtListener: biography, court positions and appointment, opinions written, oral arguments heard, and judicial financial disclosures. Use when the user asks who a judge is, who appointed them, what they have ruled or written on a topic, what cases are before them, or what their financial disclosures show. Load the `courtlistener` skill first.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "بحث واستخراج القضايا والتشريعات القانونية عبر courtlistener (judge research).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج القضايا والتشريعات القانونية",
+      "plugin_ar": "البحث في السوابق القضائية والأحكام CourtListener",
+      "github_file": "categories/14-legal-compliance/plugins/courtlistener.md"
     },
     {
       "id": "courtlistener/courtlistener-verify-citations",
@@ -71,7 +99,11 @@
       "description": "Checks whether the legal citations in a brief, memo, opinion, or other text are real and point to the cases they claim to. Load this skill before calling `analyze_citations`, `extract_citations`, or `resume_citation_analysis`. Use when the user asks to verify, check, validate, or audit citations, asks whether a citation or case is real, or wants a cite-check or a table of authorities reviewed. Load the `courtlistener` skill first.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "فحص وتدقيق القضايا والتشريعات القانونية عبر courtlistener (verify citations).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق القضايا والتشريعات القانونية",
+      "plugin_ar": "البحث في السوابق القضائية والأحكام CourtListener",
+      "github_file": "categories/14-legal-compliance/plugins/courtlistener.md"
     },
     {
       "id": "courtroom5/courtroom5-civil-case-guidance",
@@ -80,7 +112,11 @@
       "description": "Gets civil legal information from Courtroom5 for a person handling their own U.S. court case without a lawyer: whether they have a case, which procedural deadlines apply, and what to do next. Use when the user describes a civil legal problem of their own (a landlord keeping a deposit, unpaid wages, a debt collection lawsuit, a contract or small claims dispute), says they were sued, served, or received a summons, motion, or judgment and asks how long they have, or asks what to do next in a civil case that is already underway. Load it before calling case_intake_assessment, deadline_calculator, or next_step_guidance, because some of their results are easy to misread. Don't use for criminal, immigration, or bankruptcy matters, matters outside the United States, general legal questions not tied to the user's own situation, or finding court opinions and dockets.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "تشغيل وإدارة القضايا والتشريعات القانونية عبر courtroom5 (civil case guidance).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة القضايا والتشريعات القانونية",
+      "plugin_ar": "مساعدة إجراءات التقاضي وإعداد المذكرات Courtroom5",
+      "github_file": "categories/14-legal-compliance/plugins/courtroom5.md"
     },
     {
       "id": "directcase-legal-search/citation-check",
@@ -89,7 +125,11 @@
       "description": "Checks every legal citation in a document (brief, contract, opinion, memo or AI draft) against DirectCase sources: is each provision or decision found, does it say what the document makes of it, and does quoted wording match. Trigger it for requests to verify or check the citations in a text.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "فحص وتدقيق الذكاء الاصطناعي والنماذج اللغوية عبر directcase-legal-search (citation check).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "البحث القانوني السريع في القضايا DirectCase",
+      "github_file": "categories/14-legal-compliance/plugins/directcase-legal-search.md"
     },
     {
       "id": "directcase-legal-search/legal-memo",
@@ -98,7 +138,11 @@
       "description": "Writes a legal memo on a defined question: the conclusion first, then the national and EU legislation, the case law and a legal assessment, with every source linked through DirectCase. Use when the user asks for a memo, a research note or a written analysis of a legal issue.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "بحث واستخراج القضايا والتشريعات القانونية عبر directcase-legal-search (legal memo).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج القضايا والتشريعات القانونية",
+      "plugin_ar": "البحث القانوني السريع في القضايا DirectCase",
+      "github_file": "categories/14-legal-compliance/plugins/directcase-legal-search.md"
     },
     {
       "id": "directcase-legal-search/legal-question",
@@ -107,7 +151,11 @@
       "description": "Answers a legal question only from DirectCase sources (legislation, case law, regulators and EU bodies), with every source linked. Use for any legal question that needs research. To check the citations in a document use citation-check; for a written memo use legal-memo.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "فحص وتدقيق القضايا والتشريعات القانونية عبر directcase-legal-search (legal question).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق القضايا والتشريعات القانونية",
+      "plugin_ar": "البحث القانوني السريع في القضايا DirectCase",
+      "github_file": "categories/14-legal-compliance/plugins/directcase-legal-search.md"
     },
     {
       "id": "gc-ai/analyze-vault",
@@ -116,7 +164,11 @@
       "description": "Query, analyze, and manage the user's GC AI Contract Intelligence vaults—filter and sort extracted contract fields, ask cross-contract questions across a vault, upload contracts into a vault, define custom extraction columns, or correct extracted cell values. Use when the question is about the user's own contracts in a vault, such as their contract portfolio, renewal or expiration dates, or obligations across their agreements, or about managing a GC AI vault. Not for questions about laws, regulations, or other legal research that does not depend on the user's contracts; use the ask skill for those.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "تحليل ومراقبة الاستعلامات وSQL عبر gc-ai (analyze vault).",
+      "use_case_ar": "عند الحاجة إلى تحليل ومراقبة الاستعلامات وSQL",
+      "plugin_ar": "مساعد المستشار القانوني ومراجعة العقود GC AI",
+      "github_file": "categories/14-legal-compliance/plugins/gc-ai.md"
     },
     {
       "id": "gc-ai/ask",
@@ -125,7 +177,11 @@
       "description": "Ask GC AI a legal question, optionally against specific documents. Use for legal research (statutes, regulations, case law, and surveys across jurisdictions, such as which state privacy laws are in effect), and for summarization or Q&A over the user's own files, playbooks, and skills. Answers come from GC AI rather than the model's general knowledge. For questions about the contracts in a GC AI vault, use analyze-vault instead.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "بحث واستخراج الذكاء الاصطناعي والنماذج اللغوية عبر gc-ai (ask).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "مساعد المستشار القانوني ومراجعة العقود GC AI",
+      "github_file": "categories/14-legal-compliance/plugins/gc-ai.md"
     },
     {
       "id": "gc-ai/organize-matter",
@@ -134,7 +190,11 @@
       "description": "Group documents into a GC AI project (matter) so later review and questions are scoped to it. Use when the user is starting a new matter, deal, or case, or wants a set of files kept and worked on together. Not for standalone legal Q&A or playbook reviews without setting up a matter; use ask or review-document instead.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "إدارة وتنظيم الذكاء الاصطناعي والنماذج اللغوية عبر gc-ai (organize matter).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "مساعد المستشار القانوني ومراجعة العقود GC AI",
+      "github_file": "categories/14-legal-compliance/plugins/gc-ai.md"
     },
     {
       "id": "gc-ai/review-document",
@@ -143,7 +203,11 @@
       "description": "Review one or more documents against a GC AI playbook and summarize the findings. Use when the user wants a contract or document checked, redlined, or run through a review playbook in their GC AI knowledge base. Not for general legal research without a playbook or vault queries; use ask or analyze-vault instead.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "إرشاد ومراجعة المستندات والتوثيق عبر gc-ai (review document).",
+      "use_case_ar": "عند الحاجة إلى إرشاد ومراجعة المستندات والتوثيق",
+      "plugin_ar": "مساعد المستشار القانوني ومراجعة العقود GC AI",
+      "github_file": "categories/14-legal-compliance/plugins/gc-ai.md"
     },
     {
       "id": "legal-data-hunter/cross-border-comparison",
@@ -152,7 +216,11 @@
       "description": "Builds a side-by-side comparison of how several named jurisdictions treat the same legal question (for example \"compare France, Germany and the EU on X\", GDPR enforcement across member states, an employment or tax rule by country), with verified inline citations from Legal Data Hunter. Use only for explicit comparative, cross-border, or \"how do countries A, B, C treat X\" requests.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "تشغيل وإدارة القضايا والتشريعات القانونية عبر legal-data-hunter (cross border comparison).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة القضايا والتشريعات القانونية",
+      "plugin_ar": "جمع وتحليل البيانات والمستندات القانونية",
+      "github_file": "categories/14-legal-compliance/plugins/legal-data-hunter.md"
     },
     {
       "id": "legal-data-hunter/legal-citations",
@@ -161,7 +229,11 @@
       "description": "Citation discipline for legal answers built with the Legal Data Hunter MCP — cite every legal claim inline with a verified URL, never invent or construct a URL, verify through resolve_reference, get_document or search, and end with a Sources section. Use when drafting any cited legal analysis or when the user asks how to cite cases, statutes, treaties, or doctrine.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "فحص وتدقيق القضايا والتشريعات القانونية عبر legal-data-hunter (citations).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق القضايا والتشريعات القانونية",
+      "plugin_ar": "جمع وتحليل البيانات والمستندات القانونية",
+      "github_file": "categories/14-legal-compliance/plugins/legal-data-hunter.md"
     },
     {
       "id": "legal-data-hunter/legal-research",
@@ -170,7 +242,11 @@
       "description": "Orchestrates legal research with the Legal Data Hunter MCP (230+ jurisdictions, 38M+ documents) — statutes, case law, official doctrine, single-jurisdiction or broad multi-jurisdiction questions, regulatory topics such as GDPR enforcement, and memo-style answers with verified inline citations. Use as the default for general legal research questions; sibling skills handle side-by-side comparisons, single-citation lookups, risk scoring, and enumerated multi-issue memos.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "بحث واستخراج القضايا والتشريعات القانونية عبر legal-data-hunter (research).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج القضايا والتشريعات القانونية",
+      "plugin_ar": "جمع وتحليل البيانات والمستندات القانونية",
+      "github_file": "categories/14-legal-compliance/plugins/legal-data-hunter.md"
     },
     {
       "id": "legal-data-hunter/legal-risk-assessment",
@@ -179,7 +255,11 @@
       "description": "Scores legal risk with a severity × likelihood matrix (1–5 each, score 1–25, GREEN/YELLOW/ORANGE/RED), scores each jurisdiction separately with the highest-risk one driving the overall level, and sets triggers for escalating to outside counsel. Use when the user asks to rate, score, or prioritize legal or compliance risk, or whether to involve counsel.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "إدارة وتنظيم القضايا والتشريعات القانونية عبر legal-data-hunter (risk assessment).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم القضايا والتشريعات القانونية",
+      "plugin_ar": "جمع وتحليل البيانات والمستندات القانونية",
+      "github_file": "categories/14-legal-compliance/plugins/legal-data-hunter.md"
     },
     {
       "id": "legal-data-hunter/multi-issue-memo",
@@ -188,7 +268,11 @@
       "description": "Writes a long-form legal memo that splits an enumerated multi-part question (\"(1)… (2)… (3)…\") into sub-issues and resolves each with its own controlling statute and leading case, fully inline-cited via Legal Data Hunter, optionally exported to PDF. Use for bar-exam-style fact patterns or advisory questions with several distinct issues.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "تشغيل وإدارة القضايا والتشريعات القانونية عبر legal-data-hunter (multi issue memo).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة القضايا والتشريعات القانونية",
+      "plugin_ar": "جمع وتحليل البيانات والمستندات القانونية",
+      "github_file": "categories/14-legal-compliance/plugins/legal-data-hunter.md"
     },
     {
       "id": "legal-data-hunter/resolve-citation",
@@ -197,7 +281,11 @@
       "description": "Resolves a specific legal citation or informal reference the user supplies (ECLI, CELEX, article number, case or docket number, case name such as \"Van Gend en Loos\") into the exact document and a verified clickable URL with Legal Data Hunter. Use when the user wants to look up, verify, or get the link for one named authority.",
       "source": "plugin",
       "status": "catalog",
-      "category": "legal-compliance"
+      "category": "legal-compliance",
+      "summary_ar": "تشخيص وحل مشكلات القضايا والتشريعات القانونية عبر legal-data-hunter (resolve citation).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات القضايا والتشريعات القانونية",
+      "plugin_ar": "جمع وتحليل البيانات والمستندات القانونية",
+      "github_file": "categories/14-legal-compliance/plugins/legal-data-hunter.md"
     }
   ]
 }

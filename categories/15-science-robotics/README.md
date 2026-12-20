@@ -1,208 +1,212 @@
 # 🔬 العلوم والأبحاث الحيوية والروبوتات والتعليم (Science, Biotech, Robotics & EdTech)
 
-> الكيمياء والجينوم والبيولوجيا البنيوية وعلوم الأرض والأبحاث العلمية والروبوتات وتقنيات التعليم.
+[🖥️ فتح هذا القسم في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#cat=science-robotics) | [← الصفحة الرئيسية](../../README.md) | [🧩 دليل الإضافات](../../plugins/README.md)
 
-[← العودة إلى الصفحة الرئيسية](../../README.md) | [المهارات المفعّلة](../../00-active-skills/README.md) | [دليل الإضافات](../../plugins/README.md)
+## 💡 شرح القسم قبل الاستعمال
 
-## ملخص التصنيف
+أبحاث علمية متقدمة في الكيمياء والجينوم والبيولوجيا البنيوية وعلوم الأرض والمطيافية، وهندسة ومحاكاة والتحكم في الروبوتات، بالإضافة لبناء المحتوى والتقييمات التعليمية.
 
-| المؤشر | القيمة |
-| :--- | :---: |
-| إجمالي المهارات | **135** |
-| عدد الإضافات | **13** |
-| المهارات المفعّلة الآن | **0** |
-| ملف البيانات | [`skills.json`](./skills.json) |
+**متى تستعين بهذا القسم؟**
+- عند تحليل الأوراق العلمية والبيانات الحيوية والكيميائية والجينومية وعلوم الأرض.
+- عند تصميم العتاد أو تخطيط الحركة والمحاكاة والتفاعل البشري للروبوتات.
+- عند بناء اختبارات وأسئلة ومحتوى تعليمي تفاعلي عبر Learnosity.
 
-## الإضافات داخل هذا التصنيف
+## 📊 ملخص القسم
 
-| الإضافة (Plugin) | عدد المهارات | الحالة | ملف المهارات |
-| :--- | :---: | :---: | :--- |
-| **`chemistry`** | 14 | 📦 متاحة بالكتالوج | [plugins/chemistry.md](./plugins/chemistry.md) |
-| **`earth-science`** | 9 | 📦 متاحة بالكتالوج | [plugins/earth-science.md](./plugins/earth-science.md) |
-| **`genomics`** | 18 | 📦 متاحة بالكتالوج | [plugins/genomics.md](./plugins/genomics.md) |
-| **`human-robot-interaction`** | 1 | 📦 متاحة بالكتالوج | [plugins/human-robot-interaction.md](./plugins/human-robot-interaction.md) |
-| **`learnosity-build-aide`** | 8 | 📦 متاحة بالكتالوج | [plugins/learnosity-build-aide.md](./plugins/learnosity-build-aide.md) |
-| **`mass-spectrometry`** | 13 | 📦 متاحة بالكتالوج | [plugins/mass-spectrometry.md](./plugins/mass-spectrometry.md) |
-| **`robotics-hardware-design`** | 2 | 📦 متاحة بالكتالوج | [plugins/robotics-hardware-design.md](./plugins/robotics-hardware-design.md) |
-| **`robotics-overview`** | 2 | 📦 متاحة بالكتالوج | [plugins/robotics-overview.md](./plugins/robotics-overview.md) |
-| **`robotics-planning-and-control`** | 13 | 📦 متاحة بالكتالوج | [plugins/robotics-planning-and-control.md](./plugins/robotics-planning-and-control.md) |
-| **`robotics-simulation`** | 17 | 📦 متاحة بالكتالوج | [plugins/robotics-simulation.md](./plugins/robotics-simulation.md) |
-| **`science-overview`** | 1 | 📦 متاحة بالكتالوج | [plugins/science-overview.md](./plugins/science-overview.md) |
-| **`scientific-literature`** | 19 | 📦 متاحة بالكتالوج | [plugins/scientific-literature.md](./plugins/scientific-literature.md) |
-| **`structural-biology`** | 18 | 📦 متاحة بالكتالوج | [plugins/structural-biology.md](./plugins/structural-biology.md) |
+| إجمالي المهارات | عدد الإضافات | المهارات المفعّلة | ملف البيانات |
+| :---: | :---: | :---: | :---: |
+| **135** | **13** | **0** | [`skills.json`](./skills.json) |
 
-## استعراض سريع لجميع المهارات
+## 🧩 الإضافات داخل هذا القسم
 
-### `chemistry` (14)
+| الإضافة | شرح الإضافة بالعربية | عدد المهارات | الحالة | ملف المهارات |
+| :--- | :--- | :---: | :---: | :--- |
+| **`chemistry`** | تحليل المركبات والتفاعلات والحسابات الكيميائية | 14 | 📦 كتالوج | [عرض المهارات](./plugins/chemistry.md) |
+| **`earth-science`** | تحليل بيانات علوم الأرض والمناخ والجيولوجيا | 9 | 📦 كتالوج | [عرض المهارات](./plugins/earth-science.md) |
+| **`genomics`** | تحليل البيانات الجينومية والتسلسلات الحيوية | 18 | 📦 كتالوج | [عرض المهارات](./plugins/genomics.md) |
+| **`human-robot-interaction`** | تصميم التفاعل الآمن والذكي بين الإنسان والروبوت | 1 | 📦 كتالوج | [عرض المهارات](./plugins/human-robot-interaction.md) |
+| **`learnosity-build-aide`** | بناء الأسئلة والاختبارات والتقييمات التعليمية Learnosity | 8 | 📦 كتالوج | [عرض المهارات](./plugins/learnosity-build-aide.md) |
+| **`mass-spectrometry`** | تحليل بيانات مطيافية الكتلة والمركبات | 13 | 📦 كتالوج | [عرض المهارات](./plugins/mass-spectrometry.md) |
+| **`robotics-hardware-design`** | تصميم العتاد والمكونات الميكانيكية والإلكترونية للروبوتات | 2 | 📦 كتالوج | [عرض المهارات](./plugins/robotics-hardware-design.md) |
+| **`robotics-overview`** | مدخل وتوجيه شامل لهندسة الروبوتات | 2 | 📦 كتالوج | [عرض المهارات](./plugins/robotics-overview.md) |
+| **`robotics-planning-and-control`** | تخطيط الحركة وخوارزميات التحكم في الروبوتات | 13 | 📦 كتالوج | [عرض المهارات](./plugins/robotics-planning-and-control.md) |
+| **`robotics-simulation`** | محاكاة الروبوتات وبيئات التشغيل الافتراضية | 17 | 📦 كتالوج | [عرض المهارات](./plugins/robotics-simulation.md) |
+| **`science-overview`** | نظرة شاملة وموجه لمهارات البحث العلمي | 1 | 📦 كتالوج | [عرض المهارات](./plugins/science-overview.md) |
+| **`scientific-literature`** | البحث وتحليل الأوراق والمراجع العلمية | 19 | 📦 كتالوج | [عرض المهارات](./plugins/scientific-literature.md) |
+| **`structural-biology`** | تحليل البنية ثلاثية الأبعاد للبروتينات والجزيئات | 18 | 📦 كتالوج | [عرض المهارات](./plugins/structural-biology.md) |
 
-- **`chembl-database`**: Query the ChEMBL database for bioactive molecules, drug targets, bioactivity data, approved drugs, and chemical structures. Use when the user asks about compounds, targets, IC50/Ki...
-- **`cheminformatics-cofolding`**: Co-folds protein-ligand, protein-DNA/RNA, and covalent inhibitor complexes: prepares AlphaFold 3 JSON, Boltz-2 YAML, and Boltz API (boltz-2.1) inputs, extracts bound ligand poses f...
-- **`cheminformatics-core`**: Computes RDKit physicochemical descriptors (MW, cLogP, TPSA, CNS MPO, SA score), PAINS/Brenk structural alerts, pH 7.4 ionization, congeneric series curation, activity cliffs, comb...
-- **`cheminformatics-doc2mol`**: Extracts and curates validated chemical structures from patents, literature, synthesis procedures, and Markush core/R-group tables: resolves IUPAC names via OPSIN and PubChem, retr...
-- **`cheminformatics-ml`**: Trains, benchmarks, and evaluates predictive SAR and QSAR/ADMET models for chemical series: small-N regularized regressors, nested cross-validation, Tukey HSD model tiering, scaffo...
-- **`cheminformatics-physics`**: Simulates 3D molecular physics, conformer ensembles, and CADD workflows: pH-dependent ligand and receptor protonation, ETKDGv3 3D conformer generation, dihedral/relaxed PES torsion...
-- **`cheminformatics-reactions`**: Proposes and models organic reactions, retrosynthesis, multi-step synthesis routes, intramolecular cyclizations, and reaction SMARTS: checks experimental precedents first, validate...
-- **`credentials`**: Instructions for handling API keys and credentials safely, verifying their presence, and prompting the user to add them if missing using a safe protocol.
-- **`literature-search-openalex`**: Query the OpenAlex scholarly database for research papers, authors, institutions, topics, sources, publishers, funders, geo-locations, and keywords. Use when searching academic pap...
-- **`pubchem-database`**: Query PubChem, search by name/CID/SMILES, retrieve properties, similarity/substructure searches, bioactivity, for cheminformatics. Use when a user asks about a specific chemical, d...
-- **`pubmed-database`**: Search PubMed for scientific literature, including published clinical trials. Fetch abstracts and full text. Link published research to biological databases (gene, protein, nucleot...
-- **`rdkit-general`**: Generates 2D chemical structure depictions (PNG/SVG), interactive HTML compound grids, standalone chemical applications/visualizers, and ChemDraw (.cdxml/.cdx) documents using ACS ...
-- **`uv`**: Checks whether the uv Python package manager is installed and installs it if missing. Ensures uv is on PATH. Use when another skill requires uv as a prerequisite.
-- **`workflow-skill-creator`**: Distills a completed user workflow or interaction into a reusable agent skill. Use when the user asks to turn their workflow, interaction, or multi-step process into a skill, or wh...
+## 🔎 دليل سريع لوظيفة كل مهارة في القسم
 
-### `earth-science` (9)
+### `chemistry` — تحليل المركبات والتفاعلات والحسابات الكيميائية (14)
 
-- **`aef-embedding-projector`**: Projects 64-dimensional AlphaEarth Foundations satellite embeddings into 2D and 3D spaces for visualization and separability analysis. Use when analyzing tabular embeddings extract...
-- **`aef-false-color-visualizer`**: Renders AlphaEarth Foundations satellite embeddings as interactive false-color RGB map layers and Earth Engine layer manifests (.json) for the visualization sidecar. Use when the u...
-- **`aef-supervised-inference`**: Use when the user wants to train a supervised classifier or regressor (Random Forest, Gradient Tree Boost, kNN, or centroid) on labeled AlphaEarth Foundations (AEF) satellite embed...
-- **`aef-vector-sampler`**: Extracts 64-dimensional AlphaEarth Foundations (AEF) satellite embedding vectors for point and polygon locations using Google Earth Engine. Use when sampling points, inline coordin...
-- **`alphaearth-viewer`**: Displays geospatial data, Earth Engine tile layers, supervised inference maps, and 2D/3D AlphaEarth Foundations (AEF) embedding projections in an interactive Leaflet + Google Maps ...
-- **`credentials`**: Instructions for handling API keys and credentials safely, verifying their presence, and prompting the user to add them if missing using a safe protocol.
-- **`ee-install-and-authenticate`**: Guides Google Earth Engine (EE) authentication, Cloud Project configuration, and ee.Initialize() setup. Use when setting up Earth Engine credentials, configuring a quota project, o...
-- **`uv`**: Checks whether the uv Python package manager is installed and installs it if missing. Ensures uv is on PATH. Use when another skill requires uv as a prerequisite.
-- **`workflow-skill-creator`**: Distills a completed user workflow or interaction into a reusable agent skill. Use when the user asks to turn their workflow, interaction, or multi-step process into a skill, or wh...
+- **`chembl-database`**: بحث واستخراج قواعد البيانات عبر chemistry (chembl database).
+- **`cheminformatics-cofolding`**: تشغيل وإدارة البنية الجزيئية والبروتينات عبر chemistry (cheminformatics cofolding).
+- **`cheminformatics-core`**: تشغيل وإدارة التنبيهات والمراقبة عبر chemistry (cheminformatics core).
+- **`cheminformatics-doc2mol`**: تشغيل وإدارة قواعد البيانات عبر chemistry (cheminformatics doc2mol).
+- **`cheminformatics-ml`**: إنشاء وبناء تعلّم الآلة والنماذج عبر chemistry (cheminformatics ml).
+- **`cheminformatics-physics`**: تشغيل وإدارة المحاكاة والنمذجة عبر chemistry (cheminformatics physics).
+- **`cheminformatics-reactions`**: تشغيل وإدارة الكيمياء والمركبات عبر chemistry (cheminformatics reactions).
+- **`credentials`**: تشغيل وإدارة واجهات البرمجة API عبر chemistry (credentials).
+- **`literature-search-openalex`**: بحث واستخراج قواعد البيانات عبر chemistry (literature search openalex).
+- **`pubchem-database`**: بحث واستخراج قواعد البيانات عبر chemistry (pubchem database).
+- **`pubmed-database`**: فحص وتدقيق قواعد البيانات عبر chemistry (pubmed database).
+- **`rdkit-general`**: تشغيل وإدارة الكيمياء والمركبات عبر chemistry (rdkit general).
+- **`uv`**: تشغيل وإدارة «uv» ضمن تحليل المركبات والتفاعلات والحسابات الكيميائية.
+- **`workflow-skill-creator`**: أتمتة وربط خطوط المعالجة وسير العمل عبر chemistry (workflow skill creator).
 
-### `genomics` (18)
+### `earth-science` — تحليل بيانات علوم الأرض والمناخ والجيولوجيا (9)
 
-- **`alphagenome-atlas-website-links`**: Constructs deep-links and URLs for the AlphaGenome Atlas website. Supports generating single-variant exploration links (1-based VCF-style coordinates), genomic locus views (1-based...
-- **`alphagenome-model`**: Use when running live DNA sequence predictions, variant or interval scoring, track plotting, in silico mutagenesis (ISM), single-cell expression conditioning, input-gradient attrib...
-- **`alphagenome-variant-impact-score`**: Score, annotate, and analyze the functional impact of genetic variants using AlphaGenome Variant Impact (AVI) scores. Query variants by chromosome, position, and ref/alt alleles, a...
-- **`clinvar-database`**: Use when needing clinical significance, pathogenicity classifications (e.g., Pathogenic, Benign, VUS), clinical evidence rationales, or finding "hard positive" benchmark controls f...
-- **`credentials`**: Instructions for handling API keys and credentials safely, verifying their presence, and prompting the user to add them if missing using a safe protocol.
-- **`dbsnp-database`**: Use when you want to look up, map, and search for short genetic variants (SNPs, indels) in NCBI's dbSNP database. Resolves between rsIDs, genomic coordinates in VCF format, and HGV...
-- **`embl-ebi-ols`**: Query and search the EMBL-EBI Ontology Lookup Service (OLS) for biomedical ontology terms, definitions, and hierarchies across 250+ ontologies (e.g., GO, DOID, HP). Use when the us...
-- **`encode-ccres-database`**: Query the ENCODE Registry of cis-Regulatory Elements (cCREs) via the SCREEN GraphQL API, or make custom queries to the ENCODE Portal REST API for experiments and files (ChIP-seq pe...
-- **`ensembl-database`**: Query the Ensembl database to resolve gene, transcript, and protein IDs, fetch genomic or protein sequences, retrieve gene structures (exons), and get variant consequence and effec...
-- **`gnomad-database`**: Query the Genome Aggregation Database (gnomAD). Use when determining the rarity or allele frequency of specific genetic variants, retrieving gene constraint metrics (pLI, LOEUF) to...
-- **`gtex-database`**: Use when you want to retrieve quantitative RNA expression data and variant eQTL information from the GTEx (Genotype-Tissue Expression) Project across 54 non-diseased tissue sites.
-- **`jaspar-database`**: Query the JASPAR database for Transcription Factor (TF) binding profiles. Use when retrieving Position Frequency Matrices (PFMs) or Position Weight Matrices (PWMs) for specific TFs...
-- **`opentargets-database`**: Query Open Targets Platform for target-disease associations, drug target discovery, tractability/safety data, genetics/omics evidence, known drugs, for therapeutic target identific...
-- **`quickgo-database`**: Query the QuickGO and Evidence & Conclusion Ontology (ECO) REST API. Use this when you need to map genes to biological processes, molecular functions, or cellular components, find ...
-- **`ucsc-conservation-and-tfbs`**: Fetch Evolutionary Conservation scores (phyloP, phastCons) and Transcription Factor Binding Sites (TFBS) from the UCSC Genome Browser. Use when analyzing whether genomic variants o...
-- **`unibind-database`**: Queries the UniBind database for experimentally validated transcription factor (TF) binding sites. Use when retrieving direct TF-DNA interaction datasets, downloading binding site ...
-- **`uv`**: Checks whether the uv Python package manager is installed and installs it if missing. Ensures uv is on PATH. Use when another skill requires uv as a prerequisite.
-- **`workflow-skill-creator`**: Distills a completed user workflow or interaction into a reusable agent skill. Use when the user asks to turn their workflow, interaction, or multi-step process into a skill, or wh...
+- **`aef-embedding-projector`**: تشغيل وإدارة النماذج ثلاثية الأبعاد عبر earth-science (aef embedding projector).
+- **`aef-false-color-visualizer`**: إنشاء وبناء علوم الأرض والمناخ عبر earth-science (aef false color visualizer).
+- **`aef-supervised-inference`**: تشغيل وإدارة تعلّم الآلة والنماذج عبر earth-science (aef supervised inference).
+- **`aef-vector-sampler`**: تشغيل وإدارة علوم الأرض والمناخ عبر earth-science (aef vector sampler).
+- **`alphaearth-viewer`**: تشغيل وإدارة النماذج ثلاثية الأبعاد عبر earth-science (alphaearth viewer).
+- **`credentials`**: تشغيل وإدارة واجهات البرمجة API عبر earth-science (credentials).
+- **`ee-install-and-authenticate`**: إعداد وتخصيص المصادقة والهوية والصلاحيات عبر earth-science (ee install and authenticate).
+- **`uv`**: تشغيل وإدارة «uv» ضمن تحليل بيانات علوم الأرض والمناخ والجيولوجيا.
+- **`workflow-skill-creator`**: أتمتة وربط خطوط المعالجة وسير العمل عبر earth-science (workflow skill creator).
 
-### `human-robot-interaction` (1)
+### `genomics` — تحليل البيانات الجينومية والتسلسلات الحيوية (18)
 
-- **`gesture-refinement`**: Makes a MuJoCo robot imitate a person's gesture video, scored by a Gemini critic. Use only when given a human gesture video to imitate. Don't use for bring-up wave tests, manipulat...
+- **`alphagenome-atlas-website-links`**: فحص وتدقيق «alphagenome atlas website links» ضمن تحليل البيانات الجينومية والتسلسلات الحيوية.
+- **`alphagenome-model`**: تحليل ومراقبة الجينوم والتسلسل الحيوي عبر genomics (alphagenome model).
+- **`alphagenome-variant-impact-score`**: بحث واستخراج «alphagenome variant impact score» ضمن تحليل البيانات الجينومية والتسلسلات الحيوية.
+- **`clinvar-database`**: اختبار ومحاكاة قواعد البيانات عبر genomics (clinvar database).
+- **`credentials`**: تشغيل وإدارة واجهات البرمجة API عبر genomics (credentials).
+- **`dbsnp-database`**: بحث واستخراج قواعد البيانات عبر genomics (dbsnp database).
+- **`embl-ebi-ols`**: بحث واستخراج الاستعلامات وSQL عبر genomics (embl ebi ols).
+- **`encode-ccres-database`**: بحث واستخراج قواعد البيانات عبر genomics (encode ccres database).
+- **`ensembl-database`**: تشخيص وحل مشكلات قواعد البيانات عبر genomics (ensembl database).
+- **`gnomad-database`**: بحث واستخراج قواعد البيانات عبر genomics (gnomad database).
+- **`gtex-database`**: بحث واستخراج قواعد البيانات عبر genomics (gtex database).
+- **`jaspar-database`**: بحث واستخراج قواعد البيانات عبر genomics (jaspar database).
+- **`opentargets-database`**: بحث واستخراج قواعد البيانات عبر genomics (opentargets database).
+- **`quickgo-database`**: بحث واستخراج قواعد البيانات عبر genomics (quickgo database).
+- **`ucsc-conservation-and-tfbs`**: بحث واستخراج الجينوم والتسلسل الحيوي عبر genomics (ucsc conservation and tfbs).
+- **`unibind-database`**: بحث واستخراج قواعد البيانات عبر genomics (unibind database).
+- **`uv`**: تشغيل وإدارة «uv» ضمن تحليل البيانات الجينومية والتسلسلات الحيوية.
+- **`workflow-skill-creator`**: أتمتة وربط خطوط المعالجة وسير العمل عبر genomics (workflow skill creator).
 
-### `learnosity-build-aide` (8)
+### `human-robot-interaction` — تصميم التفاعل الآمن والذكي بين الإنسان والروبوت (1)
 
-- **`build-custom-questions-and-features`**: Guide a developer from the custom-questions-skeleton repo to a custom Question or Feature that is authored in Author API and rendered in Items API — choosing between a Question and...
-- **`content-migration`**: Guide a developer migrating content into a Learnosity item bank via the Data API — covering bank-to-bank copies, importing from another platform via QTI, the required save order, a...
-- **`customize-assessment-ui-regions`**: Guide a developer to design, review, debug or repair an Items API UI Regions configuration — choosing between layout presets, region_overrides and a full regions object, and handli...
-- **`generate-and-troubleshoot-request-signatures`**: Decide between SDK signing and a hand-rolled HMAC, and resolve a rejected Learnosity signature by mapping the reported error code to the one signed input that differs — domain, tim...
-- **`golden-path-author-items-reports`**: Guide a developer from zero to a working platform with content authoring, assessment delivery, and score reporting using Author API, Items API, and Reports API.
-- **`install-and-set-up-the-sdk`**: Guide a developer to install and configure the Learnosity SDK in their chosen server-side language (PHP, Python, Node.js, Ruby, Java, or .NET/C#) so they can generate signed reques...
-- **`lts-upgrade-paths`**: Decide a target LTS version, sequence the upgrade across the core APIs, and find the breaking changes for every hop, so an integration moves off an ageing or unpinned version witho...
-- **`multi-tenancy`**: Guide a developer building a platform for their own customers to implement, review or repair tenant segregation on one shared Learnosity account — establishing which boundary is en...
+- **`gesture-refinement`**: تشغيل وإدارة الفيديو عبر human-robot-interaction (gesture refinement).
 
-### `mass-spectrometry` (13)
+### `learnosity-build-aide` — بناء الأسئلة والاختبارات والتقييمات التعليمية Learnosity (8)
 
-- **`adduct-mass`**: Converts between the observed precursor m/z of an MS2 ion and the neutral monoisotopic mass of the analyte for a known ESI adduct, and looks up an adduct's charge, polarity and mon...
-- **`credentials`**: Instructions for handling API keys and credentials safely, verifying their presence, and prompting the user to add them if missing using a safe protocol.
-- **`gnps-spectral-search`**: Searches the public GNPS spectral libraries for experimental reference MS2 spectra that match a measured MS2 spectrum, directly or as mass-shifted analogs, and annotates the top hi...
-- **`magma`**: Annotates the MS2 fragment peaks of one candidate structure (SMILES) with in-silico substructures from MAGMa. Use when checking how well a known candidate explains a tandem mass sp...
-- **`metfrag`**: Ranks candidate molecular structures for an MS2 fragment spectrum by MetFrag in-silico fragmentation, with candidates from PubChem or a given list of SMILES. Use when identifying t...
-- **`mona-spectral-search`**: Searches the MassBank of North America (MoNA) library for reference MS2 spectra (experimental, plus flagged in-silico ones) that match a measured MS2 fragment spectrum and ranks th...
-- **`neutral-loss-lookup`**: Matches m/z differences in a tandem mass spectrum (MS/MS) against a curated list of literature neutral losses, such as water, carbon dioxide, or sugar, sulfate and phosphate conjug...
-- **`rdkit-smiles-validation`**: Validates a SMILES structure with RDKit and reports its canonical SMILES, molecular formula, monoisotopic mass, ring and double-bond counts and degrees of unsaturation (RDBE). Use ...
-- **`sirius`**: Ranks candidate molecular formulas for one singly charged MS2 precursor ion and annotates its fragment peaks with fragment formulas, de novo or for a known formula. Use when the mo...
-- **`spectral-coverage`**: Computes how much of a measured MS/MS spectrum a list of explained fragment peaks covers, by peak count and by intensity. Use when comparing how well candidate annotations or struc...
-- **`spectrum-preprocessing`**: Preprocesses (cleans and validates) a measured MS2 fragment peak list (m/z window, noise cut-off, peak-count limits, optional removal of peaks next to the precursor, merge of repea...
-- **`uv`**: Checks whether the uv Python package manager is installed and installs it if missing. Ensures uv is on PATH. Use when another skill requires uv as a prerequisite.
-- **`workflow-skill-creator`**: Distills a completed user workflow or interaction into a reusable agent skill. Use when the user asks to turn their workflow, interaction, or multi-step process into a skill, or wh...
+- **`build-custom-questions-and-features`**: إنشاء وبناء واجهات البرمجة API عبر learnosity-build-aide (build custom questions and features).
+- **`content-migration`**: إرشاد ومراجعة الحسابات البنكية عبر learnosity-build-aide (content migration).
+- **`customize-assessment-ui-regions`**: إعداد وتخصيص التصميم وأنظمة الواجهات عبر learnosity-build-aide (customize assessment ui regions).
+- **`generate-and-troubleshoot-request-signatures`**: تشخيص وحل مشكلات مجموعات وطلبات الـ API والعقود والتوقيع الإلكتروني عبر learnosity-build-aide (generate and troubleshoot request signatures).
+- **`golden-path-author-items-reports`**: إنشاء وبناء واجهات البرمجة API عبر learnosity-build-aide (golden path author items reports).
+- **`install-and-set-up-the-sdk`**: إعداد وتخصيص حزمة التطوير SDK عبر learnosity-build-aide (install and set up the sdk).
+- **`lts-upgrade-paths`**: إعداد وتخصيص الجينوم والتسلسل الحيوي عبر learnosity-build-aide (lts upgrade paths).
+- **`multi-tenancy`**: إرشاد ومراجعة العملاء وجهات الاتصال عبر learnosity-build-aide (multi tenancy).
 
-### `robotics-hardware-design` (2)
+### `mass-spectrometry` — تحليل بيانات مطيافية الكتلة والمركبات (13)
 
-- **`hardware-skill-codesign`**: Co-designs 3D-printable robot tools, jigs, fixtures, and articulated desktop robots with manipulation skills, dual-source electrical/BOM checks, modular swappable parts, fail-early...
-- **`printable-cad-to-mujoco`**: Bridges 3D-printable CAD parts (build123d or binary STL) to physics-ready MuJoCo MJCF assets and ManipulationAssetBundle manifests with FDM printability checks, concave convex-hull...
+- **`adduct-mass`**: تشغيل وإدارة «adduct mass» ضمن تحليل بيانات مطيافية الكتلة والمركبات.
+- **`credentials`**: تشغيل وإدارة واجهات البرمجة API عبر mass-spectrometry (credentials).
+- **`gnps-spectral-search`**: بحث واستخراج مطيافية الكتلة عبر mass-spectrometry (gnps spectral search).
+- **`magma`**: تشغيل وإدارة «magma» ضمن تحليل بيانات مطيافية الكتلة والمركبات.
+- **`metfrag`**: تشغيل وإدارة البنية الجزيئية والبروتينات عبر mass-spectrometry (metfrag).
+- **`mona-spectral-search`**: بحث واستخراج مطيافية الكتلة عبر mass-spectrometry (mona spectral search).
+- **`neutral-loss-lookup`**: بحث واستخراج مطيافية الكتلة عبر mass-spectrometry (neutral loss lookup).
+- **`rdkit-smiles-validation`**: بحث واستخراج البنية الجزيئية والبروتينات عبر mass-spectrometry (rdkit smiles validation).
+- **`sirius`**: تشغيل وإدارة البنية الجزيئية والبروتينات عبر mass-spectrometry (sirius).
+- **`spectral-coverage`**: تشغيل وإدارة «spectral coverage» ضمن تحليل بيانات مطيافية الكتلة والمركبات.
+- **`spectrum-preprocessing`**: بحث واستخراج «spectrum preprocessing» ضمن تحليل بيانات مطيافية الكتلة والمركبات.
+- **`uv`**: تشغيل وإدارة «uv» ضمن تحليل بيانات مطيافية الكتلة والمركبات.
+- **`workflow-skill-creator`**: أتمتة وربط خطوط المعالجة وسير العمل عبر mass-spectrometry (workflow skill creator).
 
-### `robotics-overview` (2)
+### `robotics-hardware-design` — تصميم العتاد والمكونات الميكانيكية والإلكترونية للروبوتات (2)
 
-- **`robotics-overview`**: Overview and routing guide for the Antigravity Robotics plugin suite and CAD and Simulation plugin. Use when the user asks what robotics plugins exist, which robotics plugin to ins...
-- **`share-example`**: Packages a real-robot or simulation demo (compact transcript.jsonl, final files, videos under 10 MB) into a scrubbed bundle with a pre-filled Show and tell GitHub Discussions URL. ...
+- **`hardware-skill-codesign`**: إنشاء وبناء النماذج ثلاثية الأبعاد عبر robotics-hardware-design (hardware skill codesign).
+- **`printable-cad-to-mujoco`**: فحص وتدقيق التصميم الهندسي CAD عبر robotics-hardware-design (printable cad to mujoco).
 
-### `robotics-planning-and-control` (13)
+### `robotics-overview` — مدخل وتوجيه شامل لهندسة الروبوتات (2)
 
-- **`charuco-calibration`**: Calibrates robot workcells (intrinsics, eye-in-hand and world extrinsics, table plane, latency, and joint offsets) from one printed ChArUco sheet. Use only when the user asks for C...
-- **`fr3-duo-control`**: Franka Duo robot only (Franka Research 3 / FR3 Duo dual-arm cell with Robotiq 2F-85 grippers, ZED Mini and RealSense D405 cameras). Brings up, calibrates, homes, and controls it vi...
-- **`i2rt-yam-bringup`**: Checks and installs the I2RT YAM SDK (i2rt), configures Linux socketcan or macOS/Windows gs_usb CAN bringup for I2RT YAM robot arms, and provides a wave smoke test (wave.py). Use o...
-- **`i2rt-yam-ik`**: Solves 6-DOF inverse kinematics for the I2RT YAM and YAM Pro robot arm using Mink + DAQP on combined YAM + gripper MJCF. Use only when computing joint targets or local Cartesian mo...
-- **`iteration`**: Staged execution and video-based debugging workflow for physical or MuJoCo simulated robots: splitting a robot manipulation task into stages, testing each stage with one script, re...
-- **`motion-planning`**: Plans collision-free 6-DoF grasped-object paths, coupled robot arm+object joint trajectories, and Cartesian contact strokes for manipulation arms (SO-101, I2RT YAM, ALOHA, or MuJoC...
-- **`pick-and-place`**: Cross-embodiment robotic pick-and-place guide and gripper/wrist helpers for grasping, moving, rotating, stacking, binning, or placing objects in simulation or on hardware. Use when...
-- **`rgb-object-localization`**: Localizes metric 3D object coordinates and principal orientation axes of manipulation targets for robot arms (SO-101, I2RT YAM, ALOHA, or MuJoCo tabletop scenes) from RGB-only work...
-- **`robot-repl`**: Persistent live Python REPL daemon for perceive-nudge robot control, live camera snaps, and safe park-before-close teardown. Use by default when driving physical or simulated robot...
-- **`so101-bringup`**: Guides physical SO-101 6-DOF robot arm bring-up (LeRobot and MuJoCo Playground compatible) from environment setup through Hello World wave: environment check with lightweight Feete...
-- **`visual-servoing`**: Aligns an eye-in-hand physical or simulated robot arm end-effector (SO-101, I2RT YAM, or MuJoCo robot grippers) and grasp orientation to sub-millimeter precision using robot IBVS (...
-- **`workspace-calibration`**: Lazy cross-session robot workspace calibration (.robot_calibration.json) and tested helpers for surface-height probing, wrist hand-eye checks or local Jacobians, camera staleness, ...
-- **`xlerobot-bringup`**: Guides physical XLeRobot (dual SO-101 arms, optional 2-DOF pan/tilt head, and optional mobile wheel base) bring-up: Feetech SDK check, dual-bus Left/Right and module discovery, 3-s...
+- **`robotics-overview`**: إنشاء وبناء الروبوتات والتحكم عبر robotics-overview (overview).
+- **`share-example`**: تشغيل وإدارة الروبوتات والتحكم عبر robotics-overview (share example).
 
-### `robotics-simulation` (17)
+### `robotics-planning-and-control` — تخطيط الحركة وخوارزميات التحكم في الروبوتات (13)
 
-- **`blender-creation`**: Creates physically calibrated, articulated, PBR-textured 3D MuJoCo assets (MJCF model.xml, .mjz, mjSpec) from scratch using headless Blender (bpy, bmesh, blender_mesh_utils, asset_...
-- **`mujoco-accelerated`**: MuJoCo GPU and TPU batch simulation with MJX (mujoco.mjx in JAX) and MJWarp (mujoco_warp in CUDA): parallel rollouts (jax.vmap), trajectory scan (jax.lax.scan), differentiability, ...
-- **`mujoco-audit`**: Audits, validates, and remediates MuJoCo 3D assets (MJCF model.xml, .mjz archives, or mjSpec models) using the 7-point static/PBR/mesh hygiene checker (--static_only), the 10-scena...
-- **`mujoco-gui`**: Dear ImGui and ImPlot user interface design for MuJoCo Studio and MuJoCo viewer plugins (C++ ux/ components and Python ViewerPlugin build_gui panels): immediate-mode layout, Tables...
-- **`mujoco-parity`**: Cross-engine physics parity comparison between MuJoCo (CPU, float64) and accelerated backends (MJWarp CUDA, MJX JAX, float32): stage-by-stage mj_forward vs mjw.forward isolation, n...
-- **`mujoco-playground`**: Runs and zero-shot transfers robot controllers across MuJoCo Playground sim and physical SO-101 or I2RT YAM DeviceLayers (plus sim G1 and Trossen WXAI) via PlaygroundSim2Real and s...
-- **`mujoco-playground-rl`**: Authors, inspects in Studio, audits, trains, monitors in TensorBoard, and deploys GPU-accelerated locomotion, dexterous, and vision RL tasks on MuJoCo Playground and Menagerie robo...
-- **`mujoco-python`**: MuJoCo Python (`import mujoco`) simulation lifecycle (MjSpec, MjModel, MjData), stepping (mj_step, mj_step1, mj_step2, mj_forward), named access (data.body, model.geom), bind(), mu...
-- **`mujoco-rendering`**: MuJoCo offscreen image rendering using mujoco.Renderer in Python and the MuJoCo C/C++ rendering pipeline (mjrContext, mjvScene, mjr_render, mjr_readPixels): RGB, metric depth maps,...
-- **`mujoco-showcase-shot`**: Renders a studio-lit 360-degree turntable showcase video (.mp4) and keyframe sheet for a MuJoCo asset (MJCF model.xml, .mjz, or mjSpec/MjModel) using MuJoCo's Filament PBR renderer...
-- **`mujoco-spec-editing`**: MuJoCo procedural model authoring, editing, and tuning with MjSpec (`mujoco.MjSpec` in Python and `mjSpec` in C++): bodies, geoms, joints, sites, cameras, sub-model attachment with...
-- **`mujoco-studio`**: Builds and launches interactive MuJoCo Studio viewers and plugins in Python and C++, covering decoupled sim/viewer threads, Snapshot and Event messaging, lifecycle events, WebViewe...
-- **`mujoco-studio-sidecar`**: Runs the MuJoCo Studio Web sidecar (studiod daemon) to stream a live, hot-reloading MuJoCo simulation into the Antigravity aux pane. Use only when MuJoCo or mujoco_studio is used t...
-- **`sim2real-gauntlet`**: Verifies a robot manipulation controller in MuJoCo simulation (robosim_gauntlet) across perturbation tiers T0-T4 with .mcap logging, physical safety grading, and paired Common Rand...
-- **`sim2real-iteration`**: Guides disciplined MuJoCo robotics sim-to-real controller iteration using robosim_gauntlet verification, preflight scene/goal audits, deterministic episode forking, paired Common R...
-- **`sysid-excitation`**: Generates safe rest-to-rest SysID excitation, records telemetry, and fits MuJoCo dynamics with mujoco.sysid (FR3 Duo, Trossen WXAI, YAM / YAM Pro, or custom arms). Use only when th...
-- **`task-studio`**: Author, verify, and inspect declarative MuJoCo tasks in MuJoCo Studio using composable plugins (TaskStudioSimPlugin, TaskStudioViewerPlugin) and verify_task.py: live 0-100% predica...
+- **`charuco-calibration`**: تشغيل وإدارة قواعد البيانات عبر robotics-planning-and-control (charuco calibration).
+- **`fr3-duo-control`**: بحث واستخراج الروبوتات والتحكم عبر robotics-planning-and-control (fr3 duo control).
+- **`i2rt-yam-bringup`**: اختبار ومحاكاة الروبوتات والتحكم عبر robotics-planning-and-control (i2rt yam bringup).
+- **`i2rt-yam-ik`**: تشغيل وإدارة الروبوتات والتحكم عبر robotics-planning-and-control (i2rt yam ik).
+- **`iteration`**: نشر وإطلاق المهام وقوائم العمل عبر robotics-planning-and-control (iteration).
+- **`motion-planning`**: تشغيل وإدارة العملاء وجهات الاتصال عبر robotics-planning-and-control (motion planning).
+- **`pick-and-place`**: إرشاد ومراجعة الروبوتات والتحكم عبر robotics-planning-and-control (pick and place).
+- **`rgb-object-localization`**: تشغيل وإدارة النماذج ثلاثية الأبعاد عبر robotics-planning-and-control (rgb object localization).
+- **`robot-repl`**: تشغيل وإدارة الروبوتات والتحكم عبر robotics-planning-and-control (robot repl).
+- **`so101-bringup`**: فحص وتدقيق المتغيرات وإعدادات البيئة عبر robotics-planning-and-control (so101 bringup).
+- **`visual-servoing`**: تشغيل وإدارة الروبوتات والتحكم عبر robotics-planning-and-control (visual servoing).
+- **`workspace-calibration`**: تشغيل وإدارة الروبوتات والتحكم عبر robotics-planning-and-control (workspace calibration).
+- **`xlerobot-bringup`**: فحص وتدقيق حزمة التطوير SDK عبر robotics-planning-and-control (xlerobot bringup).
 
-### `science-overview` (1)
+### `robotics-simulation` — محاكاة الروبوتات وبيئات التشغيل الافتراضية (17)
 
-- **`science-overview`**: Antigravity for science highlights and an overview of the main science plugins. Use when the user asks what's new in Antigravity for science, about science launches, announcements ...
+- **`blender-creation`**: إنشاء وبناء النماذج ثلاثية الأبعاد عبر robotics-simulation (blender creation).
+- **`mujoco-accelerated`**: فحص وتدقيق المحاكاة والنمذجة عبر robotics-simulation (mujoco accelerated).
+- **`mujoco-audit`**: فحص وتدقيق النماذج ثلاثية الأبعاد عبر robotics-simulation (mujoco audit).
+- **`mujoco-gui`**: إنشاء وبناء التصميم وأنظمة الواجهات عبر robotics-simulation (mujoco gui).
+- **`mujoco-parity`**: إعداد وتخصيص المحاكاة والنمذجة عبر robotics-simulation (mujoco parity).
+- **`mujoco-playground`**: تشغيل وإدارة الروبوتات والتحكم عبر robotics-simulation (mujoco playground).
+- **`mujoco-playground-rl`**: تشغيل وإدارة المهام وقوائم العمل عبر robotics-simulation (mujoco playground rl).
+- **`mujoco-python`**: تحويل ومعالجة المحاكاة والنمذجة عبر robotics-simulation (mujoco python).
+- **`mujoco-rendering`**: أتمتة وربط الصور والرسوميات عبر robotics-simulation (mujoco rendering).
+- **`mujoco-showcase-shot`**: تشغيل وإدارة الفيديو عبر robotics-simulation (mujoco showcase shot).
+- **`mujoco-spec-editing`**: تشغيل وإدارة «mujoco spec editing» ضمن محاكاة الروبوتات وبيئات التشغيل الافتراضية.
+- **`mujoco-studio`**: أتمتة وربط «mujoco studio» ضمن محاكاة الروبوتات وبيئات التشغيل الافتراضية.
+- **`mujoco-studio-sidecar`**: فحص وتدقيق المحاكاة والنمذجة عبر robotics-simulation (mujoco studio sidecar).
+- **`sim2real-gauntlet`**: تشغيل وإدارة الروبوتات والتحكم عبر robotics-simulation (sim2real gauntlet).
+- **`sim2real-iteration`**: تشغيل وإدارة الروبوتات والتحكم عبر robotics-simulation (sim2real iteration).
+- **`sysid-excitation`**: تشغيل وإدارة واجهات البرمجة API عبر robotics-simulation (sysid excitation).
+- **`task-studio`**: فحص وتدقيق المهام وقوائم العمل عبر robotics-simulation (task studio).
 
-### `scientific-literature` (19)
+### `science-overview` — نظرة شاملة وموجه لمهارات البحث العلمي (1)
 
-- **`citation-check-viewer`**: Interactive scientific citations diagnostics and reference auditing viewer. Renders bibliography metadata verification, claim-level fact-checking results, and manuscript PDF eviden...
-- **`citation-checker`**: Audits scientific bibliographies and fact-checks attributed claims against cited papers. Extracts references and attributed claims from manuscripts or standalone reference lists, v...
-- **`clinical-trials-database`**: Query ClinicalTrials.gov via APIv2. Use when you want to search for trials by condition, drug, location, status, or phase; retrieve trial details by NCT ID; check eligibility/inclu...
-- **`credentials`**: Instructions for handling API keys and credentials safely, verifying their presence, and prompting the user to add them if missing using a safe protocol.
-- **`curated-dataset-viewer`**: Displays curated scientific datasets as an interactive table with source evidence quotes, pipeline progress, and source paper links. Supports filtering, sorting, and CSV or Excel (...
-- **`dataset-curator`**: Extracts structured data points, measurements, and annotations from scientific literature into strict JSON schemas, with scalable delegation patterns for multi-paper collections. U...
-- **`literature-search-arxiv`**: Search for scientific papers, preprints, and publications on arXiv. Extract metadata, abstracts, and download full-text PDFs or HTML versions of papers. Use when the user asks to f...
-- **`literature-search-biorxiv`**: Browse and filter life sciences, biology, and medical preprints from bioRxiv and medRxiv. Supports fetching paper metadata by DOI, and browsing by date range with category and keyw...
-- **`literature-search-europepmc`**: Search Europe PMC for scientific literature and download open-access full texts and PDFs. Retrieve full-text XML/plain text by PMCID, get citation lists and bibliography.
-- **`literature-search-openalex`**: Query the OpenAlex scholarly database for research papers, authors, institutions, topics, sources, publishers, funders, geo-locations, and keywords. Use when searching academic pap...
-- **`map-ncbi-taxonomy`**: Use when you need to map a free text species name to a clear scientific term (NCBI taxonomy id).
-- **`map-uberon`**: Use when you need to map a free text anatomical location or cell type to a clear scientific term.
-- **`openfda-database`**: Query, search, and download data from the openFDA API for drugs, devices, foods, tobacco, cosmetics, animal and veterinary products, substances, and transparency data. Use for FDA ...
-- **`paper-finder`**: Use when downloading academic papers / literature (as pdfs, xmls, tex, txt, figures, or supplements). Do NOT use for paper search or querying paper metadata without downloading.
-- **`paper-processing`**: Use when decomposing downloaded academic paper directories, PDFs, or supplementary files (.xlsx, .xls, .csv, .tsv, .docx, .doc, .zip) into structured text segments, high-resolution...
-- **`predictingthepast`**: Ancient text restoration, attribution, dating, contextualization, and embedding via Aeneas (Latin) / Ithaca (Ancient Greek). Use when asked to "restore", "attribute", "date", "cont...
-- **`pubmed-database`**: Search PubMed for scientific literature, including published clinical trials. Fetch abstracts and full text. Link published research to biological databases (gene, protein, nucleot...
-- **`uv`**: Checks whether the uv Python package manager is installed and installs it if missing. Ensures uv is on PATH. Use when another skill requires uv as a prerequisite.
-- **`workflow-skill-creator`**: Distills a completed user workflow or interaction into a reusable agent skill. Use when the user asks to turn their workflow, interaction, or multi-step process into a skill, or wh...
+- **`science-overview`**: تشغيل وإدارة «overview» ضمن نظرة شاملة وموجه لمهارات البحث العلمي.
 
-### `structural-biology` (18)
+### `scientific-literature` — البحث وتحليل الأوراق والمراجع العلمية (19)
 
-- **`alphafold-database-fetch-and-analyze`**: Retrieve and analyze AlphaFold predicted structures for a protein. Use when the user provides a specific UniProt Accession ID and wants structural confidence metrics (pLDDT), domai...
-- **`alphafold-kinome`**: Use when finding upstream Ser/Thr kinases for a phosphosite, profiling predicted pSer/pThr sites across a protein, or finding downstream substrates for a Ser/Thr kinase across huma...
-- **`alphafold3`**: Folds protein monomers, multimers, nucleic acids, and ligand complexes with AlphaFold 3 on Google Cloud by running full sharded genetic, RNA, and PDB template searches on Cloud Bat...
-- **`biomolecular-structure-viewer`**: Interactive 3D biomolecular structure viewer via Mol*. Renders 3D molecular structures from local workspace files (.cif, .mmcif, .pdb) or conversation artifacts, and manages user 3...
-- **`credentials`**: Instructions for handling API keys and credentials safely, verifying their presence, and prompting the user to add them if missing using a safe protocol.
-- **`foldseek-structural-search`**: Performs 3D structural searches of proteins against various databases (PDB, AlphaFold, CATH, MGnify, etc.) using the Foldseek API. Use ONLY when the user provides a physical 3D coo...
-- **`human-protein-atlas-database`**: Use when you want to retrieve semi-quantitative protein expression and spatial localisation data from the Human Protein Atlas (HPA).
-- **`interpro-database`**: Identify domains, families, and sites in proteins; find all proteins in a family or sharing a domain; explore species distribution for a domain; annotate genomes with protein famil...
-- **`ncbi-sequence-fetch`**: Retrieve protein and nucleotide sequences from NCBI databases using E-utilities. Supports direct accession lookup, CDS translation, gene+organism search, locus lookup, PubMed-linke...
-- **`pdb-database`**: Use when you want to search for or download experimentally-determined 3D structures for biomolecules (proteins, nucleic acids, bound ligands). Supports searching by sequence simila...
-- **`protein-sequence-msa`**: Performs multiple sequence alignment of proteins with EBI Clustal Omega. Use when you need to align multiple sequences to assess similarity, domain conservation, or key residue con...
-- **`protein-sequence-similarity-search`**: Searches for homologous protein sequences using MMseqs2 (fast, default) or BLAST (comprehensive, fallback). Trigger this whenever the user provides a protein sequence or FASTA file...
-- **`pymol`**: Visualize, analyze, and render protein and molecular structures using PyMOL. Use when the user wants to create images of protein structures, perform structural alignments or superp...
-- **`reactome-database`**: Query the Reactome database (Analysis and Content Services). Use when the user asks about pathway analysis, gene list enrichment, retrieving results by token, finding unmapped or n...
-- **`string-database`**: Query the STRING database for protein-protein interactions (PPIs), functional enrichment, and homology. Use when the user asks about interactions between specific proteins, interac...
-- **`uniprot-database`**: Access protein metadata, function, taxonomy, and sequences across UniProtKB, UniParc, and UniRef. Use when searching for proteins, mapping identifiers, or retrieving functional ann...
-- **`uv`**: Checks whether the uv Python package manager is installed and installs it if missing. Ensures uv is on PATH. Use when another skill requires uv as a prerequisite.
-- **`workflow-skill-creator`**: Distills a completed user workflow or interaction into a reusable agent skill. Use when the user asks to turn their workflow, interaction, or multi-step process into a skill, or wh...
+- **`citation-check-viewer`**: فحص وتدقيق «citation check viewer» ضمن البحث وتحليل الأوراق والمراجع العلمية.
+- **`citation-checker`**: فحص وتدقيق «citation checker» ضمن البحث وتحليل الأوراق والمراجع العلمية.
+- **`clinical-trials-database`**: فحص وتدقيق قواعد البيانات عبر scientific-literature (clinical trials database).
+- **`credentials`**: تشغيل وإدارة واجهات البرمجة API عبر scientific-literature (credentials).
+- **`curated-dataset-viewer`**: أتمتة وربط قواعد البيانات عبر scientific-literature (curated dataset viewer).
+- **`dataset-curator`**: بحث واستخراج «dataset curator» ضمن البحث وتحليل الأوراق والمراجع العلمية.
+- **`literature-search-arxiv`**: بحث واستخراج «literature search arxiv» ضمن البحث وتحليل الأوراق والمراجع العلمية.
+- **`literature-search-biorxiv`**: بحث واستخراج «literature search biorxiv» ضمن البحث وتحليل الأوراق والمراجع العلمية.
+- **`literature-search-europepmc`**: بحث واستخراج «literature search europepmc» ضمن البحث وتحليل الأوراق والمراجع العلمية.
+- **`literature-search-openalex`**: بحث واستخراج قواعد البيانات عبر scientific-literature (literature search openalex).
+- **`map-ncbi-taxonomy`**: تشغيل وإدارة الخرائط والمواقع عبر scientific-literature (map ncbi taxonomy).
+- **`map-uberon`**: تشغيل وإدارة الخرائط والمواقع عبر scientific-literature (map uberon).
+- **`openfda-database`**: بحث واستخراج قواعد البيانات عبر scientific-literature (openfda database).
+- **`paper-finder`**: بحث واستخراج «paper finder» ضمن البحث وتحليل الأوراق والمراجع العلمية.
+- **`paper-processing`**: تشغيل وإدارة «paper processing» ضمن البحث وتحليل الأوراق والمراجع العلمية.
+- **`predictingthepast`**: بحث واستخراج «predictingthepast» ضمن البحث وتحليل الأوراق والمراجع العلمية.
+- **`pubmed-database`**: فحص وتدقيق قواعد البيانات عبر scientific-literature (pubmed database).
+- **`uv`**: تشغيل وإدارة «uv» ضمن البحث وتحليل الأوراق والمراجع العلمية.
+- **`workflow-skill-creator`**: أتمتة وربط خطوط المعالجة وسير العمل عبر scientific-literature (workflow skill creator).
+
+### `structural-biology` — تحليل البنية ثلاثية الأبعاد للبروتينات والجزيئات (18)
+
+- **`alphafold-database-fetch-and-analyze`**: بحث واستخراج قواعد البيانات عبر structural-biology (alphafold database fetch and analyze).
+- **`alphafold-kinome`**: تشغيل وإدارة تحسين الأداء والسرعة عبر structural-biology (alphafold kinome).
+- **`alphafold3`**: تشغيل وإدارة البنية الجزيئية والبروتينات عبر structural-biology (alphafold3).
+- **`biomolecular-structure-viewer`**: تشغيل وإدارة النماذج ثلاثية الأبعاد عبر structural-biology (biomolecular structure viewer).
+- **`credentials`**: تشغيل وإدارة واجهات البرمجة API عبر structural-biology (credentials).
+- **`foldseek-structural-search`**: بحث واستخراج البنية الجزيئية والبروتينات عبر structural-biology (foldseek structural search).
+- **`human-protein-atlas-database`**: بحث واستخراج قواعد البيانات والبنية الجزيئية والبروتينات عبر structural-biology (human protein atlas database).
+- **`interpro-database`**: بحث واستخراج قواعد البيانات عبر structural-biology (interpro database).
+- **`ncbi-sequence-fetch`**: بحث واستخراج الجينوم والتسلسل الحيوي عبر structural-biology (ncbi sequence fetch).
+- **`pdb-database`**: بحث واستخراج قواعد البيانات عبر structural-biology (pdb database).
+- **`protein-sequence-msa`**: بحث واستخراج البنية الجزيئية والبروتينات والجينوم والتسلسل الحيوي عبر structural-biology (protein sequence msa).
+- **`protein-sequence-similarity-search`**: بحث واستخراج البنية الجزيئية والبروتينات والجينوم والتسلسل الحيوي عبر structural-biology (protein sequence similarity search).
+- **`pymol`**: إنشاء وبناء البنية الجزيئية والبروتينات عبر structural-biology (pymol).
+- **`reactome-database`**: بحث واستخراج قواعد البيانات عبر structural-biology (reactome database).
+- **`string-database`**: بحث واستخراج قواعد البيانات عبر structural-biology (string database).
+- **`uniprot-database`**: بحث واستخراج قواعد البيانات عبر structural-biology (uniprot database).
+- **`uv`**: تشغيل وإدارة «uv» ضمن تحليل البنية ثلاثية الأبعاد للبروتينات والجزيئات.
+- **`workflow-skill-creator`**: أتمتة وربط خطوط المعالجة وسير العمل عبر structural-biology (workflow skill creator).

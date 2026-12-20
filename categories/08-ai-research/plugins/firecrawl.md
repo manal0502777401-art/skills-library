@@ -1,20 +1,20 @@
-# 📦 `firecrawl`
+# 📦 `firecrawl` — زحف واستخراج محتوى صفحات الويب النظيف Firecrawl
 
-- **التصنيف:** 🤖 [الذكاء الاصطناعي والبحث الذكي](../README.md) (`AI, LLMs, Web Search & Visibility`)
-- **عدد المهارات:** 2
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 🤖 [الذكاء الاصطناعي والبحث الذكي](../README.md) (`AI, LLMs, Web Search & Visibility`)
+- **عدد المهارات:** 2 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `firecrawl` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=firecrawl)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`firecrawl`** | 📦 إضافة | Use when a request needs external sources, current facts, listings, a supplied URL, papers, or library and API documentation. When using Firecrawl for the request, use firecrawl_search to find sources and firecrawl_scrape to read a supplied or discovered URL. Firecrawl also retrieves documents, collects structured data, and tracks website changes. Respect explicit source and tool preferences. |
-| **`firecrawl-deep-research`** | 📦 إضافة | Research complex questions and synthesize relevant evidence into a clear, cited answer. Useful for competitive and market analysis, company research, prospect discovery, enrichment, historical comparisons, and evaluating conflicting claims. Adapt the depth and format to the question; use when a focused search or single-page read is insufficient. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`firecrawl`** | بحث واستخراج مجموعات وطلبات الـ API عبر firecrawl (firecrawl). | عند الحاجة إلى بحث واستخراج مجموعات وطلبات الـ API | Use when a request needs external sources, current facts, listings, a supplied URL, papers, or library and API documentation. When using Fir... |
+| **`firecrawl-deep-research`** | بحث واستخراج «deep research» ضمن زحف واستخراج محتوى صفحات الويب النظيف Firecrawl. | عند العمل على deep research في firecrawl | Research complex questions and synthesize relevant evidence into a clear, cited answer. Useful for competitive and market analysis, company ... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة firecrawl ضمن تصنيف الذكاء الاصطناعي والبحث الذكي لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة firecrawl (زحف واستخراج محتوى صفحات الويب النظيف Firecrawl) ضمن قسم الذكاء الاصطناعي والبحث الذكي لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

@@ -1,32 +1,32 @@
-# 📦 `chemistry`
+# 📦 `chemistry` — تحليل المركبات والتفاعلات والحسابات الكيميائية
 
-- **التصنيف:** 🔬 [العلوم والأبحاث الحيوية والروبوتات والتعليم](../README.md) (`Science, Biotech, Robotics & EdTech`)
-- **عدد المهارات:** 14
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 🔬 [العلوم والأبحاث الحيوية والروبوتات والتعليم](../README.md) (`Science, Biotech, Robotics & EdTech`)
+- **عدد المهارات:** 14 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `chemistry` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=chemistry)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`chembl-database`** | 📦 إضافة | Query the ChEMBL database for bioactive molecules, drug targets, bioactivity data, approved drugs, and chemical structures. Use when the user asks about compounds, targets, IC50/Ki values, drug mechanisms, or structure searches. |
-| **`cheminformatics-cofolding`** | 📦 إضافة | Co-folds protein-ligand, protein-DNA/RNA, and covalent inhibitor complexes: prepares AlphaFold 3 JSON, Boltz-2 YAML, and Boltz API (boltz-2.1) inputs, extracts bound ligand poses from mmCIF/PDB, and computes 3D protein-ligand interaction fingerprints (PLIF) and pharmacophore overlaps. |
-| **`cheminformatics-core`** | 📦 إضافة | Computes RDKit physicochemical descriptors (MW, cLogP, TPSA, CNS MPO, SA score), PAINS/Brenk structural alerts, pH 7.4 ionization, congeneric series curation, activity cliffs, combinatorial library enumeration, vendor pricing, and organometallic %V_bur sterics. |
-| **`cheminformatics-doc2mol`** | 📦 إضافة | Extracts and curates validated chemical structures from patents, literature, synthesis procedures, and Markush core/R-group tables: resolves IUPAC names via OPSIN and PubChem, retrieves Google Patents full text and assay tables, and exports curated SDF/CSV. |
-| **`cheminformatics-ml`** | 📦 إضافة | Trains, benchmarks, and evaluates predictive SAR and QSAR/ADMET models for chemical series: small-N regularized regressors, nested cross-validation, Tukey HSD model tiering, scaffold/temporal splitting, matched molecular pairs (MMPA), similarity attribution maps, model persistence, and candidate scoring. |
-| **`cheminformatics-physics`** | 📦 إضافة | Simulates 3D molecular physics, conformer ensembles, and CADD workflows: pH-dependent ligand and receptor protonation, ETKDGv3 3D conformer generation, dihedral/relaxed PES torsion scans, AutoDock Vina/smina docking, conformational ligand strain energy, PROTAC/macrocycle 3D geometry, and OpenMM molecular dynamics. |
-| **`cheminformatics-reactions`** | 📦 إضافة | Proposes and models organic reactions, retrosynthesis, multi-step synthesis routes, intramolecular cyclizations, and reaction SMARTS: checks experimental precedents first, validates atom conservation, prochirality (pro-R/pro-S, Re/Si), topicity, 1H/13C NMR equivalence, and stereogenesis, and renders 2D curved-arrow mechanisms. |
-| **`credentials`** | 📦 إضافة | Instructions for handling API keys and credentials safely, verifying their presence, and prompting the user to add them if missing using a safe protocol. |
-| **`literature-search-openalex`** | 📦 إضافة | Query the OpenAlex scholarly database for research papers, authors, institutions, topics, sources, publishers, funders, geo-locations, and keywords. Use when searching academic papers, resolving DOIs, downloading open-access PDFs, finding an author's publications, aggregating bibliometric data (citation counts, h-index, impact factor), exploring the research taxonomies, or performing DOI lookups. |
-| **`pubchem-database`** | 📦 إضافة | Query PubChem, search by name/CID/SMILES, retrieve properties, similarity/substructure searches, bioactivity, for cheminformatics. Use when a user asks about a specific chemical, drug, or molecule. |
-| **`pubmed-database`** | 📦 إضافة | Search PubMed for scientific literature, including published clinical trials. Fetch abstracts and full text. Link published research to biological databases (gene, protein, nucleotide, PubChem) to discover associations between papers and specific compounds or genes. Verify medical spelling, match raw citations, and cache result sets for bulk processing. Interfaces NCBI E-utilities and PMC BioC APIs. |
-| **`rdkit-general`** | 📦 إضافة | Generates 2D chemical structure depictions (PNG/SVG), interactive HTML compound grids, standalone chemical applications/visualizers, and ChemDraw (.cdxml/.cdx) documents using ACS 1996 publication styling; validates IUPAC/stereochemical nomenclature and provides shared RDKit version compatibility helpers. |
-| **`uv`** | 📦 إضافة | Checks whether the uv Python package manager is installed and installs it if missing. Ensures uv is on PATH. Use when another skill requires uv as a prerequisite. |
-| **`workflow-skill-creator`** | 📦 إضافة | Distills a completed user workflow or interaction into a reusable agent skill. Use when the user asks to turn their workflow, interaction, or multi-step process into a skill, or when they say "make this a skill", "create a skill from what we just did", "package this workflow" or similar. Do not use for creating skills from scratch without an existing workflow (use a generic skill-creator for that). |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`chembl-database`** | بحث واستخراج قواعد البيانات عبر chemistry (chembl database). | عند الحاجة إلى بحث واستخراج قواعد البيانات | Query the ChEMBL database for bioactive molecules, drug targets, bioactivity data, approved drugs, and chemical structures. Use when the use... |
+| **`cheminformatics-cofolding`** | تشغيل وإدارة البنية الجزيئية والبروتينات عبر chemistry (cheminformatics cofolding). | عند الحاجة إلى تشغيل وإدارة البنية الجزيئية والبروتينات | Co-folds protein-ligand, protein-DNA/RNA, and covalent inhibitor complexes: prepares AlphaFold 3 JSON, Boltz-2 YAML, and Boltz API (boltz-2.... |
+| **`cheminformatics-core`** | تشغيل وإدارة التنبيهات والمراقبة عبر chemistry (cheminformatics core). | عند الحاجة إلى تشغيل وإدارة التنبيهات والمراقبة | Computes RDKit physicochemical descriptors (MW, cLogP, TPSA, CNS MPO, SA score), PAINS/Brenk structural alerts, pH 7.4 ionization, congeneri... |
+| **`cheminformatics-doc2mol`** | تشغيل وإدارة قواعد البيانات عبر chemistry (cheminformatics doc2mol). | عند الحاجة إلى تشغيل وإدارة قواعد البيانات | Extracts and curates validated chemical structures from patents, literature, synthesis procedures, and Markush core/R-group tables: resolves... |
+| **`cheminformatics-ml`** | إنشاء وبناء تعلّم الآلة والنماذج عبر chemistry (cheminformatics ml). | عند الحاجة إلى إنشاء وبناء تعلّم الآلة والنماذج | Trains, benchmarks, and evaluates predictive SAR and QSAR/ADMET models for chemical series: small-N regularized regressors, nested cross-val... |
+| **`cheminformatics-physics`** | تشغيل وإدارة المحاكاة والنمذجة عبر chemistry (cheminformatics physics). | عند الحاجة إلى تشغيل وإدارة المحاكاة والنمذجة | Simulates 3D molecular physics, conformer ensembles, and CADD workflows: pH-dependent ligand and receptor protonation, ETKDGv3 3D conformer ... |
+| **`cheminformatics-reactions`** | تشغيل وإدارة الكيمياء والمركبات عبر chemistry (cheminformatics reactions). | عند الحاجة إلى تشغيل وإدارة الكيمياء والمركبات | Proposes and models organic reactions, retrosynthesis, multi-step synthesis routes, intramolecular cyclizations, and reaction SMARTS: checks... |
+| **`credentials`** | تشغيل وإدارة واجهات البرمجة API عبر chemistry (credentials). | عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API | Instructions for handling API keys and credentials safely, verifying their presence, and prompting the user to add them if missing using a s... |
+| **`literature-search-openalex`** | بحث واستخراج قواعد البيانات عبر chemistry (literature search openalex). | عند الحاجة إلى بحث واستخراج قواعد البيانات | Query the OpenAlex scholarly database for research papers, authors, institutions, topics, sources, publishers, funders, geo-locations, and k... |
+| **`pubchem-database`** | بحث واستخراج قواعد البيانات عبر chemistry (pubchem database). | عند الحاجة إلى بحث واستخراج قواعد البيانات | Query PubChem, search by name/CID/SMILES, retrieve properties, similarity/substructure searches, bioactivity, for cheminformatics. Use when ... |
+| **`pubmed-database`** | فحص وتدقيق قواعد البيانات عبر chemistry (pubmed database). | عند الحاجة إلى فحص وتدقيق قواعد البيانات | Search PubMed for scientific literature, including published clinical trials. Fetch abstracts and full text. Link published research to biol... |
+| **`rdkit-general`** | تشغيل وإدارة الكيمياء والمركبات عبر chemistry (rdkit general). | عند الحاجة إلى تشغيل وإدارة الكيمياء والمركبات | Generates 2D chemical structure depictions (PNG/SVG), interactive HTML compound grids, standalone chemical applications/visualizers, and Che... |
+| **`uv`** | تشغيل وإدارة «uv» ضمن تحليل المركبات والتفاعلات والحسابات الكيميائية. | عند العمل على uv في chemistry | Checks whether the uv Python package manager is installed and installs it if missing. Ensures uv is on PATH. Use when another skill requires... |
+| **`workflow-skill-creator`** | أتمتة وربط خطوط المعالجة وسير العمل عبر chemistry (workflow skill creator). | عند الحاجة إلى أتمتة وربط خطوط المعالجة وسير العمل | Distills a completed user workflow or interaction into a reusable agent skill. Use when the user asks to turn their workflow, interaction, o... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة chemistry ضمن تصنيف العلوم والأبحاث الحيوية والروبوتات والتعليم لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة chemistry (تحليل المركبات والتفاعلات والحسابات الكيميائية) ضمن قسم العلوم والأبحاث الحيوية والروبوتات والتعليم لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

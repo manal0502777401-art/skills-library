@@ -1,77 +1,81 @@
 # 💼 الأعمال والمبيعات والمالية والتسويق (Business, CRM, Finance & SEO)
 
-> إدارة علاقات العملاء CRM، المحاسبة والفواتير Zoho Books، وتحليل التسويق والـ SEO.
+[🖥️ فتح هذا القسم في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#cat=business-finance) | [← الصفحة الرئيسية](../../README.md) | [🧩 دليل الإضافات](../../plugins/README.md)
 
-[← العودة إلى الصفحة الرئيسية](../../README.md) | [المهارات المفعّلة](../../00-active-skills/README.md) | [دليل الإضافات](../../plugins/README.md)
+## 💡 شرح القسم قبل الاستعمال
 
-## ملخص التصنيف
+إدارة علاقات العملاء والمبيعات (Zoho CRM / Bigin)، المحاسبة والفواتير والمصروفات والضرائب (Zoho Books)، وتحليل المنافسين وتحسين محركات البحث (Semrush) وبيانات الرواتب.
 
-| المؤشر | القيمة |
-| :--- | :---: |
-| إجمالي المهارات | **36** |
-| عدد الإضافات | **5** |
-| المهارات المفعّلة الآن | **0** |
-| ملف البيانات | [`skills.json`](./skills.json) |
+**متى تستعين بهذا القسم؟**
+- عند متابعة الصفقات والعملاء المحتملين وخطوط المبيعات في Zoho CRM أو Bigin.
+- عند إصدار الفواتير ومراجعة الحسابات البنكية والمصروفات والتقارير المالية في Zoho Books.
+- عند تحليل الكلمات المفتاحية والـ SEO والمنافسين عبر Semrush أو مقارنة رواتب السوق عبر Levels.fyi.
 
-## الإضافات داخل هذا التصنيف
+## 📊 ملخص القسم
 
-| الإضافة (Plugin) | عدد المهارات | الحالة | ملف المهارات |
-| :--- | :---: | :---: | :--- |
-| **`levels-fyi`** | 6 | 📦 متاحة بالكتالوج | [plugins/levels-fyi.md](./plugins/levels-fyi.md) |
-| **`semrush`** | 8 | 📦 متاحة بالكتالوج | [plugins/semrush.md](./plugins/semrush.md) |
-| **`zoho-bigin`** | 4 | 📦 متاحة بالكتالوج | [plugins/zoho-bigin.md](./plugins/zoho-bigin.md) |
-| **`zoho-crm-plugin`** | 1 | 📦 متاحة بالكتالوج | [plugins/zoho-crm-plugin.md](./plugins/zoho-crm-plugin.md) |
-| **`zohobooks-antigravity`** | 17 | 📦 متاحة بالكتالوج | [plugins/zohobooks-antigravity.md](./plugins/zohobooks-antigravity.md) |
+| إجمالي المهارات | عدد الإضافات | المهارات المفعّلة | ملف البيانات |
+| :---: | :---: | :---: | :---: |
+| **36** | **5** | **0** | [`skills.json`](./skills.json) |
 
-## استعراض سريع لجميع المهارات
+## 🧩 الإضافات داخل هذا القسم
 
-### `levels-fyi` (6)
+| الإضافة | شرح الإضافة بالعربية | عدد المهارات | الحالة | ملف المهارات |
+| :--- | :--- | :---: | :---: | :--- |
+| **`levels-fyi`** | مقارنة الرواتب والمسارات الوظيفية التقنية Levels.fyi | 6 | 📦 كتالوج | [عرض المهارات](./plugins/levels-fyi.md) |
+| **`semrush`** | تحليل SEO والمنافسين والكلمات المفتاحية Semrush | 8 | 📦 كتالوج | [عرض المهارات](./plugins/semrush.md) |
+| **`zoho-bigin`** | إدارة المبيعات والعملاء للشركات الصغيرة Zoho Bigin | 4 | 📦 كتالوج | [عرض المهارات](./plugins/zoho-bigin.md) |
+| **`zoho-crm-plugin`** | إدارة علاقات العملاء والصفقات في Zoho CRM | 1 | 📦 كتالوج | [عرض المهارات](./plugins/zoho-crm-plugin.md) |
+| **`zohobooks-antigravity`** | المحاسبة والفواتير والمصروفات والبنوك Zoho Books | 17 | 📦 كتالوج | [عرض المهارات](./plugins/zohobooks-antigravity.md) |
 
-- **`benchmark-my-pay`**: Benchmark the user's current pay with Levels.fyi data. Use for 'am I underpaid', raise or promotion talks, merit-cycle or comp statements, equity refreshers, and recruiter pay-expe...
-- **`compare-offers`**: Compare job offers side by side with Levels.fyi pay data. Use when the user has two or more offers, a counteroffer, or an offer and their current job, and asks which to take or whi...
-- **`contribute-salary`**: Add the user's own salary or offer to Levels.fyi. Use when the user wants to share, submit or add their pay, including from an offer letter or comp statement, or says yes after you...
-- **`evaluate-offer`**: Evaluate a job offer, counteroffer or retention offer against Levels.fyi pay. Use when the user shares or uploads an offer letter and asks if it's good, fair or low, or what to neg...
-- **`get-started`**: Show what Levels.fyi can do and suggest first questions. Use right after the plugin is installed, or when the user asks what Levels.fyi can do or how to start.
-- **`levels-fyi`**: Answer pay and job questions with Levels.fyi data, or report wrong or missing data. Use for any salary or pay question, company pay by level, pay by city or country, RSU vesting, o...
+## 🔎 دليل سريع لوظيفة كل مهارة في القسم
 
-### `semrush` (8)
+### `levels-fyi` — مقارنة الرواتب والمسارات الوظيفية التقنية Levels.fyi (6)
 
-- **`backlink-audit`**: Audit a domain's backlink profile — anchor distribution, referring domains, toxic patterns, competitor link gaps, and broken-link recovery — and produce an evidence-labeled action ...
-- **`competitor-gap`**: Identify a domain's real search competitors from shared rankings, then map keyword, content, backlink, and traffic-channel gaps with a prioritised closing plan. Use when the user a...
-- **`content-brief`**: Turn one target keyword into a content brief a writer can ship — intent, audience and angle, SERP context, title and meta description, outline, FAQs, scope guidance, and an interna...
-- **`internal-link-audit`**: Audit internal linking to find orphan pages, broken internal links, crawl-depth problems, and weak anchor distribution, then plan the hub-and-spoke structure that fixes them. Use w...
-- **`keyword-research`**: Run a keyword research workflow on a topic or domain — existing rankings, keyword ideas from a seed, intent classification, filtering by volume, difficulty, CPC and business value,...
-- **`schema-markup`**: Audit the structured data a page actually declares, decide which entities belong on it, and draft validated JSON-LD from verified facts only, separating Schema.org validity from Go...
-- **`serp-analysis`**: Analyse the current Google top 10 for one keyword — keyword metrics, search intent, SERP features, the winning content format, and the gap the user can realistically win. Use when ...
-- **`technical-seo-audit`**: Audit crawlability, indexability, HTTPS and redirects, Core Web Vitals, mobile parity, metadata, canonicals, structured data, and internal architecture using Semrush Site Audit dat...
+- **`benchmark-my-pay`**: اختبار ومحاكاة «benchmark my pay» ضمن مقارنة الرواتب والمسارات الوظيفية التقنية Levels.fyi.
+- **`compare-offers`**: تشغيل وإدارة «compare offers» ضمن مقارنة الرواتب والمسارات الوظيفية التقنية Levels.fyi.
+- **`contribute-salary`**: تشغيل وإدارة «contribute salary» ضمن مقارنة الرواتب والمسارات الوظيفية التقنية Levels.fyi.
+- **`evaluate-offer`**: تشغيل وإدارة «evaluate offer» ضمن مقارنة الرواتب والمسارات الوظيفية التقنية Levels.fyi.
+- **`get-started`**: تشغيل وإدارة «get started» ضمن مقارنة الرواتب والمسارات الوظيفية التقنية Levels.fyi.
+- **`levels-fyi`**: تحليل ومراقبة «fyi» ضمن مقارنة الرواتب والمسارات الوظيفية التقنية Levels.fyi.
 
-### `zoho-bigin` (4)
+### `semrush` — تحليل SEO والمنافسين والكلمات المفتاحية Semrush (8)
 
-- **`bigin-email`**: Send email from Bigin to a contact, company, or deal record — composed for the user, optionally scheduled — using a configured Bigin from-address so it is logged on the record. Use...
-- **`bigin-help`**: Answer questions about how Bigin works — features, setup steps, how-to, workflows, team pipelines, terminology, limitations, prerequisites, and general troubleshooting — from offic...
-- **`bigin-read`**: Find, list, count, summarize, and analyze Bigin CRM data — contacts, companies, deals in any team pipeline (including custom labels like inquiries or tickets), products, tasks, eve...
-- **`bigin-write`**: Create, update, bulk-update, or upsert Bigin records (contacts, companies, deals in any team pipeline, products, tasks, events, calls), add or edit notes, create or apply tags, and...
+- **`backlink-audit`**: فحص وتدقيق تحسين محركات البحث SEO/GEO عبر semrush (backlink audit).
+- **`competitor-gap`**: بحث واستخراج النطاقات وإعدادات DNS عبر semrush (competitor gap).
+- **`content-brief`**: نشر وإطلاق تحسين محركات البحث SEO/GEO عبر semrush (content brief).
+- **`internal-link-audit`**: فحص وتدقيق «internal link audit» ضمن تحليل SEO والمنافسين والكلمات المفتاحية Semrush.
+- **`keyword-research`**: بحث واستخراج تحسين محركات البحث SEO/GEO عبر semrush (keyword research).
+- **`schema-markup`**: فحص وتدقيق «schema markup» ضمن تحليل SEO والمنافسين والكلمات المفتاحية Semrush.
+- **`serp-analysis`**: بحث واستخراج المقاييس واللوحات والتحليلات عبر semrush (serp analysis).
+- **`technical-seo-audit`**: فحص وتدقيق تحسين محركات البحث SEO/GEO عبر semrush (technical seo audit).
 
-### `zoho-crm-plugin` (1)
+### `zoho-bigin` — إدارة المبيعات والعملاء للشركات الصغيرة Zoho Bigin (4)
 
-- **`zoho-crm`**: Zoho CRM v8.0 orchestration layer — primitive selection, code generation, and validation across all CRM developer tools: REST API, Deluge Functions, ClientScript, Widgets, COQL, Qu...
+- **`bigin-email`**: تشغيل وإدارة البريد الإلكتروني عبر zoho-bigin (bigin email).
+- **`bigin-help`**: إعداد وتخصيص خطوط المعالجة وسير العمل عبر zoho-bigin (bigin help).
+- **`bigin-read`**: بحث واستخراج العملاء وجهات الاتصال عبر zoho-bigin (bigin read).
+- **`bigin-write`**: إنشاء وبناء العملاء وجهات الاتصال عبر zoho-bigin (bigin write).
 
-### `zohobooks-antigravity` (17)
+### `zoho-crm-plugin` — إدارة علاقات العملاء والصفقات في Zoho CRM (1)
 
-- **`books-account-overview`**: Overview of a Zoho Books organization — org details, users, opening balance, locations, chart of accounts, receivables/payables, profit and loss style insights, revenue and top exp...
-- **`books-automation`**: Configure Zoho Books workflows, webhooks, alerts, custom functions, schedulers, buttons, field updates and blueprints. Use when the user wants to automate a Books action, inspect f...
-- **`books-banking`**: Manage Zoho Books bank and credit-card accounts, feeds, rules and reconciliation — match, categorize, exclude or restore transactions. Use when the user wants to reconcile a bank l...
-- **`books-bills`**: Record, approve and review Zoho Books vendor bills and recurring bills. Use when the user wants to enter a vendor bill, convert a purchase order to a bill, apply vendor credits, or...
-- **`books-contacts`**: Find, create and update Zoho Books customers and vendors, including contact persons, addresses, portal access, statements, 1099 tracking and CRM import. Use when the user asks to l...
-- **`books-credit-notes`**: Issue, apply, refund and review Zoho Books credit notes. Use when the user wants to credit a customer, apply a credit to invoices, refund a credit, or void a credit note.
-- **`books-currencies`**: Manage Zoho Books currencies, exchange rates and base-currency adjustments. Use when the user wants to add a currency, set a rate, or post a base-currency adjustment.
-- **`books-customization`**: Configure Zoho Books custom fields, custom views, custom modules, related lists, reporting tags and web tabs. Use when the user wants a new field, a filtered view, a custom module ...
-- **`books-expenses`**: Record, categorize and analyze Zoho Books expenses, recurring expenses and employees. Use when the user wants to log an expense, attach a receipt, review spending by category or ve...
-- **`books-fixed-assets`**: Track Zoho Books fixed assets — acquire, activate for depreciation, forecast, sell or write off. Use when the user wants to add an asset, start depreciation, sell an asset, or revi...
-- **`books-invoicing`**: Create, update, send and review Zoho Books invoices, estimates, recurring invoices, retainer invoices, sales receipts, customer debit notes and customer payments. Use when the user...
-- **`books-items-taxes`**: Manage Zoho Books items, pricebooks, taxes, tax groups, authorities and exemptions. Use when the user wants to add or change a product or service, set a price list, or record a tax...
-- **`books-journals`**: Create and review Zoho Books manual journals and chart-of-accounts entries, including publishing a draft journal. Use when the user wants a journal entry, a new ledger account, or ...
-- **`books-projects`**: Manage Zoho Books projects, tasks and time entries, including timers and project users. Use when the user wants to create a project, log time, start or stop a timer, or bill projec...
-- **`books-purchases`**: Create, approve, email and review Zoho Books purchase orders, including converting a PO to a bill. Use when the user wants to order from a vendor, check open POs, or mark a PO bill...
-- **`books-sales-orders`**: Create, approve, fulfill and review Zoho Books sales orders and delivery challans. Use when the user wants to confirm a customer order, ship goods, mark a challan delivered or retu...
-- **`books-vendor-settlements`**: Record vendor payments and vendor credits in Zoho Books — pay bills, apply credits, refund excess, or issue a vendor credit. Use when the user wants to pay a vendor, apply a vendor...
+- **`zoho-crm`**: بحث واستخراج «crm» ضمن إدارة علاقات العملاء والصفقات في Zoho CRM.
+
+### `zohobooks-antigravity` — المحاسبة والفواتير والمصروفات والبنوك Zoho Books (17)
+
+- **`books-account-overview`**: تشغيل وإدارة المقاييس واللوحات والتحليلات عبر zohobooks (books account overview).
+- **`books-automation`**: فحص وتدقيق مخططات سير العمل عبر zohobooks (books automation).
+- **`books-banking`**: إعداد وتخصيص الحسابات البنكية عبر zohobooks (books banking).
+- **`books-bills`**: إعداد وتخصيص فواتير الموردين عبر zohobooks (books bills).
+- **`books-contacts`**: إنشاء وبناء العملاء وجهات الاتصال عبر zohobooks (books contacts).
+- **`books-credit-notes`**: إرشاد ومراجعة الإشعارات الدائنة عبر zohobooks (books credit notes).
+- **`books-currencies`**: إدارة وتنظيم العملات وأسعار الصرف عبر zohobooks (books currencies).
+- **`books-customization`**: إعداد وتخصيص «books customization» ضمن المحاسبة والفواتير والمصروفات والبنوك Zoho Books.
+- **`books-expenses`**: إعداد وتخصيص المصروفات عبر zohobooks (books expenses).
+- **`books-fixed-assets`**: تحليل ومراقبة الأصول الثابتة عبر zohobooks (books fixed assets).
+- **`books-invoicing`**: إنشاء وبناء الفواتير عبر zohobooks (books invoicing).
+- **`books-items-taxes`**: إدارة وتنظيم الضرائب والأصناف عبر zohobooks (books items taxes).
+- **`books-journals`**: فحص وتدقيق القيود المحاسبية عبر zohobooks (books journals).
+- **`books-projects`**: إنشاء وبناء المهام وقوائم العمل عبر zohobooks (books projects).
+- **`books-purchases`**: فحص وتدقيق المشتريات عبر zohobooks (books purchases).
+- **`books-sales-orders`**: نشر وإطلاق المبيعات وأوامر البيع عبر zohobooks (books sales orders).
+- **`books-vendor-settlements`**: تشغيل وإدارة الموردين والتسويات عبر zohobooks (books vendor settlements).

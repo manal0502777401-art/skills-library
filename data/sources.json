@@ -1,0 +1,10 @@
+{
+  "description": "مصادر التحديث الأسبوعي التلقائي للمهارات الجديدة — يمكنك إضافة أي رابط JSON متوافق هنا.",
+  "sources": [
+    {
+      "name": "Local Custom Skills (custom-skills/*/SKILL.md)",
+      "type": "local",
+      "enabled": true
+    }
+  ]
+}

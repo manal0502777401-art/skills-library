@@ -1,19 +1,19 @@
-# 📦 `google-developer-knowledge`
+# 📦 `google-developer-knowledge` — قاعدة معرفة وتوثيق مطوري Google
 
-- **التصنيف:** 💻 [هندسة البرمجيات وجودة الكود و GitHub](../README.md) (`Software Engineering, QA & GitHub`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 💻 [هندسة البرمجيات وجودة الكود و GitHub](../README.md) (`Software Engineering, QA & GitHub`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `google-developer-knowledge` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=google-developer-knowledge)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`retrieving-developer-knowledge`** | 📦 إضافة | Searches, retrieves, and synthesizes official Google developer documentation across Google Cloud, AI/Gemini, Android, Chrome, Web, Flutter, Go, Firebase, and other Google developer platforms. Integrates with the Developer Knowledge MCP server (search_documents, get_documents, answer_query) or the Developer Knowledge REST API fallback. Use when searching for gcloud CLI commands, API syntax, IAM permissions, official documentation, architectural comparisons, or product choice overviews. Don't use for local filesystem lookups or non-Google documentation. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`retrieving-developer-knowledge`** | تشغيل وإدارة الذكاء الاصطناعي والنماذج اللغوية عبر google-developer-knowledge (retrieving developer knowledge). | عند الحاجة إلى تشغيل وإدارة الذكاء الاصطناعي والنماذج اللغوية | Searches, retrieves, and synthesizes official Google developer documentation across Google Cloud, AI/Gemini, Android, Chrome, Web, Flutter, ... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة google-developer-knowledge ضمن تصنيف هندسة البرمجيات وجودة الكود و GitHub لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة google-developer-knowledge (قاعدة معرفة وتوثيق مطوري Google) ضمن قسم هندسة البرمجيات وجودة الكود و GitHub لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

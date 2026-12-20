@@ -1,19 +1,19 @@
-# 📦 `atlassian-twg-cli`
+# 📦 `atlassian-twg-cli` — إدارة مشاريع Jira وصفحات Confluence عبر Atlassian
 
-- **التصنيف:** 📋 [إدارة المشاريع والتعاون والفعاليات](../README.md) (`Project Management & Events`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 📋 [إدارة المشاريع والتعاون والفعاليات](../README.md) (`Project Management & Events`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `atlassian-twg-cli` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=atlassian-twg-cli)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`twg-setup`** | 📦 إضافة | Install, upgrade, authenticate, or repair `twg` for your coding agent, including missing CLI or skills and doctor/auth follow-up. TWG gives your coding agent grounded work context across Jira, Confluence, Bitbucket, JSM, Assets, Slack, Google Drive, and more, so it can connect tickets, docs, code, people, and decisions; surface risks and dependencies; summarize progress; and keep work moving. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`twg-setup`** | إعداد وتخصيص وكلاء الذكاء الاصطناعي عبر atlassian-twg-cli (twg setup). | عند الحاجة إلى إعداد وتخصيص وكلاء الذكاء الاصطناعي | Install, upgrade, authenticate, or repair `twg` for your coding agent, including missing CLI or skills and doctor/auth follow-up. TWG gives ... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة atlassian-twg-cli ضمن تصنيف إدارة المشاريع والتعاون والفعاليات لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة atlassian-twg-cli (إدارة مشاريع Jira وصفحات Confluence عبر Atlassian) ضمن قسم إدارة المشاريع والتعاون والفعاليات لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

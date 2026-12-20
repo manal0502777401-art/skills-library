@@ -1,0 +1,66 @@
+{
+  "schedule": "كل يوم أحد الساعة 09:00 صباحاً بتوقيت السعودية (06:00 UTC)",
+  "cron": "0 6 * * 0",
+  "runs": [
+    {
+      "timestamp_utc": "2026-12-20T10:37:41Z",
+      "total_skills": 1186,
+      "new_skills_added": 0,
+      "custom_added": 0,
+      "remote_added": 0,
+      "sources_checked": [
+        {
+          "name": "Local Custom Skills (custom-skills/*/SKILL.md)",
+          "status": "skipped",
+          "reason": "unknown url type: ''"
+        }
+      ]
+    },
+    {
+      "timestamp_utc": "2026-12-20T10:35:22Z",
+      "total_skills": 1186,
+      "new_skills_added": 0,
+      "custom_added": 0,
+      "remote_added": 0,
+      "sources_checked": [
+        {
+          "name": "Local Custom Skills (custom-skills/*/SKILL.md)",
+          "status": "skipped",
+          "reason": "unknown url type: ''"
+        }
+      ]
+    },
+    {
+      "timestamp_utc": "2026-12-20T10:34:56Z",
+      "total_skills": 1186,
+      "new_skills_added": 0,
+      "custom_added": 0,
+      "remote_added": 0,
+      "sources_checked": [
+        {
+          "name": "Local Custom Skills (custom-skills/*/SKILL.md)",
+          "status": "skipped",
+          "reason": "unknown url type: ''"
+        }
+      ]
+    },
+    {
+      "timestamp_utc": "2026-12-20T10:34:10Z",
+      "total_skills": 1186,
+      "new_skills_added": 0,
+      "custom_added": 0,
+      "remote_added": 0,
+      "sources_checked": [
+        {
+          "name": "Local Custom Skills (custom-skills/*/SKILL.md)",
+          "status": "skipped",
+          "reason": "unknown url type: ''"
+        }
+      ]
+    }
+  ],
+  "last_updated_utc": "2026-12-20T10:37:41Z",
+  "next_scheduled_utc": "2026-12-27T06:00:00Z",
+  "total_skills": 1186,
+  "total_plugins": 122
+}

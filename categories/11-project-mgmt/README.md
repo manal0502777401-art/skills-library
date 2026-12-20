@@ -1,68 +1,72 @@
 # 📋 إدارة المشاريع والتعاون والفعاليات (Project Management & Events)
 
-> إدارة المهام والمشاريع عبر Jira/Atlassian و ClickUp و Monday و Trello و Zoho Projects والفعاليات.
+[🖥️ فتح هذا القسم في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#cat=project-mgmt) | [← الصفحة الرئيسية](../../README.md) | [🧩 دليل الإضافات](../../plugins/README.md)
 
-[← العودة إلى الصفحة الرئيسية](../../README.md) | [المهارات المفعّلة](../../00-active-skills/README.md) | [دليل الإضافات](../../plugins/README.md)
+## 💡 شرح القسم قبل الاستعمال
 
-## ملخص التصنيف
+تنظيم الفرق والمشاريع والسباقات البرمجية والمهام اليومية عبر Jira/Atlassian و ClickUp و Monday و Trello و Zoho Projects، وإدارة الفعاليات عبر Comethru.
 
-| المؤشر | القيمة |
-| :--- | :---: |
-| إجمالي المهارات | **23** |
-| عدد الإضافات | **6** |
-| المهارات المفعّلة الآن | **0** |
-| ملف البيانات | [`skills.json`](./skills.json) |
+**متى تستعين بهذا القسم؟**
+- عند تتبع المهام والتذاكر والخطط الزمنية في Jira أو ClickUp أو Monday أو Trello.
+- عند إدارة مراحل المشاريع وساعات العمل والفرق عبر Zoho Projects.
+- عند تنظيم الفعاليات وإدارة تسجيل الحضور عبر Comethru.
 
-## الإضافات داخل هذا التصنيف
+## 📊 ملخص القسم
 
-| الإضافة (Plugin) | عدد المهارات | الحالة | ملف المهارات |
-| :--- | :---: | :---: | :--- |
-| **`atlassian-twg-cli`** | 1 | 📦 متاحة بالكتالوج | [plugins/atlassian-twg-cli.md](./plugins/atlassian-twg-cli.md) |
-| **`clickup`** | 3 | 📦 متاحة بالكتالوج | [plugins/clickup.md](./plugins/clickup.md) |
-| **`comethru`** | 1 | 📦 متاحة بالكتالوج | [plugins/comethru.md](./plugins/comethru.md) |
-| **`monday`** | 4 | 📦 متاحة بالكتالوج | [plugins/monday.md](./plugins/monday.md) |
-| **`trello`** | 1 | 📦 متاحة بالكتالوج | [plugins/trello.md](./plugins/trello.md) |
-| **`zoho-projects`** | 13 | 📦 متاحة بالكتالوج | [plugins/zoho-projects.md](./plugins/zoho-projects.md) |
+| إجمالي المهارات | عدد الإضافات | المهارات المفعّلة | ملف البيانات |
+| :---: | :---: | :---: | :---: |
+| **23** | **6** | **0** | [`skills.json`](./skills.json) |
 
-## استعراض سريع لجميع المهارات
+## 🧩 الإضافات داخل هذا القسم
 
-### `atlassian-twg-cli` (1)
+| الإضافة | شرح الإضافة بالعربية | عدد المهارات | الحالة | ملف المهارات |
+| :--- | :--- | :---: | :---: | :--- |
+| **`atlassian-twg-cli`** | إدارة مشاريع Jira وصفحات Confluence عبر Atlassian | 1 | 📦 كتالوج | [عرض المهارات](./plugins/atlassian-twg-cli.md) |
+| **`clickup`** | إدارة المهام والمشاريع والفرق في ClickUp | 3 | 📦 كتالوج | [عرض المهارات](./plugins/clickup.md) |
+| **`comethru`** | تنظيم ونشر الفعاليات وإدارة المسجلين Comethru | 1 | 📦 كتالوج | [عرض المهارات](./plugins/comethru.md) |
+| **`monday`** | إدارة لوحات العمل والمشاريع في Monday.com | 4 | 📦 كتالوج | [عرض المهارات](./plugins/monday.md) |
+| **`trello`** | تنظيم اللوحات والبطاقات والمهام في Trello | 1 | 📦 كتالوج | [عرض المهارات](./plugins/trello.md) |
+| **`zoho-projects`** | إدارة المشاريع والمهام وساعات العمل في Zoho Projects | 13 | 📦 كتالوج | [عرض المهارات](./plugins/zoho-projects.md) |
 
-- **`twg-setup`**: Install, upgrade, authenticate, or repair `twg` for your coding agent, including missing CLI or skills and doctor/auth follow-up. TWG gives your coding agent grounded work context ...
+## 🔎 دليل سريع لوظيفة كل مهارة في القسم
 
-### `clickup` (3)
+### `atlassian-twg-cli` — إدارة مشاريع Jira وصفحات Confluence عبر Atlassian (1)
 
-- **`daily-standup`**: Runs a daily standup or check-in against ClickUp — drafts the standup from the user's open work, asks what changed, writes their answers back as task statuses and comments, then ha...
-- **`repeat-project`**: Rebuilds a job that has already been run as a fresh copy for a new client, cycle or engagement. Reads the real structure of the source list, swaps the previous instance's details f...
-- **`task-decomposition`**: Breaks a goal, initiative, or oversized parent task into a small set of ordered subtasks in ClickUp, with optional estimates and dependency links. Always previews the plan and wait...
+- **`twg-setup`**: إعداد وتخصيص وكلاء الذكاء الاصطناعي عبر atlassian-twg-cli (twg setup).
 
-### `comethru` (1)
+### `clickup` — إدارة المهام والمشاريع والفرق في ClickUp (3)
 
-- **`comethru-events`**: Run a comethru workspace through the comethru MCP server. Use when the person asks to create, edit, review or publish an event, check registrations, ticket sales, goals and pacing,...
+- **`daily-standup`**: فحص وتدقيق «daily standup» ضمن إدارة المهام والمشاريع والفرق في ClickUp.
+- **`repeat-project`**: إرشاد ومراجعة «repeat project» ضمن إدارة المهام والمشاريع والفرق في ClickUp.
+- **`task-decomposition`**: إنشاء وبناء المهام وقوائم العمل عبر clickup (task decomposition).
 
-### `monday` (4)
+### `comethru` — تنظيم ونشر الفعاليات وإدارة المسجلين Comethru (1)
 
-- **`docs-collaborator`**: Creates, reads, edits, and comments on monday.com docs - meeting notes, RFCs, runbooks, weekly updates, and postmortems - with live board column-value embeds and user, doc, or boar...
-- **`forms-builder`**: Creates and edits monday.com WorkForms - public intake forms that capture responses as new items on a backing board. Useful for request intake, bug reports, lead capture, event sig...
-- **`onboard-to-monday`**: First-run onboarding for people who just connected monday.com and have not set anything up yet. Builds a ready-to-use board tailored to the user's work in a few minutes, using what...
-- **`task-management`**: Creates, updates, assigns, and manages items across monday.com boards. monday.com is a customizable AI work platform with dedicated products for work management, CRM, dev, service,...
+- **`comethru-events`**: فحص وتدقيق التقويم والفعاليات عبر comethru (events).
 
-### `trello` (1)
+### `monday` — إدارة لوحات العمل والمشاريع في Monday.com (4)
 
-- **`trello-use`**: **MANDATORY prerequisite** — load this BEFORE calling any Trello MCP tool (`trelloRead*`, `trelloWrite*`, `trelloSearch`). Covers the ARI id format every tool requires and the cros...
+- **`docs-collaborator`**: إنشاء وبناء المستندات والتوثيق عبر monday (docs collaborator).
+- **`forms-builder`**: نشر وإطلاق «forms builder» ضمن إدارة لوحات العمل والمشاريع في Monday.com.
+- **`onboard-to-monday`**: إعداد وتخصيص «onboard to monday» ضمن إدارة لوحات العمل والمشاريع في Monday.com.
+- **`task-management`**: إنشاء وبناء المهام وقوائم العمل عبر monday (task management).
 
-### `zoho-projects` (13)
+### `trello` — تنظيم اللوحات والبطاقات والمهام في Trello (1)
 
-- **`zoho-projects`**: Zoho Projects entry skill: connect the Zoho Projects MCP server, pick the data center, sign in, choose the portal and project, resolve user IDs (ZPUID vs ZUID), field API names and...
-- **`zoho-projects-blueprints`**: Zoho Projects blueprints: list the task blueprints in a portal, preview a blueprint's statuses and transitions, find the next transitions available on a task, read the fields a tra...
-- **`zoho-projects-custom-modules`**: Zoho Projects custom modules and their records: create, rename, activate, deactivate, trash, restore and delete custom modules; create, update, list, filter, count, trash and resto...
-- **`zoho-projects-custom-views`**: Zoho Projects saved custom views: list, inspect, create, update, clone and delete task views in a project or My Tasks; favourite and unfavourite views; set the default view; list i...
-- **`zoho-projects-issues`**: Zoho Projects issues (bugs): list, filter, create, assign, update, close, move, clone and delete issues; severity, classification, status, due date, flag, reminders; linked issues;...
-- **`zoho-projects-layouts-fields`**: Zoho Projects layouts, custom fields, sections and picklist options: list, read, create, rename and delete layouts; find the default layout and which projects use a layout; create,...
-- **`zoho-projects-phases`**: Zoho Projects phases (formerly milestones): list, filter, create, update, close, reorder and delete phases; phase owner, status, start and end dates, flag, tags, budget; phase comm...
-- **`zoho-projects-projects`**: Zoho Projects projects: list, find, filter, count, read, create and update projects, project details, status, owner, dates, progress, task, issue and milestone counts, budget, arch...
-- **`zoho-projects-tags`**: Zoho Projects tags: list portal tags and the tags used in a project, create, rename, recolor and delete tags, tag and untag tasks and other records. Use for which tags exist, tags ...
-- **`zoho-projects-tasklists`**: Zoho Projects task lists: list, find, create, rename, complete, reopen, move to a phase, detach from a phase, clone and trash task lists; the default General list; internal vs exte...
-- **`zoho-projects-tasks`**: Zoho Projects tasks: list, filter, count, create, assign, update, close, clone, move, reorder and delete tasks, subtasks, dependencies and status history. Use for my tasks, overdue...
-- **`zoho-projects-timelogs`**: Zoho Projects time logs (timesheets): log hours on a task, an issue or as a general entry, bulk-add logs, log time on behalf of a user, mark billable or non billable, edit a log, r...
-- **`zoho-projects-users-groups`**: Zoho Projects project membership and project groups: add portal users or client users to a project with a role and profile, look up a user's project role and profile, list portal p...
+- **`trello-use`**: بحث واستخراج وكلاء الذكاء الاصطناعي عبر trello (use).
+
+### `zoho-projects` — إدارة المشاريع والمهام وساعات العمل في Zoho Projects (13)
+
+- **`zoho-projects`**: تشخيص وحل مشكلات وكلاء الذكاء الاصطناعي عبر zoho-projects (projects).
+- **`zoho-projects-blueprints`**: بحث واستخراج مخططات سير العمل عبر zoho-projects (blueprints).
+- **`zoho-projects-custom-modules`**: إنشاء وبناء «custom modules» ضمن إدارة المشاريع والمهام وساعات العمل في Zoho Projects.
+- **`zoho-projects-custom-views`**: فحص وتدقيق المهام وقوائم العمل عبر zoho-projects (custom views).
+- **`zoho-projects-issues`**: إنشاء وبناء «issues» ضمن إدارة المشاريع والمهام وساعات العمل في Zoho Projects.
+- **`zoho-projects-layouts-fields`**: فحص وتدقيق تخطيط الصفحات والتنسيق عبر zoho-projects (layouts fields).
+- **`zoho-projects-phases`**: إنشاء وبناء مراحل المشروع عبر zoho-projects (phases).
+- **`zoho-projects-projects`**: إنشاء وبناء المهام وقوائم العمل عبر zoho-projects (projects).
+- **`zoho-projects-tags`**: إنشاء وبناء المهام وقوائم العمل عبر zoho-projects (tags).
+- **`zoho-projects-tasklists`**: إنشاء وبناء المهام وقوائم العمل عبر zoho-projects (tasklists).
+- **`zoho-projects-tasks`**: إنشاء وبناء المهام وقوائم العمل عبر zoho-projects (tasks).
+- **`zoho-projects-timelogs`**: إعداد وتخصيص سجلات الوقت عبر zoho-projects (timelogs).
+- **`zoho-projects-users-groups`**: إنشاء وبناء «users groups» ضمن إدارة المشاريع والمهام وساعات العمل في Zoho Projects.

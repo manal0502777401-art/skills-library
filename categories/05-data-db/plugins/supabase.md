@@ -1,20 +1,20 @@
-# 📦 `supabase`
+# 📦 `supabase` — منصة Supabase لقواعد Postgres والمصادقة والتخزين
 
-- **التصنيف:** 🗄️ [البيانات وقواعد البيانات والتحليلات](../README.md) (`Data, Databases & Analytics`)
-- **عدد المهارات:** 2
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 🗄️ [البيانات وقواعد البيانات والتحليلات](../README.md) (`Data, Databases & Analytics`)
+- **عدد المهارات:** 2 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `supabase` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=supabase)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`supabase`** | 📦 إضافة | Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, @supabase/ssr) in Next.js, React, SvelteKit, Astro, Remix; auth issues (login, logout, sessions, JWT, cookies, getSession, getUser, getClaims, RLS); Supabase CLI or MCP server; schema changes, migrations, declarative schemas, security audits, Postgres extensions (pg_graphql, pg_cron, pg_vector); debugging and troubleshooting errors or unexpected behavior on Supabase projects (HTTP errors, Postgres errors, RLS surprises, permission denied, schema cache issues, timeouts, Edge Function crashes, Realtime drops, Storage failures) and reading or querying logs (Logs Explorer, ClickHouse). |
-| **`supabase-postgres-best-practices`** | 📦 إضافة | Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres database: creating or altering tables and columns (including choosing column types), schema design, migrations and declarative schema files, RLS policies and the tests that verify them, indexes, triggers, database functions, queues and scheduled jobs (pg_cron, pgmq), vector/semantic search (pgvector), and restoring dumps (pg_restore) or importing data. Also load it when diagnosing slow queries, high CPU, timeouts, EXPLAIN plans, connection exhaustion, locking, bloat, or rows visible to the wrong user or tenant. This is not just a performance guide — schema, migration, security, and SQL authoring tasks need these rules too, even for a one-column change or a single query. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`supabase`** | تشغيل وإدارة المهام وقوائم العمل عبر supabase (supabase). | عند الحاجة إلى تشغيل وإدارة المهام وقوائم العمل | Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Q... |
+| **`supabase-postgres-best-practices`** | فحص وتدقيق قواعد البيانات عبر supabase (postgres best practices). | عند الحاجة إلى فحص وتدقيق قواعد البيانات | Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that live... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة supabase ضمن تصنيف البيانات وقواعد البيانات والتحليلات لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة supabase (منصة Supabase لقواعد Postgres والمصادقة والتخزين) ضمن قسم البيانات وقواعد البيانات والتحليلات لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

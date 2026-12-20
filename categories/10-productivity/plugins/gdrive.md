@@ -1,19 +1,19 @@
-# 📦 `gdrive`
+# 📦 `gdrive` — البحث وإدارة الملفات والمجلدات في Google Drive
 
-- **التصنيف:** 📄 [الإنتاجية والمستندات وإدارة المعرفة](../README.md) (`Productivity, Office & Knowledge`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 📄 [الإنتاجية والمستندات وإدارة المعرفة](../README.md) (`Productivity, Office & Knowledge`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `gdrive` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=gdrive)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`gdrive`** | 📦 إضافة | Browse, search, and manage Google Drive files and folders. Use when the user shares a drive.google.com URL, asks what is in a folder, wants a file found, downloaded, uploaded, updated in place, moved, copied, or renamed, wants a Google file exported to PDF, Markdown, or CSV, wants comments read or added, or wants sharing and permissions checked or changed. Don't use for editing the contents of a Doc, Sheet, or Slides deck. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`gdrive`** | بحث واستخراج «gdrive» ضمن البحث وإدارة الملفات والمجلدات في Google Drive. | عند العمل على gdrive في gdrive | Browse, search, and manage Google Drive files and folders. Use when the user shares a drive.google.com URL, asks what is in a folder, wants ... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة gdrive ضمن تصنيف الإنتاجية والمستندات وإدارة المعرفة لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة gdrive (البحث وإدارة الملفات والمجلدات في Google Drive) ضمن قسم الإنتاجية والمستندات وإدارة المعرفة لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

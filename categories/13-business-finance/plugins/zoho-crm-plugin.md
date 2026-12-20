@@ -1,19 +1,19 @@
-# 📦 `zoho-crm-plugin`
+# 📦 `zoho-crm-plugin` — إدارة علاقات العملاء والصفقات في Zoho CRM
 
-- **التصنيف:** 💼 [الأعمال والمبيعات والمالية والتسويق](../README.md) (`Business, CRM, Finance & SEO`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 💼 [الأعمال والمبيعات والمالية والتسويق](../README.md) (`Business, CRM, Finance & SEO`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `zoho-crm-plugin` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=zoho-crm-plugin)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`zoho-crm`** | 📦 إضافة | Zoho CRM v8.0 orchestration layer — primitive selection, code generation, and validation across all CRM developer tools: REST API, Deluge Functions, ClientScript, Widgets, COQL, Queries Workbench, and Connections. Works whether or not MCP tools are connected. Trigger on "Zoho CRM", "Deluge script", "ClientScript", "COQL", "CRM widget", "zoho.crm.*", "invokeurl", "CRM automation", "CRM integration", "CRM query", "Queries Workbench", "Blueprint", "Workflow Rule", or any CRM module operation. Do NOT use for Catalyst, Zoho Creator, or other Zoho products — use the appropriate product skill instead. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`zoho-crm`** | بحث واستخراج «crm» ضمن إدارة علاقات العملاء والصفقات في Zoho CRM. | عند العمل على crm في zoho-crm | Zoho CRM v8.0 orchestration layer — primitive selection, code generation, and validation across all CRM developer tools: REST API, Deluge Fu... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة zoho-crm-plugin ضمن تصنيف الأعمال والمبيعات والمالية والتسويق لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة zoho-crm-plugin (إدارة علاقات العملاء والصفقات في Zoho CRM) ضمن قسم الأعمال والمبيعات والمالية والتسويق لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

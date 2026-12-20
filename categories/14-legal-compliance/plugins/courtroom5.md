@@ -1,19 +1,19 @@
-# 📦 `courtroom5`
+# 📦 `courtroom5` — مساعدة إجراءات التقاضي وإعداد المذكرات Courtroom5
 
-- **التصنيف:** ⚖️ [القانون والامتثال والأبحاث القضائية](../README.md) (`Legal, Research & Compliance`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** ⚖️ [القانون والامتثال والأبحاث القضائية](../README.md) (`Legal, Research & Compliance`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `courtroom5` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=courtroom5)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`courtroom5-civil-case-guidance`** | 📦 إضافة | Gets civil legal information from Courtroom5 for a person handling their own U.S. court case without a lawyer: whether they have a case, which procedural deadlines apply, and what to do next. Use when the user describes a civil legal problem of their own (a landlord keeping a deposit, unpaid wages, a debt collection lawsuit, a contract or small claims dispute), says they were sued, served, or received a summons, motion, or judgment and asks how long they have, or asks what to do next in a civil case that is already underway. Load it before calling case_intake_assessment, deadline_calculator, or next_step_guidance, because some of their results are easy to misread. Don't use for criminal, immigration, or bankruptcy matters, matters outside the United States, general legal questions not tied to the user's own situation, or finding court opinions and dockets. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`courtroom5-civil-case-guidance`** | تشغيل وإدارة القضايا والتشريعات القانونية عبر courtroom5 (civil case guidance). | عند الحاجة إلى تشغيل وإدارة القضايا والتشريعات القانونية | Gets civil legal information from Courtroom5 for a person handling their own U.S. court case without a lawyer: whether they have a case, whi... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة courtroom5 ضمن تصنيف القانون والامتثال والأبحاث القضائية لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة courtroom5 (مساعدة إجراءات التقاضي وإعداد المذكرات Courtroom5) ضمن قسم القانون والامتثال والأبحاث القضائية لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

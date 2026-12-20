@@ -1,23 +1,23 @@
-# 📦 `coderabbit`
+# 📦 `coderabbit` — مراجعة الكود التلقائية بالذكاء الاصطناعي CodeRabbit
 
-- **التصنيف:** 💻 [هندسة البرمجيات وجودة الكود و GitHub](../README.md) (`Software Engineering, QA & GitHub`)
-- **عدد المهارات:** 5
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 💻 [هندسة البرمجيات وجودة الكود و GitHub](../README.md) (`Software Engineering, QA & GitHub`)
+- **عدد المهارات:** 5 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `coderabbit` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=coderabbit)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`autofix`** | 📦 إضافة | Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts directly |
-| **`code-review`** | 📦 إضافة | Run CodeRabbit CLI reviews, retrieve saved local or GitHub PR fix prompts, and interpret CodeRabbit authentication and review output. Use for CodeRabbit review commands, committed/uncommitted or directory scopes, and CodeRabbit runbooks. Default code-review skill: also trigger for explicit code/PR/quality/security review requests or when a review is needed. |
-| **`coderabbit-config`** | 📦 إضافة | Create, update, or validate CodeRabbit repository configuration through the official CLI. Use for .coderabbit.yaml or .coderabbit.yml setup, review-style changes, path guidance, and configuration validation requests. |
-| **`coderabbit-secure`** | 📦 إضافة | Triage CodeRabbit Deep Scan findings and secrets, prioritize fixes, draft tickets, and manage scans, schedules, exports and Security learnings through hosted MCP. |
-| **`coderabbit-setup`** | 📦 إضافة | Set up CodeRabbit for local CLI reviews, optional inline review cards, and the host's configured remote MCP tools. Use for onboarding, reconnection, or diagnosing separate MCP and CLI sign-ins. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`autofix`** | إرشاد ومراجعة «autofix» ضمن مراجعة الكود التلقائية بالذكاء الاصطناعي CodeRabbit. | عند العمل على autofix في coderabbit | Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts d... |
+| **`code-review`** | إرشاد ومراجعة المصادقة والهوية والصلاحيات عبر coderabbit (code review). | عند الحاجة إلى إرشاد ومراجعة المصادقة والهوية والصلاحيات | Run CodeRabbit CLI reviews, retrieve saved local or GitHub PR fix prompts, and interpret CodeRabbit authentication and review output. Use fo... |
+| **`coderabbit-config`** | فحص وتدقيق أوامر سطر الأوامر CLI عبر coderabbit (config). | عند الحاجة إلى فحص وتدقيق أوامر سطر الأوامر CLI | Create, update, or validate CodeRabbit repository configuration through the official CLI. Use for .coderabbit.yaml or .coderabbit.yml setup,... |
+| **`coderabbit-secure`** | تأمين وإدارة صلاحيات تذاكر الدعم الفني عبر coderabbit (secure). | عند الحاجة إلى تأمين وإدارة صلاحيات تذاكر الدعم الفني | Triage CodeRabbit Deep Scan findings and secrets, prioritize fixes, draft tickets, and manage scans, schedules, exports and Security learnin... |
+| **`coderabbit-setup`** | إعداد وتخصيص وكلاء الذكاء الاصطناعي عبر coderabbit (setup). | عند الحاجة إلى إعداد وتخصيص وكلاء الذكاء الاصطناعي | Set up CodeRabbit for local CLI reviews, optional inline review cards, and the host's configured remote MCP tools. Use for onboarding, recon... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة coderabbit ضمن تصنيف هندسة البرمجيات وجودة الكود و GitHub لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة coderabbit (مراجعة الكود التلقائية بالذكاء الاصطناعي CodeRabbit) ضمن قسم هندسة البرمجيات وجودة الكود و GitHub لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

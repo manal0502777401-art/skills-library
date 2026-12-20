@@ -18,7 +18,15 @@
       "meshy",
       "mobbin",
       "tripo-3d"
-    ]
+    ],
+    "folder": "categories/09-design-media",
+    "guide_ar": "تصميم الواجهات والهويات البصرية عبر Figma و Canva و Mobbin، إنتاج وتحرير الفيديو بالذكاء الاصطناعي (InVideo / Kling AI)، والنمذجة ثلاثية الأبعاد والـ CAD.",
+    "when_to_use_ar": [
+      "عند تحويل تصاميم Figma إلى كود أو إنشاء عروض وتصاميم تسويقية عبر Canva.",
+      "عند توليد فيديوهات احترافية أو إعلانية باستخدام Kling AI أو InVideo.",
+      "عند توليد نماذج ثلاثية الأبعاد (Meshy / Tripo 3D) أو تصميم قطع هندسية ثلاثية الأبعاد (CAD)."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/09-design-media"
   },
   "skills": [
     {
@@ -28,7 +36,11 @@
       "description": "Commercial desktop PCB layout, schematics, ECAD-MCAD co-design, DRC/DFM, fabrication exports (STEP, Gerber, ODB++, IPC-2581, BOM), and desktop analog SPICE. Don't use when open-source PCB or SPICE tools are explicitly requested.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء التصميم الهندسي CAD عبر cad (ecad).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء التصميم الهندسي CAD",
+      "plugin_ar": "التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD",
+      "github_file": "categories/09-design-media/plugins/cad.md"
     },
     {
       "id": "cad/cad-mcad",
@@ -37,7 +49,11 @@
       "description": "Commercial desktop and cloud mechanical 3D CAD: parametric parts, assemblies, drawings, sheet metal, CAM, FEA, and PDM workflows. Use for native MCAD files, live desktop sessions, or cloud CAD documents; don't use when open-source CAD is explicitly requested.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تشغيل وإدارة التصميم الهندسي CAD عبر cad (mcad).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة التصميم الهندسي CAD",
+      "plugin_ar": "التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD",
+      "github_file": "categories/09-design-media/plugins/cad.md"
     },
     {
       "id": "cad/cad-simulation",
@@ -46,7 +62,11 @@
       "description": "Enterprise CAE (FEA, CFD, thermal, multiphysics), EM/SI/PI/RF simulation, Touchstone S-parameter/TDR analysis (.s1p/.s2p/.s4p/.s8p), datacenter BIM, and industrial design. Don't use when open-source FEA/SPICE is requested.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء التصميم الهندسي CAD والمحاكاة والنمذجة عبر cad (simulation).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء التصميم الهندسي CAD والمحاكاة والنمذجة",
+      "plugin_ar": "التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD",
+      "github_file": "categories/09-design-media/plugins/cad.md"
     },
     {
       "id": "cad/gemcad-cots",
@@ -55,7 +75,11 @@
       "description": "Sources COTS 3D STEP/STL models, KiCad footprints, mating specs, and datasheets from built-in maker_cots (servos, motors, bearings, sensors), ISO/DIN/JEDEC fasteners, local KiCad/FreeCAD libraries, official distributor APIs/links, and local STEP/PDF ingest. Don't use for custom CAD modeling.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تشغيل وإدارة النماذج ثلاثية الأبعاد عبر cad (gemcad cots).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة النماذج ثلاثية الأبعاد",
+      "plugin_ar": "التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD",
+      "github_file": "categories/09-design-media/plugins/cad.md"
     },
     {
       "id": "cad/gemcad-integrations",
@@ -64,7 +88,11 @@
       "description": "Configures and queries external CAD, PLM, BOM, distributor, and SCM REST/GraphQL connectors (`gemcad_service_connectors`) and manages API keys/tokens in the local OS keychain (`gemcad_manage_secrets`). Don't use for local desktop CAD sessions or zero-key COTS lookups (use `gemcad-cots`).",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تشغيل وإدارة التصميم الهندسي CAD عبر cad (gemcad integrations).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة التصميم الهندسي CAD",
+      "plugin_ar": "التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD",
+      "github_file": "categories/09-design-media/plugins/cad.md"
     },
     {
       "id": "cad/gemcad-opensource",
@@ -73,7 +101,11 @@
       "description": "Open-source CAD, 3D printing, PCB, FEA, SPICE, physics, and 3D rendering (Build123d, CadQuery, FreeCAD, OpenSCAD, KiCad, CalculiX/Gmsh, Ngspice, MuJoCo, Blender Cycles/EEVEE/bpy/blender-mcp, maker_cots; .FCStd, .scad, .kicad_pcb, .cir, .inp, .blend, .fbx, .usd). Use when open-source tools are requested or no Pro suite is available; don't silently replace Pro CAD/ECAD.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تشغيل وإدارة النماذج ثلاثية الأبعاد عبر cad (gemcad opensource).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة النماذج ثلاثية الأبعاد",
+      "plugin_ar": "التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD",
+      "github_file": "categories/09-design-media/plugins/cad.md"
     },
     {
       "id": "cad/gemcad-plm",
@@ -82,7 +114,11 @@
       "description": "Read-only, vault-safe enterprise PLM queries: part/CAD document search, multi-level BOM, where-used, AML/AVL sourcing, ECO status, and neutral STEP/PDF/PVZ downloads. Don't use for vault writes or local CAD edits.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "بحث واستخراج التصميم الهندسي CAD عبر cad (gemcad plm).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج التصميم الهندسي CAD",
+      "plugin_ar": "التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD",
+      "github_file": "categories/09-design-media/plugins/cad.md"
     },
     {
       "id": "cad/gemcad-spice-power",
@@ -91,7 +127,11 @@
       "description": "Analog SPICE verification (`ngspice_run_simulation`), Buck/Boost/Buck-Boost/LDO power-stage sizing (`gemcad_power_and_spice_calc`), schematic-to-SPICE transcription, and KiCad electrical review (rails, decoupling, ESD/TVS, I2C, ERC/DRC). Don't use for commercial desktop PCB layout.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إرشاد ومراجعة «gemcad spice power» ضمن التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD.",
+      "use_case_ar": "عند العمل على gemcad spice power في cad",
+      "plugin_ar": "التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD",
+      "github_file": "categories/09-design-media/plugins/cad.md"
     },
     {
       "id": "canva/canva-agent-guide",
@@ -100,7 +140,11 @@
       "description": "Start here for any Canva task. Explains how to discover the Canva MCP tools and skills available in the current session, which tool to use for which design job, the shape every multi-step Canva workflow follows, and how to write a new Canva skill. Use whenever the user wants to create, edit, review, resize, brand-check, import, export, or bulk-produce a design, presentation, deck, slides, report, doc, poster, flyer, social post, image, or video, even when they do not name Canva; when it is unclear which Canva tool or skill applies; when no existing skill fits a multi-step Canva workflow; or when asked to build or update a Canva skill. For Canva product questions, use the Help Center or the connected help tool if available.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إرشاد ومراجعة وكلاء الذكاء الاصطناعي عبر canva (agent guide).",
+      "use_case_ar": "عند الحاجة إلى إرشاد ومراجعة وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-autofill",
@@ -109,7 +153,11 @@
       "description": "Populate Canva Brand Templates (or existing Canva designs) with structured data through the Canva MCP autofill flow - find a template with data fields, read its field schema, map the user's content to those fields, upload any media, call autofill-design, and hand back the finished design. Use this skill whenever the user wants on-brand Canva output from data rather than from a blank prompt - \"fill in our template\", \"autofill\", \"use the brand template\", \"make one of these for each row / product / store / event\", \"merge this spreadsheet into Canva\", \"personalise this design for each customer\", \"refresh this design with the new numbers\", or any request that pairs a Canva template or template ID with names, copy, images, video or chart data. Also use it when a user asks why a template can't be autofilled or how to set one up for autofill. Prefer this over generating a new design whenever a suitable Brand Template exists.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء وكلاء الذكاء الاصطناعي عبر canva (autofill).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-brand-check",
@@ -118,7 +166,11 @@
       "description": "Check a Canva design against a brand kit and report where it diverges — off-palette colors, non-brand fonts, logo misuse, and off-tone copy. Read-only; makes no changes. Use when the user asks \"is this on brand\", \"check this against our brand kit\", \"do a brand review\", \"does this match our brand guidelines\", or \"brand-check my design\".",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "فحص وتدقيق «brand check» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.",
+      "use_case_ar": "عند العمل على brand check في canva",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-bulk-create",
@@ -127,7 +179,11 @@
       "description": "Bulk-create Canva designs from tabular data using a brand template with autofill fields, producing one design per row. Use when users say \"bulk create designs from this CSV\", \"generate one design per row\", \"create a design for each product\", \"batch generate from a template\", or \"autofill a template from a spreadsheet\". Accepts any tabular data source — uploaded files, pasted tables, JSON, or URLs.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء «bulk create» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.",
+      "use_case_ar": "عند العمل على bulk create في canva",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-cli",
@@ -136,7 +192,11 @@
       "description": "Use the Canva CLI (`canva api`) for Canva REST API workflows with local files, scripts, and coding agents. Use when the request needs direct, programmatic work with Canva designs, folders, assets, exports, or other REST API resources.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تشغيل وإدارة أوامر سطر الأوامر CLI عبر canva (cli).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة أوامر سطر الأوامر CLI",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-create-flyer",
@@ -145,7 +205,11 @@
       "description": "Create a new single-page flyer in Canva from a brief. Collects the facts the flyer must carry, settles paper size and brand starting point, generates an editable design, checks every date, price and contact detail against the source, repairs defects, and returns the edit link plus a print-ready file when asked. Use when the user asks to \"make a flyer\", \"design a flier for our event\", \"create a leaflet or handout\", \"I need something to pin up or hand out\", or wants a printable promo for an event, sale, opening, class, service, job ad or community notice, even if they do not name Canva. Creates a new design; never changes existing ones. Not for many flyers from a spreadsheet (use canva-bulk-create or canva-autofill), changes to an existing flyer (canva-edit-design), social sizes of a flyer (canva-resize-for-social-media), or Instagram posts (canva-instagram-post).",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء «create flyer» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.",
+      "use_case_ar": "عند العمل على create flyer في canva",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-design-feedback",
@@ -154,7 +218,11 @@
       "description": "Read a Canva design and return structured, actionable design feedback — visual hierarchy, copy/messaging, layout & spacing, consistency, readability, and accessibility. Read-only; makes no changes to the design. Use when the user asks to \"review my design\", \"give me feedback on this\", \"critique my deck/poster/flyer\", \"how can I improve this design\", or \"what's wrong with this slide\".",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء الرسائل والاتصالات عبر canva (design feedback).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الرسائل والاتصالات",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-edit-design",
@@ -163,7 +231,11 @@
       "description": "Make edits to an existing Canva design — change or fix text, replace/insert/delete images and videos, reformat text (size, weight, style, color, alignment, lists, line height), reposition or resize elements, and update the title. Use when the user wants to change, edit, update, fix, translate, replace, or reformat content in a specific Canva design. This is the safe edit engine that other Canva skills (e.g. implement-feedback) build on.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء الفيديو عبر canva (edit design).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الفيديو",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-implement-feedback",
@@ -172,7 +244,11 @@
       "description": "Implement reviewer feedback on a Canva design. Reads all comment threads, synthesises what reviewers want, makes the clear-cut changes directly, and flags anything that needs a human decision. Use when the user asks to \"implement feedback on my deck\", \"address comments on a design\", \"apply review feedback\", \"fix the comments on my presentation\", or \"implement the feedback\".",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تشخيص وحل مشكلات «implement feedback» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.",
+      "use_case_ar": "عند العمل على implement feedback في canva",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-instagram-post",
@@ -181,7 +257,11 @@
       "description": "Create one editable Instagram feed post, Story, or multi-page carousel in Canva from a brief or brand reference.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء «instagram post» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.",
+      "use_case_ar": "عند العمل على instagram post في canva",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-product-ad",
@@ -190,7 +270,11 @@
       "description": "Create an editable ecommerce product ad in Canva from the user's own product image. Takes product details from a message, a CSV or spreadsheet, a product page URL, or a connected store such as Shopify; uploads the product photo; generates the ad with create-design using the photo as a reference; confirms the product shown in the ad is the same product as the source photo; checks the price and offer against the source; repairs defects; and returns the edit link. Use when the user asks to \"make an ad for this product\", \"create a product ad\", \"turn this product photo into an ad\", \"make ads for these products from my catalogue\", \"promo for our new sneaker / bottle / sofa\", \"sale ad\", \"launch ad\", or wants a shoppable-looking social or marketplace creative built around a product shot, even if they do not name Canva. Handles up to five products per run. Creates a new design; never changes existing ones. Not for filling a tagged brand template (canva-autofill), a printable flyer (canva-create-flyer), other sizes of a finished ad (canva-resize-for-social-media), or a general Instagram post with no product (canva-instagram-post).",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "نشر وإطلاق الصور والرسوميات عبر canva (product ad).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق الصور والرسوميات",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-resize-for-social-media",
@@ -199,7 +283,11 @@
       "description": "Resize existing Canva artwork for TikTok, Instagram, LinkedIn, Facebook, YouTube, Pinterest, X or custom dimensions. Use when users ask for size variants by channel, platform-ready resized copies, or vertical, square and landscape versions of the same artwork. Use the default set in references/channel-formats.md when no placements or dimensions are given, and its lookup table when the user names a platform and placement.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "بحث واستخراج «resize for social media» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.",
+      "use_case_ar": "عند العمل على resize for social media في canva",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-social-media-campaign",
@@ -208,7 +296,11 @@
       "description": "Create a coordinated, editable social campaign in Canva from a brief, website, product image, document or existing design. Use for a campaign or a set of assets whose copy, crop and layout need adapting across formats or placements. Confirm the plan and use the user's chosen formats. The default Instagram set is a portrait post, a three-page carousel and a 15-second vertical video with a logo end card. A single Instagram design uses canva-instagram-post, size variants use canva-resize-for-social-media, and product-photo ads use canva-product-ad.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء الصور والرسوميات عبر canva (social media campaign).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الصور والرسوميات",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-template-autofill-setup",
@@ -217,7 +309,11 @@
       "description": "Turn a Canva design into a reusable, fillable template. Use when someone wants to reuse, repurpose, scale or bulk-generate from a template, fill a design from emails, CRM, sheets or other data, or prep a design for autofill (e.g. \"I'll use this deck every week with fresh data\", \"make this fillable\", \"tag this template\"). Maps every text, image and chart element to named data fields, shows the schema for approval including what stays fixed, tags a working copy, checks the layout against the original, and hands back a reusable design. Not for one-off designs, resizing across social formats (use canva-resize-for-social-media), or filling a design that is already tagged.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إعداد وتخصيص «template autofill setup» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.",
+      "use_case_ar": "عند العمل على template autofill setup في canva",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "canva/canva-thumbnail-maker",
@@ -226,7 +322,11 @@
       "description": "Create editable Canva YouTube thumbnails from a user's video or stills. When browser tools are available, research top thumbnails from the last 30 days in the video's category and use their design patterns to build a thumbnail with the user's real frames. Use whenever the user wants a YouTube thumbnail or thumbnail ideas, even if they only paste a video link.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء الفيديو عبر canva (thumbnail maker).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الفيديو",
+      "plugin_ar": "إنشاء وتعديل التصاميم والعروض الجرافيكية Canva",
+      "github_file": "categories/09-design-media/plugins/canva.md"
     },
     {
       "id": "designkit/brand-visual-design",
@@ -235,7 +335,11 @@
       "description": "Develop logo directions, brand-guideline visuals, packaging concepts, and branded application mockups with Designkit. Use for new identity concepts or applications of brand assets; not manufacturing files or trademark clearance.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء الخرائط والمواقع عبر designkit (brand visual design).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الخرائط والمواقع",
+      "plugin_ar": "أنظمة التصميم والمكونات البصرية DesignKit",
+      "github_file": "categories/09-design-media/plugins/designkit.md"
     },
     {
       "id": "designkit/design-revision",
@@ -244,7 +348,11 @@
       "description": "Modify an existing Designkit design or an uploaded design reference: change copy or colors, make a reference-guided redesign, or adapt the layout to new sizes. Use the existing room for revisions; not a new unrelated creative project.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء «design revision» ضمن أنظمة التصميم والمكونات البصرية DesignKit.",
+      "use_case_ar": "عند العمل على design revision في designkit",
+      "plugin_ar": "أنظمة التصميم والمكونات البصرية DesignKit",
+      "github_file": "categories/09-design-media/plugins/designkit.md"
     },
     {
       "id": "designkit/designkit-presentations",
@@ -253,7 +361,11 @@
       "description": "Create slide presentations with Designkit and export completed slides as presentation or editable PPTX files. Use for new decks and PowerPoint export; use design-revision to change an existing deck.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء العروض التقديمية عبر designkit (presentations).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء العروض التقديمية",
+      "plugin_ar": "أنظمة التصميم والمكونات البصرية DesignKit",
+      "github_file": "categories/09-design-media/plugins/designkit.md"
     },
     {
       "id": "designkit/ecommerce-design",
@@ -262,7 +374,11 @@
       "description": "Create ecommerce product visuals with Designkit, including listing image sets, A+ or detail-page modules, white-background images, lifestyle scenes, and product variants. Use for new ecommerce assets; use design-revision for changes to an existing design.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء الصور والرسوميات عبر designkit (ecommerce design).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الصور والرسوميات",
+      "plugin_ar": "أنظمة التصميم والمكونات البصرية DesignKit",
+      "github_file": "categories/09-design-media/plugins/designkit.md"
     },
     {
       "id": "designkit/get-started",
@@ -271,7 +387,11 @@
       "description": "Help a user who asks to set up Designkit, browse its available experts or presets, or choose a first marketing design workflow. Do not activate for every ordinary creation or revision request.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء خطوط المعالجة وسير العمل عبر designkit (get started).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء خطوط المعالجة وسير العمل",
+      "plugin_ar": "أنظمة التصميم والمكونات البصرية DesignKit",
+      "github_file": "categories/09-design-media/plugins/designkit.md"
     },
     {
       "id": "designkit/social-campaign-design",
@@ -280,7 +400,11 @@
       "description": "Create new marketing posters, image-ad concepts, branded social posts, educational visual posts, and coordinated carousels with Designkit. Use for a campaign or topic that needs finished visual assets; use design-revision for changes to existing work.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء الصور والرسوميات عبر designkit (social campaign design).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الصور والرسوميات",
+      "plugin_ar": "أنظمة التصميم والمكونات البصرية DesignKit",
+      "github_file": "categories/09-design-media/plugins/designkit.md"
     },
     {
       "id": "designkit/video-creation",
@@ -289,7 +413,11 @@
       "description": "Generate product promotion, UGC-style and close-up videos through Designkit's unified designkit_create_task tool, then check progress and actual video media with designkit_get_artifacts. Also use for video briefs, scripts and shot plans; a planning request alone does not authorize generation.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "فحص وتدقيق الفيديو عبر designkit (video creation).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الفيديو",
+      "plugin_ar": "أنظمة التصميم والمكونات البصرية DesignKit",
+      "github_file": "categories/09-design-media/plugins/designkit.md"
     },
     {
       "id": "figma/figma-3d-transforms",
@@ -298,7 +426,11 @@
       "description": "Add or edit 3D transforms — depth, perspective, z-axis rotation, tilt, isometric, and parallax looks that flat 2D rotation cannot express. Use whenever a request reaches into the third dimension — \"make it 3D\", \"add depth/perspective\", \"tilt/rotate it back\", \"z-plane\", \"isometric\", \"flip it like a card\", \"parallax\", \"vanishing point\", \"receding into the distance\", \"make it pop out\".",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إعداد وتخصيص النماذج ثلاثية الأبعاد والتصميم وأنظمة الواجهات عبر figma (3d transforms).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص النماذج ثلاثية الأبعاد والتصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-code-connect",
@@ -307,7 +439,11 @@
       "description": "Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user mentions Code Connect, Figma component mapping, design-to-code translation, or asks to create/update .figma.ts or .figma.js files.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "أتمتة وربط التصميم وأنظمة الواجهات عبر figma (code connect).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-code-workflows",
@@ -316,7 +452,11 @@
       "description": "Use this skill to bring an existing local project, HTML file, or GitHub repo into Figma as code, or to pull GitHub updates into linked Figma code. It covers editable Design layers, runnable Code Layers, standalone Code/Make files, and fixing imported previews. Use it when the user says which Figma output they want, either by naming the type or by describing it. Wanting to run, click through, or interact with the imported app in Figma counts as asking for runnable code. Also use it when they give a Figma file link or key as the destination. Don't use it when the main goal is to publish or share to Figma Gallery; the gallery-sharing skill handles that. Also skip it for writing new code components, building local projects, or vague requests to \"make a code project\" that don't say where the code should go in Figma. In those cases, ask about the output first.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "نشر وإطلاق خطوط المعالجة وسير العمل والتصميم وأنظمة الواجهات عبر figma (code workflows).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق خطوط المعالجة وسير العمل والتصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-create-new-file",
@@ -325,7 +465,11 @@
       "description": "Always use this skill when the user wants to create a new Figma Design, FigJam, or Slides file. You MUST invoke this skill BEFORE every `create_new_file` tool call.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (create new file).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-design-to-code",
@@ -334,7 +478,11 @@
       "description": "**MANDATORY prerequisite** — you MUST invoke this skill BEFORE calling the `get_design_context` Figma MCP tool. You MUST trigger this skill whenever the user wants to implement, build, port, or code up a Figma design as code. Example prompts (not exhaustive) are 'implement this Figma design', 'build this screen from Figma', 'turn this Figma into code', 'design to code'. This skill provides critical instructions and steps to the agent on how to correctly implement Figma designs in code and must NOT be skipped.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (design to code).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-generate-design",
@@ -343,7 +491,11 @@
       "description": "Use this skill alongside figma-use when the task involves translating an application page, view, or multi-section layout into Figma. Triggers: 'write to Figma', 'create in Figma from code', 'push page to Figma', 'take this app/page and build it in Figma', 'create a screen', 'build a landing page in Figma', 'update the Figma screen to match code', 'convert this modal/dialog/drawer/panel to Figma'. This is the preferred workflow skill whenever the user wants to build or update a full page, modal, dialog, drawer, sidebar, panel, form, dashboard, list, table, card, header, message preview, or other composed product UI in Figma from code or a description—even when the user calls that composed UI a component. Discovers design system components, variables, and styles from Code Connect files, existing screens, and library search, then imports them and assembles views incrementally section-by-section using design system tokens instead of hardcoded values.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (generate design).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-generate-diagram",
@@ -352,7 +504,11 @@
       "description": "MANDATORY prerequisite — load this skill BEFORE every `generate_diagram` tool call. NEVER call `generate_diagram` directly without loading this skill first. Trigger whenever the user asks to create, generate, draw, render, sketch, or build a diagram — flowchart, architecture diagram, sequence diagram, ERD or entity-relationship diagram, state diagram or state machine, gantt chart, or timeline. Also trigger when the user mentions Mermaid syntax or wants a system architecture, decision tree, dependency graph, API call flow, auth handshake, schema, or pipeline visualized in FigJam. Routes to type-specific guidance, sets universal Mermaid constraints, and tells you when to use a different diagram type or skip the tool entirely (mindmaps, pie charts, class diagrams, etc.).",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (generate diagram).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-generate-library",
@@ -361,7 +517,11 @@
       "description": "Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variables/tokens, build component libraries, create individual components with proper variant sets and variable bindings, set up theming (light/dark modes), document foundations, or reconcile gaps between code and Figma. Also use when the user asks to create or generate any component in Figma — even a single one — since components require proper variable foundations, variant states, and design token bindings to be production-quality. This skill teaches WHAT to build and in WHAT ORDER — it complements the `figma-use` skill which teaches HOW to call the Plugin API. Both skills should be loaded together.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (generate library).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-generative-plugins",
@@ -370,7 +530,11 @@
       "description": "**MANDATORY prerequisite** — load this skill before calling `create_generative_plugin` or `update_generative_plugin`. Use when the user asks to create, author, change, fix, or extend a reusable generative Figma plugin.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تشخيص وحل مشكلات التصميم وأنظمة الواجهات عبر figma (generative plugins).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-implement-motion",
@@ -379,7 +543,11 @@
       "description": "Translates Figma motion and animations into production-ready application code. Use when implementing animation/motion from a Figma design — user mentions \"implement this motion\", \"add animation from Figma\", \"animate this component\", provides a Figma URL whose node is animated, or when `get_design_context` returns motion data or instructs you to call `get_motion_context`.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (implement motion).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-shaders",
@@ -388,7 +556,11 @@
       "description": "**MANDATORY prerequisite** — load this skill before calling `create_shader` or `update_shader`. Use when the user asks to create, author, change, fix, or iterate on a shader effect, shader fill, custom effect, custom fill, or procedural shader in Figma.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تشخيص وحل مشكلات التصميم وأنظمة الواجهات عبر figma (shaders).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-spec",
@@ -397,7 +569,11 @@
       "description": "This skill is required to create, read, edit, review, or comment on Figma specs. You must read it when working on a PRD, brief, RFC or any kind of document in either a standalone Figma spec or a Figma spec embedded in a Figma Design or Figjam file.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (spec).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-swiftui",
@@ -406,7 +582,11 @@
       "description": "SwiftUI ↔ Figma translation. Use whenever the user mentions Swift, SwiftUI, iOS, iPhone, or iPad — in EITHER direction — translating a Figma design into SwiftUI (design → code), or pushing SwiftUI views / screens / tokens back into a Figma file (code → design). Triggers on phrases like 'implement this Figma design in SwiftUI', 'build this screen in Swift', 'push this SwiftUI view to Figma', 'mirror my Swift code in a Figma file', or whenever a Figma URL appears alongside `.swift` files / an `.xcodeproj`. Routes to a direction-specific reference doc; loads alongside `figma-use` for the code → design path.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (swiftui).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-use",
@@ -415,7 +595,11 @@
       "description": "**MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` directly without loading this skill first. Skipping it causes common, hard-to-debug failures. Trigger whenever the user wants to perform a write action or a unique read action that requires JavaScript execution in the Figma file context — e.g. create/edit/delete nodes, set up variables or tokens, build components and variants, modify auto-layout or fills, bind variables to properties, or inspect file structure programmatically.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "فحص وتدقيق التصميم وأنظمة الواجهات عبر figma (use).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-use-figjam",
@@ -424,7 +608,11 @@
       "description": "This skill helps agents use Figma's use_figma MCP tool in the FigJam context. Can be used alongside figma-use which has foundational context for using the use_figma tool.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تشغيل وإدارة التصميم وأنظمة الواجهات عبر figma (use figjam).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-use-motion",
@@ -433,7 +621,11 @@
       "description": "Motion / animation context for the `use_figma` MCP tool — animating Figma nodes via manual keyframes, animation styles, easing, and timeline duration. Load alongside figma-use whenever a task involves adding, editing, or inspecting animation on a node. Also covers working with custom animation styles.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تشغيل وإدارة التصميم وأنظمة الواجهات عبر figma (use motion).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة التصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-use-slides",
@@ -442,7 +634,11 @@
       "description": "This skill helps agents use Figma's use_figma MCP tool in the Slides context. Can be used alongside figma-use which has foundational context for using the use_figma tool.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تشغيل وإدارة التصميم وأنظمة الواجهات والعروض التقديمية عبر figma (use slides).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة التصميم وأنظمة الواجهات والعروض التقديمية",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "figma/figma-weave-workflows",
@@ -451,7 +647,11 @@
       "description": "Use BEFORE building, editing or wiring up a Figma Weave workflow graph or AI pipeline with the weave_* MCP tools. Carries the DAG, handle-typing, node-choice and wiring rules those tools assume. NOT for running a built workflow, or for answering questions about what those tools do (weave_run_tool, weave_run_model, weave_list_tools).",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "أتمتة وربط خطوط المعالجة وسير العمل والتصميم وأنظمة الواجهات عبر figma (weave workflows).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط خطوط المعالجة وسير العمل والتصميم وأنظمة الواجهات",
+      "plugin_ar": "تصميم الواجهات وتحويل التصاميم للكود Figma",
+      "github_file": "categories/09-design-media/plugins/figma.md"
     },
     {
       "id": "invideo/higgsfield-to-invideo",
@@ -460,7 +660,11 @@
       "description": "Use when the person has clips from Higgsfield and wants a finished video: put the clips in order, add captions and music, export.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تحويل ومعالجة الفيديو عبر invideo (higgsfield to invideo).",
+      "use_case_ar": "عند الحاجة إلى تحويل ومعالجة الفيديو",
+      "plugin_ar": "إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo",
+      "github_file": "categories/09-design-media/plugins/invideo.md"
     },
     {
       "id": "invideo/hyperframes-to-invideo",
@@ -469,7 +673,11 @@
       "description": "Use when the person has a HyperFrames composition and wants it finished in invideo: render it to MP4, upload it, then cut it, caption it, add music and export.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تحويل ومعالجة «hyperframes to invideo» ضمن إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo.",
+      "use_case_ar": "عند العمل على hyperframes to invideo في invideo",
+      "plugin_ar": "إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo",
+      "github_file": "categories/09-design-media/plugins/invideo.md"
     },
     {
       "id": "invideo/invideo",
@@ -478,7 +686,11 @@
       "description": "Use for any video job: make, edit, trim, stitch, caption or grade clips; ads, launches, product and personal videos, invitations, intros, explainers, films, shorts. Unlike an ffmpeg script, each edit lands on a timeline the person can see and change. Read first: connecting to invideo, projects, the work loop, cost.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إعداد وتخصيص الفيديو عبر invideo (invideo).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص الفيديو",
+      "plugin_ar": "إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo",
+      "github_file": "categories/09-design-media/plugins/invideo.md"
     },
     {
       "id": "invideo/invideo-generate",
@@ -487,7 +699,11 @@
       "description": "Generate images, video, voice-over, music, sound effects and 3D for an invideo video: picking and prompting a model, pricing, narration first, retries.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء الصوتيات والمكالمات عبر invideo (generate).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الصوتيات والمكالمات",
+      "plugin_ar": "إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo",
+      "github_file": "categories/09-design-media/plugins/invideo.md"
     },
     {
       "id": "invideo/invideo-media",
@@ -496,7 +712,11 @@
       "description": "Get and check media for an invideo video: the person's uploads, stock video, images and music, rights, and the craft of voice-over, music, sound effects, cleanup and dubbing.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "فحص وتدقيق الصوتيات والمكالمات عبر invideo (media).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الصوتيات والمكالمات",
+      "plugin_ar": "إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo",
+      "github_file": "categories/09-design-media/plugins/invideo.md"
     },
     {
       "id": "invideo/invideo-pipeline",
@@ -505,7 +725,11 @@
       "description": "Use for scale and automation: a CSV to many videos, `--json`, idempotency keys, CI with device sign-in, outreach at scale, course batches, bulk orders, and several agents sharing one project.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "أتمتة وربط خطوط المعالجة وسير العمل عبر invideo (pipeline).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط خطوط المعالجة وسير العمل",
+      "plugin_ar": "إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo",
+      "github_file": "categories/09-design-media/plugins/invideo.md"
     },
     {
       "id": "invideo/invideo-timeline",
@@ -514,7 +738,11 @@
       "description": "Use for operations depth on an invideo timeline: frame math, tracks and layering, keyframes and motion, speed ramps, grades, LUTs, effects and custom shaders, audio buses, ducking and loudness.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تشغيل وإدارة «timeline» ضمن إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo.",
+      "use_case_ar": "عند العمل على timeline في invideo",
+      "plugin_ar": "إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo",
+      "github_file": "categories/09-design-media/plugins/invideo.md"
     },
     {
       "id": "invideo/magnific-to-invideo",
@@ -523,7 +751,11 @@
       "description": "Use when the person has clips from Magnific and wants a finished video: put the clips in order, add captions and music, export.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تحويل ومعالجة الفيديو عبر invideo (magnific to invideo).",
+      "use_case_ar": "عند الحاجة إلى تحويل ومعالجة الفيديو",
+      "plugin_ar": "إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo",
+      "github_file": "categories/09-design-media/plugins/invideo.md"
     },
     {
       "id": "invideo/openedit-to-invideo",
@@ -532,7 +764,11 @@
       "description": "Use when the person has an OpenEdit plan and wants it finished in invideo: render it to MP4, upload it, then cut it, caption it, add music and export.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إرشاد ومراجعة «openedit to invideo» ضمن إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo.",
+      "use_case_ar": "عند العمل على openedit to invideo في invideo",
+      "plugin_ar": "إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo",
+      "github_file": "categories/09-design-media/plugins/invideo.md"
     },
     {
       "id": "invideo/remotion-to-invideo",
@@ -541,7 +777,11 @@
       "description": "Use when the person has a Remotion composition and wants it finished in invideo: render it to MP4, upload it, then cut it, caption it, add music and export.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تحويل ومعالجة «remotion to invideo» ضمن إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo.",
+      "use_case_ar": "عند العمل على remotion to invideo في invideo",
+      "plugin_ar": "إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo",
+      "github_file": "categories/09-design-media/plugins/invideo.md"
     },
     {
       "id": "invideo/runway-to-invideo",
@@ -550,7 +790,11 @@
       "description": "Use when the person has clips from Runway and wants a finished video: put the clips in order, add captions and music, export.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تحويل ومعالجة الفيديو عبر invideo (runway to invideo).",
+      "use_case_ar": "عند الحاجة إلى تحويل ومعالجة الفيديو",
+      "plugin_ar": "إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo",
+      "github_file": "categories/09-design-media/plugins/invideo.md"
     },
     {
       "id": "kling-ai/kling-ai",
@@ -559,7 +803,11 @@
       "description": "Handle Kling AI / 可灵 requests in Antigravity, including prompt-only planning, missing-asset next steps, generation preparation and approved image/video creation. Route creative work to the dedicated Skills; manage Elements, motion library, uploads, credits, existing tasks and account switching through the remote MCP.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إدارة وتنظيم الذكاء الاصطناعي والنماذج اللغوية عبر kling-ai (kling ai).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "توليد الفيديو والصور بالذكاء الاصطناعي Kling AI",
+      "github_file": "categories/09-design-media/plugins/kling-ai.md"
     },
     {
       "id": "kling-ai/kling-ai-generate-image",
@@ -568,7 +816,11 @@
       "description": "Write or refine Kling AI image prompts, including prompt-only requests, or generate and edit images through the Kling AI MCP in Antigravity. Use for posters, product photography, portraits, covers, advertising stills, visual concepts, and controlled variants.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء الصور والرسوميات والذكاء الاصطناعي والنماذج اللغوية عبر kling-ai (generate image).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الصور والرسوميات والذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "توليد الفيديو والصور بالذكاء الاصطناعي Kling AI",
+      "github_file": "categories/09-design-media/plugins/kling-ai.md"
     },
     {
       "id": "kling-ai/kling-ai-generate-video",
@@ -577,7 +829,11 @@
       "description": "Write Kling AI / 可灵 video prompts and storyboards, prepare video settings including HDR for approval, and submit authorized text-to-video, image-to-video, omni reference, keyframe, or motion-control requests in Antigravity.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء الفيديو والذكاء الاصطناعي والنماذج اللغوية عبر kling-ai (generate video).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الفيديو والذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "توليد الفيديو والصور بالذكاء الاصطناعي Kling AI",
+      "github_file": "categories/09-design-media/plugins/kling-ai.md"
     },
     {
       "id": "meshy/meshy",
@@ -586,7 +842,11 @@
       "description": "Generates 3D models and reference images with Meshy (text to 3D, image to 3D, texturing) with explicit credit-cost confirmation, then downloads GLB, FBX, OBJ or USDZ files. Use when the user asks to create, texture or export a 3D model with Meshy.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء الصور والرسوميات عبر meshy (meshy).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الصور والرسوميات",
+      "plugin_ar": "توليد النماذج ثلاثية الأبعاد بالذكاء الاصطناعي Meshy",
+      "github_file": "categories/09-design-media/plugins/meshy.md"
     },
     {
       "id": "mobbin/best-practices",
@@ -595,7 +855,11 @@
       "description": "Tells your agent what Mobbin can and can't do and how the Mobbin skills work together, so it picks the right one or says when Mobbin isn't the right tool. Read it first, before any other Mobbin skill or tools, when the user asks about Mobbin or its connection, or starts a design task Mobbin could help with, including one that's too big or outside what Mobbin does.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء وكلاء الذكاء الاصطناعي عبر mobbin (best practices).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "استلهام أنماط واجهات التطبيقات والمواقع Mobbin",
+      "github_file": "categories/09-design-media/plugins/mobbin.md"
     },
     {
       "id": "mobbin/plain-writing",
@@ -604,7 +868,11 @@
       "description": "Makes every report a Mobbin skill writes read like a person wrote it, in plain interface terms. Use only when a Mobbin skill writes prose for the user or asks for this skill by name; not for writing outside Mobbin skills. Removes the tells of AI-generated writing (em dashes, puffery, design buzzwords, rule-of-three, sign-offs) without changing a fact or adding one.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء «plain writing» ضمن استلهام أنماط واجهات التطبيقات والمواقع Mobbin.",
+      "use_case_ar": "عند العمل على plain writing في mobbin",
+      "plugin_ar": "استلهام أنماط واجهات التطبيقات والمواقع Mobbin",
+      "github_file": "categories/09-design-media/plugins/mobbin.md"
     },
     {
       "id": "mobbin/redesign-screen",
@@ -613,7 +881,11 @@
       "description": "Redesign any screen from patterns real apps ship. Share a screenshot, your code or a design file, and the skill finds how apps on Mobbin handle the same screen. Explore a few directions or fix specific problems, and see the evidence behind each change. You get a before and after image and a short report. The redesign stays in your own design system, and anything that already works is kept. Use whenever the user points at a screen, section, or component they have, or at a reference, a Mobbin result, one or more Mobbin collections or the screens they saved, and asks to redesign, improve, restyle, or rebuild it, or to see a few directions for it.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "تشخيص وحل مشكلات «redesign screen» ضمن استلهام أنماط واجهات التطبيقات والمواقع Mobbin.",
+      "use_case_ar": "عند العمل على redesign screen في mobbin",
+      "plugin_ar": "استلهام أنماط واجهات التطبيقات والمواقع Mobbin",
+      "github_file": "categories/09-design-media/plugins/mobbin.md"
     },
     {
       "id": "mobbin/search",
@@ -622,7 +894,11 @@
       "description": "Gets better results from every Mobbin search, so the references match what you're working on. Use before every call to search_screens, search_flows or search_sections. Covers the tool, writing an effective query, the mode, pulling more results, and what to do when a search falls short.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "بحث واستخراج «search» ضمن استلهام أنماط واجهات التطبيقات والمواقع Mobbin.",
+      "use_case_ar": "عند العمل على search في mobbin",
+      "plugin_ar": "استلهام أنماط واجهات التطبيقات والمواقع Mobbin",
+      "github_file": "categories/09-design-media/plugins/mobbin.md"
     },
     {
       "id": "tripo-3d/tripo-3d",
@@ -631,7 +907,11 @@
       "description": "Plans and runs Tripo 3D generation and post-processing (text, image or multiview to 3D, texturing, rigging, animation, retopology, conversion) with explicit cost confirmation. Use when the user asks to create, edit or export 3D models with Tripo.",
       "source": "plugin",
       "status": "catalog",
-      "category": "design-media"
+      "category": "design-media",
+      "summary_ar": "إنشاء وبناء النماذج ثلاثية الأبعاد عبر tripo-3d (tripo 3d).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء النماذج ثلاثية الأبعاد",
+      "plugin_ar": "إنشاء مجسمات ثلاثية الأبعاد سريعة Tripo 3D",
+      "github_file": "categories/09-design-media/plugins/tripo-3d.md"
     }
   ]
 }

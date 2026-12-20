@@ -1,69 +1,73 @@
 # ⚖️ القانون والامتثال والأبحاث القضائية (Legal, Research & Compliance)
 
-> البحث القانوني، السوابق القضائية، التشريعات، ومراجعة العقود والامتثال التنظيمي.
+[🖥️ فتح هذا القسم في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#cat=legal-compliance) | [← الصفحة الرئيسية](../../README.md) | [🧩 دليل الإضافات](../../plugins/README.md)
 
-[← العودة إلى الصفحة الرئيسية](../../README.md) | [المهارات المفعّلة](../../00-active-skills/README.md) | [دليل الإضافات](../../plugins/README.md)
+## 💡 شرح القسم قبل الاستعمال
 
-## ملخص التصنيف
+البحث في التشريعات والسوابق القضائية واللوائح التنظيمية، مساعدة المستشارين القانونيين في مراجعة العقود، والتعامل مع إجراءات التراخيص المهنية والمحاكم.
 
-| المؤشر | القيمة |
-| :--- | :---: |
-| إجمالي المهارات | **20** |
-| عدد الإضافات | **7** |
-| المهارات المفعّلة الآن | **0** |
-| ملف البيانات | [`skills.json`](./skills.json) |
+**متى تستعين بهذا القسم؟**
+- عند البحث عن سوابق قضائية وتشريعات موثّقة عبر CourtListener أو Alizé أو DirectCase.
+- عند مراجعة العقود والسياسات القانونية للشركات بمساعدة GC AI.
+- عند متابعة قضايا التراخيص المهنية والامتثال والتقاضي الذاتي (Boardwise / Courtroom5).
 
-## الإضافات داخل هذا التصنيف
+## 📊 ملخص القسم
 
-| الإضافة (Plugin) | عدد المهارات | الحالة | ملف المهارات |
-| :--- | :---: | :---: | :--- |
-| **`alize`** | 1 | 📦 متاحة بالكتالوج | [plugins/alize.md](./plugins/alize.md) |
-| **`boardwise`** | 1 | 📦 متاحة بالكتالوج | [plugins/boardwise.md](./plugins/boardwise.md) |
-| **`courtlistener`** | 4 | 📦 متاحة بالكتالوج | [plugins/courtlistener.md](./plugins/courtlistener.md) |
-| **`courtroom5`** | 1 | 📦 متاحة بالكتالوج | [plugins/courtroom5.md](./plugins/courtroom5.md) |
-| **`directcase-legal-search`** | 3 | 📦 متاحة بالكتالوج | [plugins/directcase-legal-search.md](./plugins/directcase-legal-search.md) |
-| **`gc-ai`** | 4 | 📦 متاحة بالكتالوج | [plugins/gc-ai.md](./plugins/gc-ai.md) |
-| **`legal-data-hunter`** | 6 | 📦 متاحة بالكتالوج | [plugins/legal-data-hunter.md](./plugins/legal-data-hunter.md) |
+| إجمالي المهارات | عدد الإضافات | المهارات المفعّلة | ملف البيانات |
+| :---: | :---: | :---: | :---: |
+| **20** | **7** | **0** | [`skills.json`](./skills.json) |
 
-## استعراض سريع لجميع المهارات
+## 🧩 الإضافات داخل هذا القسم
 
-### `alize` (1)
+| الإضافة | شرح الإضافة بالعربية | عدد المهارات | الحالة | ملف المهارات |
+| :--- | :--- | :---: | :---: | :--- |
+| **`alize`** | البحث في التشريعات والقوانين واللوائح Alizé | 1 | 📦 كتالوج | [عرض المهارات](./plugins/alize.md) |
+| **`boardwise`** | توجيه التراخيص المهنية والامتثال والتدقيق Boardwise | 1 | 📦 كتالوج | [عرض المهارات](./plugins/boardwise.md) |
+| **`courtlistener`** | البحث في السوابق القضائية والأحكام CourtListener | 4 | 📦 كتالوج | [عرض المهارات](./plugins/courtlistener.md) |
+| **`courtroom5`** | مساعدة إجراءات التقاضي وإعداد المذكرات Courtroom5 | 1 | 📦 كتالوج | [عرض المهارات](./plugins/courtroom5.md) |
+| **`directcase-legal-search`** | البحث القانوني السريع في القضايا DirectCase | 3 | 📦 كتالوج | [عرض المهارات](./plugins/directcase-legal-search.md) |
+| **`gc-ai`** | مساعد المستشار القانوني ومراجعة العقود GC AI | 4 | 📦 كتالوج | [عرض المهارات](./plugins/gc-ai.md) |
+| **`legal-data-hunter`** | جمع وتحليل البيانات والمستندات القانونية | 6 | 📦 كتالوج | [عرض المهارات](./plugins/legal-data-hunter.md) |
 
-- **`alize-legal-research`**: Research the law with Alizé: find, read and cite official legislation, case law, regulatory publications and parliamentary documents. Use whenever the user asks a legal question, a...
+## 🔎 دليل سريع لوظيفة كل مهارة في القسم
 
-### `boardwise` (1)
+### `alize` — البحث في التشريعات والقوانين واللوائح Alizé (1)
 
-- **`boardwise-matter-navigator`**: Guide licensed professionals through licensing-board complaints, investigations, notices, CEU audits, document questions, deadlines, delivery options, and procedural next steps usi...
+- **`alize-legal-research`**: بحث واستخراج القضايا والتشريعات القانونية عبر alize (legal research).
 
-### `courtlistener` (4)
+### `boardwise` — توجيه التراخيص المهنية والامتثال والتدقيق Boardwise (1)
 
-- **`courtlistener`**: Foundation skill for the CourtListener MCP server. Load it before the first CourtListener tool call in a conversation. Covers which search type to use, how to keep calls few, how t...
-- **`courtlistener-docket-research`**: Finds and reads federal court dockets and filings in CourtListener's RECAP archive of PACER records. Use when the user asks for a docket, the filings or latest activity in a federa...
-- **`courtlistener-judge-research`**: Researches a U.S. judge with CourtListener: biography, court positions and appointment, opinions written, oral arguments heard, and judicial financial disclosures. Use when the use...
-- **`courtlistener-verify-citations`**: Checks whether the legal citations in a brief, memo, opinion, or other text are real and point to the cases they claim to. Load this skill before calling `analyze_citations`, `extr...
+- **`boardwise-matter-navigator`**: إرشاد ومراجعة المستندات والتوثيق عبر boardwise (matter navigator).
 
-### `courtroom5` (1)
+### `courtlistener` — البحث في السوابق القضائية والأحكام CourtListener (4)
 
-- **`courtroom5-civil-case-guidance`**: Gets civil legal information from Courtroom5 for a person handling their own U.S. court case without a lawyer: whether they have a case, which procedural deadlines apply, and what ...
+- **`courtlistener`**: بحث واستخراج القضايا والتشريعات القانونية عبر courtlistener (courtlistener).
+- **`courtlistener-docket-research`**: بحث واستخراج القضايا والتشريعات القانونية عبر courtlistener (docket research).
+- **`courtlistener-judge-research`**: بحث واستخراج القضايا والتشريعات القانونية عبر courtlistener (judge research).
+- **`courtlistener-verify-citations`**: فحص وتدقيق القضايا والتشريعات القانونية عبر courtlistener (verify citations).
 
-### `directcase-legal-search` (3)
+### `courtroom5` — مساعدة إجراءات التقاضي وإعداد المذكرات Courtroom5 (1)
 
-- **`citation-check`**: Checks every legal citation in a document (brief, contract, opinion, memo or AI draft) against DirectCase sources: is each provision or decision found, does it say what the documen...
-- **`legal-memo`**: Writes a legal memo on a defined question: the conclusion first, then the national and EU legislation, the case law and a legal assessment, with every source linked through DirectC...
-- **`legal-question`**: Answers a legal question only from DirectCase sources (legislation, case law, regulators and EU bodies), with every source linked. Use for any legal question that needs research. T...
+- **`courtroom5-civil-case-guidance`**: تشغيل وإدارة القضايا والتشريعات القانونية عبر courtroom5 (civil case guidance).
 
-### `gc-ai` (4)
+### `directcase-legal-search` — البحث القانوني السريع في القضايا DirectCase (3)
 
-- **`analyze-vault`**: Query, analyze, and manage the user's GC AI Contract Intelligence vaults—filter and sort extracted contract fields, ask cross-contract questions across a vault, upload contracts in...
-- **`ask`**: Ask GC AI a legal question, optionally against specific documents. Use for legal research (statutes, regulations, case law, and surveys across jurisdictions, such as which state pr...
-- **`organize-matter`**: Group documents into a GC AI project (matter) so later review and questions are scoped to it. Use when the user is starting a new matter, deal, or case, or wants a set of files kep...
-- **`review-document`**: Review one or more documents against a GC AI playbook and summarize the findings. Use when the user wants a contract or document checked, redlined, or run through a review playbook...
+- **`citation-check`**: فحص وتدقيق الذكاء الاصطناعي والنماذج اللغوية عبر directcase-legal-search (citation check).
+- **`legal-memo`**: بحث واستخراج القضايا والتشريعات القانونية عبر directcase-legal-search (legal memo).
+- **`legal-question`**: فحص وتدقيق القضايا والتشريعات القانونية عبر directcase-legal-search (legal question).
 
-### `legal-data-hunter` (6)
+### `gc-ai` — مساعد المستشار القانوني ومراجعة العقود GC AI (4)
 
-- **`cross-border-comparison`**: Builds a side-by-side comparison of how several named jurisdictions treat the same legal question (for example "compare France, Germany and the EU on X", GDPR enforcement across me...
-- **`legal-citations`**: Citation discipline for legal answers built with the Legal Data Hunter MCP — cite every legal claim inline with a verified URL, never invent or construct a URL, verify through reso...
-- **`legal-research`**: Orchestrates legal research with the Legal Data Hunter MCP (230+ jurisdictions, 38M+ documents) — statutes, case law, official doctrine, single-jurisdiction or broad multi-jurisdic...
-- **`legal-risk-assessment`**: Scores legal risk with a severity × likelihood matrix (1–5 each, score 1–25, GREEN/YELLOW/ORANGE/RED), scores each jurisdiction separately with the highest-risk one driving the ove...
-- **`multi-issue-memo`**: Writes a long-form legal memo that splits an enumerated multi-part question ("(1)… (2)… (3)…") into sub-issues and resolves each with its own controlling statute and leading case, ...
-- **`resolve-citation`**: Resolves a specific legal citation or informal reference the user supplies (ECLI, CELEX, article number, case or docket number, case name such as "Van Gend en Loos") into the exact...
+- **`analyze-vault`**: تحليل ومراقبة الاستعلامات وSQL عبر gc-ai (analyze vault).
+- **`ask`**: بحث واستخراج الذكاء الاصطناعي والنماذج اللغوية عبر gc-ai (ask).
+- **`organize-matter`**: إدارة وتنظيم الذكاء الاصطناعي والنماذج اللغوية عبر gc-ai (organize matter).
+- **`review-document`**: إرشاد ومراجعة المستندات والتوثيق عبر gc-ai (review document).
+
+### `legal-data-hunter` — جمع وتحليل البيانات والمستندات القانونية (6)
+
+- **`cross-border-comparison`**: تشغيل وإدارة القضايا والتشريعات القانونية عبر legal-data-hunter (cross border comparison).
+- **`legal-citations`**: فحص وتدقيق القضايا والتشريعات القانونية عبر legal-data-hunter (citations).
+- **`legal-research`**: بحث واستخراج القضايا والتشريعات القانونية عبر legal-data-hunter (research).
+- **`legal-risk-assessment`**: إدارة وتنظيم القضايا والتشريعات القانونية عبر legal-data-hunter (risk assessment).
+- **`multi-issue-memo`**: تشغيل وإدارة القضايا والتشريعات القانونية عبر legal-data-hunter (multi issue memo).
+- **`resolve-citation`**: تشخيص وحل مشكلات القضايا والتشريعات القانونية عبر legal-data-hunter (resolve citation).

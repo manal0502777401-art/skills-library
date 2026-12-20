@@ -1,21 +1,21 @@
-# 📦 `directcase-legal-search`
+# 📦 `directcase-legal-search` — البحث القانوني السريع في القضايا DirectCase
 
-- **التصنيف:** ⚖️ [القانون والامتثال والأبحاث القضائية](../README.md) (`Legal, Research & Compliance`)
-- **عدد المهارات:** 3
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** ⚖️ [القانون والامتثال والأبحاث القضائية](../README.md) (`Legal, Research & Compliance`)
+- **عدد المهارات:** 3 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `directcase-legal-search` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=directcase-legal-search)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`citation-check`** | 📦 إضافة | Checks every legal citation in a document (brief, contract, opinion, memo or AI draft) against DirectCase sources: is each provision or decision found, does it say what the document makes of it, and does quoted wording match. Trigger it for requests to verify or check the citations in a text. |
-| **`legal-memo`** | 📦 إضافة | Writes a legal memo on a defined question: the conclusion first, then the national and EU legislation, the case law and a legal assessment, with every source linked through DirectCase. Use when the user asks for a memo, a research note or a written analysis of a legal issue. |
-| **`legal-question`** | 📦 إضافة | Answers a legal question only from DirectCase sources (legislation, case law, regulators and EU bodies), with every source linked. Use for any legal question that needs research. To check the citations in a document use citation-check; for a written memo use legal-memo. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`citation-check`** | فحص وتدقيق الذكاء الاصطناعي والنماذج اللغوية عبر directcase-legal-search (citation check). | عند الحاجة إلى فحص وتدقيق الذكاء الاصطناعي والنماذج اللغوية | Checks every legal citation in a document (brief, contract, opinion, memo or AI draft) against DirectCase sources: is each provision or deci... |
+| **`legal-memo`** | بحث واستخراج القضايا والتشريعات القانونية عبر directcase-legal-search (legal memo). | عند الحاجة إلى بحث واستخراج القضايا والتشريعات القانونية | Writes a legal memo on a defined question: the conclusion first, then the national and EU legislation, the case law and a legal assessment, ... |
+| **`legal-question`** | فحص وتدقيق القضايا والتشريعات القانونية عبر directcase-legal-search (legal question). | عند الحاجة إلى فحص وتدقيق القضايا والتشريعات القانونية | Answers a legal question only from DirectCase sources (legislation, case law, regulators and EU bodies), with every source linked. Use for a... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة directcase-legal-search ضمن تصنيف القانون والامتثال والأبحاث القضائية لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة directcase-legal-search (البحث القانوني السريع في القضايا DirectCase) ضمن قسم القانون والامتثال والأبحاث القضائية لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

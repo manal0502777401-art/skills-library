@@ -1,19 +1,19 @@
-# 📦 `gsheets`
+# 📦 `gsheets` — قراءة وتحليل وتحديث جداول Google Sheets
 
-- **التصنيف:** 📄 [الإنتاجية والمستندات وإدارة المعرفة](../README.md) (`Productivity, Office & Knowledge`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 📄 [الإنتاجية والمستندات وإدارة المعرفة](../README.md) (`Productivity, Office & Knowledge`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `gsheets` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=gsheets)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`gsheets`** | 📦 إضافة | Read, write, format, and manage Google Sheets. Use when the user shares a sheets.google.com or docs.google.com/spreadsheets URL, asks to read or summarize spreadsheet data, wants cells written, formatted, sorted, merged, or validated, wants rows/columns inserted or deleted, wants charts, pivot tables, or tables added, wants CSV imported, or wants a spreadsheet created, copied, shared, or exported. Don't use for Google Docs, Slides, or Drive file management. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`gsheets`** | تحليل ومراقبة جداول البيانات عبر gsheets (gsheets). | عند الحاجة إلى تحليل ومراقبة جداول البيانات | Read, write, format, and manage Google Sheets. Use when the user shares a sheets.google.com or docs.google.com/spreadsheets URL, asks to rea... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة gsheets ضمن تصنيف الإنتاجية والمستندات وإدارة المعرفة لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة gsheets (قراءة وتحليل وتحديث جداول Google Sheets) ضمن قسم الإنتاجية والمستندات وإدارة المعرفة لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

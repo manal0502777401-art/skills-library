@@ -1,19 +1,19 @@
-# 📦 `tripo-3d`
+# 📦 `tripo-3d` — إنشاء مجسمات ثلاثية الأبعاد سريعة Tripo 3D
 
-- **التصنيف:** 🎨 [التصميم والوسائط والفيديو والـ 3D](../README.md) (`Design, UI/UX, Video & 3D/CAD`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 🎨 [التصميم والوسائط والفيديو والـ 3D](../README.md) (`Design, UI/UX, Video & 3D/CAD`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `tripo-3d` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=tripo-3d)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`tripo-3d`** | 📦 إضافة | Plans and runs Tripo 3D generation and post-processing (text, image or multiview to 3D, texturing, rigging, animation, retopology, conversion) with explicit cost confirmation. Use when the user asks to create, edit or export 3D models with Tripo. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`tripo-3d`** | إنشاء وبناء النماذج ثلاثية الأبعاد عبر tripo-3d (tripo 3d). | عند الحاجة إلى إنشاء وبناء النماذج ثلاثية الأبعاد | Plans and runs Tripo 3D generation and post-processing (text, image or multiview to 3D, texturing, rigging, animation, retopology, conversio... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة tripo-3d ضمن تصنيف التصميم والوسائط والفيديو والـ 3D لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة tripo-3d (إنشاء مجسمات ثلاثية الأبعاد سريعة Tripo 3D) ضمن قسم التصميم والوسائط والفيديو والـ 3D لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

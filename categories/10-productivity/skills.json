@@ -21,7 +21,15 @@
       "obsidian",
       "pandadoc",
       "scriptivox"
-    ]
+    ],
+    "folder": "categories/10-productivity",
+    "guide_ar": "إدارة البريد والتقويم والمستندات وجداول البيانات والعروض عبر Google Workspace، وتنظيم المعرفة في Notion و Obsidian، والتوقيع الإلكتروني وتفريغ المحاضرات والاجتماعات.",
+    "when_to_use_ar": [
+      "عند العمل مع Gmail و Google Drive و Docs و Sheets و Slides و Calendar.",
+      "عند بناء قواعد معرفة وملاحظات منظمة في Notion أو Obsidian أو إدارة ملفات Dropbox.",
+      "عند إرسال العقود للتوقيع (DocuSign / PandaDoc) أو تلخيص الاجتماعات والمحاضرات الصوتية (Scriptivox)."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/10-productivity"
   },
   "skills": [
     {
@@ -31,7 +39,11 @@
       "description": "Build or extend Docusign integration code in an application, including template-based signing and envelope status. Use for implementation requests, rather than requests only to send an agreement.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء العقود والتوقيع الإلكتروني عبر docusign (build).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء العقود والتوقيع الإلكتروني",
+      "plugin_ar": "إرسال ومتابعة التوقيع الإلكتروني للعقود DocuSign",
+      "github_file": "categories/10-productivity/plugins/docusign.md"
     },
     {
       "id": "docusign/docusign-debug",
@@ -40,7 +52,11 @@
       "description": "Diagnose and fix Docusign integration errors in authentication, template mapping, envelope creation, and status retrieval. Use when a developer supplies a failure or unexpected behavior.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "تشخيص وحل مشكلات المصادقة والهوية والصلاحيات عبر docusign (debug).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات المصادقة والهوية والصلاحيات",
+      "plugin_ar": "إرسال ومتابعة التوقيع الإلكتروني للعقود DocuSign",
+      "github_file": "categories/10-productivity/plugins/docusign.md"
     },
     {
       "id": "docusign/docusign-test",
@@ -49,7 +65,11 @@
       "description": "Test an existing Docusign application integration and document developer-account results. Use for integration verification, test planning, and deployment-readiness checks.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "اختبار ومحاكاة الاختبارات البرمجية عبر docusign (test).",
+      "use_case_ar": "عند الحاجة إلى اختبار ومحاكاة الاختبارات البرمجية",
+      "plugin_ar": "إرسال ومتابعة التوقيع الإلكتروني للعقود DocuSign",
+      "github_file": "categories/10-productivity/plugins/docusign.md"
     },
     {
       "id": "dropbox/clean-up-dropbox-content",
@@ -58,7 +78,11 @@
       "description": "Clean up Dropbox content by identifying obsolete, duplicate, temporary, or unwanted files and deleting only after explicit review. Use when the user explicitly asks to delete, remove, or clean up Dropbox files or folders.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إرشاد ومراجعة «clean up dropbox content» ضمن إدارة وتنظيم ملفات التخزين السحابي Dropbox.",
+      "use_case_ar": "عند العمل على clean up dropbox content في dropbox",
+      "plugin_ar": "إدارة وتنظيم ملفات التخزين السحابي Dropbox",
+      "github_file": "categories/10-productivity/plugins/dropbox.md"
     },
     {
       "id": "dropbox/collect-files-with-request",
@@ -67,7 +91,11 @@
       "description": "Create, inspect, and manage Dropbox file requests for collecting uploads from other people. Use when the user asks to collect files, request uploads, create an upload portal, check a file request, or list existing file requests.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "فحص وتدقيق مجموعات وطلبات الـ API عبر dropbox (collect files with request).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق مجموعات وطلبات الـ API",
+      "plugin_ar": "إدارة وتنظيم ملفات التخزين السحابي Dropbox",
+      "github_file": "categories/10-productivity/plugins/dropbox.md"
     },
     {
       "id": "dropbox/find-dropbox-content",
@@ -76,7 +104,11 @@
       "description": "Find Dropbox files and folders relevant to a user request. Use when the user asks to search Dropbox, find a document, locate recent files, browse a folder, identify likely source files, or narrow down where content lives before reading, sharing, organizing, or restoring it.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "بحث واستخراج مجموعات وطلبات الـ API عبر dropbox (find dropbox content).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج مجموعات وطلبات الـ API",
+      "plugin_ar": "إدارة وتنظيم ملفات التخزين السحابي Dropbox",
+      "github_file": "categories/10-productivity/plugins/dropbox.md"
     },
     {
       "id": "dropbox/inspect-dropbox-file",
@@ -85,7 +117,11 @@
       "description": "Inspect a Dropbox file or folder by checking metadata, shared links, and file content when needed. Use when the user asks what a file is, whether it is shared, when it changed, what access links exist, or asks to read/analyze a Dropbox file.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "فحص وتدقيق «inspect dropbox file» ضمن إدارة وتنظيم ملفات التخزين السحابي Dropbox.",
+      "use_case_ar": "عند العمل على inspect dropbox file في dropbox",
+      "plugin_ar": "إدارة وتنظيم ملفات التخزين السحابي Dropbox",
+      "github_file": "categories/10-productivity/plugins/dropbox.md"
     },
     {
       "id": "dropbox/organize-dropbox-folder",
@@ -94,7 +130,11 @@
       "description": "Organize Dropbox files and folders by creating folders, copying content, or moving content into a cleaner structure. Use when the user asks to organize, archive, consolidate, restructure, copy, or move Dropbox content.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إدارة وتنظيم «organize dropbox folder» ضمن إدارة وتنظيم ملفات التخزين السحابي Dropbox.",
+      "use_case_ar": "عند العمل على organize dropbox folder في dropbox",
+      "plugin_ar": "إدارة وتنظيم ملفات التخزين السحابي Dropbox",
+      "github_file": "categories/10-productivity/plugins/dropbox.md"
     },
     {
       "id": "dropbox/share-dropbox-content",
@@ -103,7 +143,11 @@
       "description": "Share Dropbox files or folders by creating shared links, inspecting existing shared links, or explaining current shared-link state. Use only when the user explicitly asks to create a shared link, check access, or inspect a Dropbox shared link.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "فحص وتدقيق «share dropbox content» ضمن إدارة وتنظيم ملفات التخزين السحابي Dropbox.",
+      "use_case_ar": "عند العمل على share dropbox content في dropbox",
+      "plugin_ar": "إدارة وتنظيم ملفات التخزين السحابي Dropbox",
+      "github_file": "categories/10-productivity/plugins/dropbox.md"
     },
     {
       "id": "gcalendar/gcalendar",
@@ -112,7 +156,11 @@
       "description": "Read, create, and manage Google Calendar events. Use when the user shares a calendar.google.com URL, asks what is on their schedule, wants an event found, created, updated, deleted, or moved, wants to RSVP, wants free/busy or scheduling conflicts checked before proposing a time, wants focus time or an out-of-office block created, wants an event quick-added from a phrase or imported from an ICS file, or wants to know where someone is working from and which timezone they are in. Don't use for Gmail, Chat, or Tasks.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء التقويم والفعاليات عبر gcalendar (gcalendar).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء التقويم والفعاليات",
+      "plugin_ar": "إدارة المواعيد والاجتماعات في تقويم Google Calendar",
+      "github_file": "categories/10-productivity/plugins/gcalendar.md"
     },
     {
       "id": "gdocs/gdocs",
@@ -121,7 +169,11 @@
       "description": "Read, create, edit, and manage Google Docs. Use when the user shares a docs.google.com URL, asks to summarize or extract content from a doc, wants a doc drafted, edited, formatted, or commented on, wants tables, images, or smart chips inserted, wants markdown imported or synchronized with a doc, or wants a doc exported. Requires a known document ID — to find documents, use the gdrive skill from the Google Drive plugin; if it isn't installed, ask the user for the doc link. Don't use for Google Sheets, Slides, or Drive file management.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء المستندات والتوثيق عبر gdocs (gdocs).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء المستندات والتوثيق",
+      "plugin_ar": "إنشاء وتحرير مستندات Google Docs",
+      "github_file": "categories/10-productivity/plugins/gdocs.md"
     },
     {
       "id": "gdrive/gdrive",
@@ -130,7 +182,11 @@
       "description": "Browse, search, and manage Google Drive files and folders. Use when the user shares a drive.google.com URL, asks what is in a folder, wants a file found, downloaded, uploaded, updated in place, moved, copied, or renamed, wants a Google file exported to PDF, Markdown, or CSV, wants comments read or added, or wants sharing and permissions checked or changed. Don't use for editing the contents of a Doc, Sheet, or Slides deck.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "بحث واستخراج «gdrive» ضمن البحث وإدارة الملفات والمجلدات في Google Drive.",
+      "use_case_ar": "عند العمل على gdrive في gdrive",
+      "plugin_ar": "البحث وإدارة الملفات والمجلدات في Google Drive",
+      "github_file": "categories/10-productivity/plugins/gdrive.md"
     },
     {
       "id": "gmail/gmail",
@@ -139,7 +195,11 @@
       "description": "Read, search, send, and manage Gmail messages, drafts, labels, and emoji reactions using a Go CLI. Use when reading emails, searching inbox, sending messages, reacting to messages with emoji, managing drafts, forwarding, checking vacation responder, managing labels, downloading attachments, or decoding `mail.google.com` Web UI URLs. Don't use for Google Chat messages or Calendar invites.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "بحث واستخراج الرسائل والاتصالات عبر gmail (gmail).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج الرسائل والاتصالات",
+      "plugin_ar": "قراءة وإدارة وإرسال رسائل البريد Gmail",
+      "github_file": "categories/10-productivity/plugins/gmail.md"
     },
     {
       "id": "gsheets/gsheets",
@@ -148,7 +208,11 @@
       "description": "Read, write, format, and manage Google Sheets. Use when the user shares a sheets.google.com or docs.google.com/spreadsheets URL, asks to read or summarize spreadsheet data, wants cells written, formatted, sorted, merged, or validated, wants rows/columns inserted or deleted, wants charts, pivot tables, or tables added, wants CSV imported, or wants a spreadsheet created, copied, shared, or exported. Don't use for Google Docs, Slides, or Drive file management.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "تحليل ومراقبة جداول البيانات عبر gsheets (gsheets).",
+      "use_case_ar": "عند الحاجة إلى تحليل ومراقبة جداول البيانات",
+      "plugin_ar": "قراءة وتحليل وتحديث جداول Google Sheets",
+      "github_file": "categories/10-productivity/plugins/gsheets.md"
     },
     {
       "id": "gslides/gslides",
@@ -157,7 +221,11 @@
       "description": "Read, create, and edit Google Slides presentations. Use when creating presentations, when the user shares a slides.google.com URL, asks to summarize or extract content from a deck, wants slides drafted or updated, or wants a presentation exported. Don't use for Google Docs, Sheets, or Drive file management.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء العروض التقديمية عبر gslides (gslides).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء العروض التقديمية",
+      "plugin_ar": "إنشاء وتعديل العروض التقديمية Google Slides",
+      "github_file": "categories/10-productivity/plugins/gslides.md"
     },
     {
       "id": "notion/notion-build-my-engineering-wiki",
@@ -166,7 +234,11 @@
       "description": "Build a personalized Notion engineering home from technical docs, project context, and chat or connected sources. Use to get started with an engineering wiki and a clear view of current work.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء المستندات والتوثيق عبر notion (build my engineering wiki).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء المستندات والتوثيق",
+      "plugin_ar": "إدارة الصفحات وقواعد البيانات والمعرفة في Notion",
+      "github_file": "categories/10-productivity/plugins/notion.md"
     },
     {
       "id": "notion/notion-create-my-team-handbook",
@@ -175,7 +247,11 @@
       "description": "Create a team handbook in Notion from scattered processes, team documents, requests, and chat context. Make procedures easy to find, show who maintains them, and track related requests.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء مجموعات وطلبات الـ API عبر notion (create my team handbook).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء مجموعات وطلبات الـ API",
+      "plugin_ar": "إدارة الصفحات وقواعد البيانات والمعرفة في Notion",
+      "github_file": "categories/10-productivity/plugins/notion.md"
     },
     {
       "id": "notion/notion-database-designer",
@@ -184,7 +260,11 @@
       "description": "Turns scattered notes and recurring work into useful Notion trackers for requests, content plans, or team work. Use to set up or improve a tracker, choosing its fields and views from the user's needs; ordinary record updates belong to the task's workflow.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إعداد وتخصيص قواعد البيانات عبر notion (database designer).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص قواعد البيانات",
+      "plugin_ar": "إدارة الصفحات وقواعد البيانات والمعرفة في Notion",
+      "github_file": "categories/10-productivity/plugins/notion.md"
     },
     {
       "id": "notion/notion-knowledge-capture",
@@ -193,7 +273,11 @@
       "description": "Captures conversations and supplied notes as Notion wiki pages, how-to guides, FAQs, decision records, or retrospectives. Use when saving or updating durable knowledge from existing context; use research-documentation when new source discovery and synthesis is the main task.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "بحث واستخراج «knowledge capture» ضمن إدارة الصفحات وقواعد البيانات والمعرفة في Notion.",
+      "use_case_ar": "عند العمل على knowledge capture في notion",
+      "plugin_ar": "إدارة الصفحات وقواعد البيانات والمعرفة في Notion",
+      "github_file": "categories/10-productivity/plugins/notion.md"
     },
     {
       "id": "notion/notion-meeting-prep",
@@ -202,7 +286,11 @@
       "description": "Prepares meeting agendas, internal pre-reads, and decision briefs using Notion context and relevant research. Use for preparing the next or upcoming meeting, meeting preparation, recurring meeting context, or updating meeting outcomes; use knowledge-capture for a standalone record of an existing discussion.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "بحث واستخراج محاضر الاجتماعات عبر notion (meeting prep).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج محاضر الاجتماعات",
+      "plugin_ar": "إدارة الصفحات وقواعد البيانات والمعرفة في Notion",
+      "github_file": "categories/10-productivity/plugins/notion.md"
     },
     {
       "id": "notion/notion-organize-my-semester",
@@ -211,7 +299,11 @@
       "description": "Organize a semester in Notion from course notes, syllabi, assignments, and chat context. Use when getting organized for a course or semester to keep notes clear and upcoming work easy to find.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إدارة وتنظيم «organize my semester» ضمن إدارة الصفحات وقواعد البيانات والمعرفة في Notion.",
+      "use_case_ar": "عند العمل على organize my semester في notion",
+      "plugin_ar": "إدارة الصفحات وقواعد البيانات والمعرفة في Notion",
+      "github_file": "categories/10-productivity/plugins/notion.md"
     },
     {
       "id": "notion/notion-plan-marketing-campaigns",
@@ -220,7 +312,11 @@
       "description": "Organize campaign briefs, content ideas, and production work in Notion. Use when planning a marketing campaign, building a content calendar, or tracking content production.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إرشاد ومراجعة «plan marketing campaigns» ضمن إدارة الصفحات وقواعد البيانات والمعرفة في Notion.",
+      "use_case_ar": "عند العمل على plan marketing campaigns في notion",
+      "plugin_ar": "إدارة الصفحات وقواعد البيانات والمعرفة في Notion",
+      "github_file": "categories/10-productivity/plugins/notion.md"
     },
     {
       "id": "notion/notion-research-documentation",
@@ -229,7 +325,11 @@
       "description": "Researches questions across Notion sources and synthesizes cited briefs, comparisons, or reports. Use when answering requires discovering and reconciling workspace information, optionally with external research, and returning or saving the findings.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "بحث واستخراج المستندات والتوثيق عبر notion (research documentation).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج المستندات والتوثيق",
+      "plugin_ar": "إدارة الصفحات وقواعد البيانات والمعرفة في Notion",
+      "github_file": "categories/10-productivity/plugins/notion.md"
     },
     {
       "id": "notion/notion-set-up-my-project",
@@ -238,7 +338,11 @@
       "description": "Create a useful initial Notion project home with tasks, docs, and meeting notes, then work with the user to confirm the team and choose a Projects database. Use when starting or organizing a project in Notion; routine task edits, status reports, and implementing a technical spec are separate workflows.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إعداد وتخصيص المهام وقوائم العمل عبر notion (set up my project).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص المهام وقوائم العمل",
+      "plugin_ar": "إدارة الصفحات وقواعد البيانات والمعرفة في Notion",
+      "github_file": "categories/10-productivity/plugins/notion.md"
     },
     {
       "id": "notion/notion-setup",
@@ -247,7 +351,11 @@
       "description": "Set up Notion so your agents can remember your preferences, find your work, and pick up where you left off.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إعداد وتخصيص وكلاء الذكاء الاصطناعي عبر notion (setup).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "إدارة الصفحات وقواعد البيانات والمعرفة في Notion",
+      "github_file": "categories/10-productivity/plugins/notion.md"
     },
     {
       "id": "notion/notion-spec-to-implementation",
@@ -256,7 +364,11 @@
       "description": "Converts Notion product or technical specs into implementation plans, linked tasks, and evidence-based progress updates. Use for planning or implementing a spec, creating tasks from requirements, or reconciling implementation with spec changes.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "تشغيل وإدارة المهام وقوائم العمل عبر notion (spec to implementation).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة المهام وقوائم العمل",
+      "plugin_ar": "إدارة الصفحات وقواعد البيانات والمعرفة في Notion",
+      "github_file": "categories/10-productivity/plugins/notion.md"
     },
     {
       "id": "notion/notion-weekly-project-digest",
@@ -265,7 +377,11 @@
       "description": "Produces evidence-based weekly project or team updates by comparing reporting periods, tasks, decisions, and blockers in Notion. Use for recurring status digests; use spec-to-implementation for requirement-level implementation tracking.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "تشغيل وإدارة المهام وقوائم العمل عبر notion (weekly project digest).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة المهام وقوائم العمل",
+      "plugin_ar": "إدارة الصفحات وقواعد البيانات والمعرفة في Notion",
+      "github_file": "categories/10-productivity/plugins/notion.md"
     },
     {
       "id": "obsidian/defuddle",
@@ -274,7 +390,11 @@
       "description": "Extract clean Markdown from HTML pages with Defuddle CLI.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "بحث واستخراج أوامر سطر الأوامر CLI عبر obsidian (defuddle).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج أوامر سطر الأوامر CLI",
+      "plugin_ar": "إدارة الملاحظات والروابط المعرفية في Obsidian",
+      "github_file": "categories/10-productivity/plugins/obsidian.md"
     },
     {
       "id": "obsidian/json-canvas",
@@ -283,7 +403,11 @@
       "description": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsidian.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء «json canvas» ضمن إدارة الملاحظات والروابط المعرفية في Obsidian.",
+      "use_case_ar": "عند العمل على json canvas في obsidian",
+      "plugin_ar": "إدارة الملاحظات والروابط المعرفية في Obsidian",
+      "github_file": "categories/10-productivity/plugins/obsidian.md"
     },
     {
       "id": "obsidian/knap",
@@ -292,7 +416,11 @@
       "description": "Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-generate Markdown files, or format Defuddle output into a note.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء أوامر سطر الأوامر CLI عبر obsidian (knap).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء أوامر سطر الأوامر CLI",
+      "plugin_ar": "إدارة الملاحظات والروابط المعرفية في Obsidian",
+      "github_file": "categories/10-productivity/plugins/obsidian.md"
     },
     {
       "id": "obsidian/obsidian-bases",
@@ -301,7 +429,11 @@
       "description": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card views, kanban boards, filters, or formulas in Obsidian.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء «bases» ضمن إدارة الملاحظات والروابط المعرفية في Obsidian.",
+      "use_case_ar": "عند العمل على bases في obsidian",
+      "plugin_ar": "إدارة الملاحظات والروابط المعرفية في Obsidian",
+      "github_file": "categories/10-productivity/plugins/obsidian.md"
     },
     {
       "id": "obsidian/obsidian-cli",
@@ -310,7 +442,11 @@
       "description": "Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme development with commands to reload plugins, run JavaScript, capture errors, take screenshots, and inspect the DOM. Use when the user asks to interact with their Obsidian vault, manage notes, search vault content, perform vault operations from the command line, or develop and debug Obsidian plugins and themes.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "فحص وتدقيق أوامر سطر الأوامر CLI عبر obsidian (cli).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق أوامر سطر الأوامر CLI",
+      "plugin_ar": "إدارة الملاحظات والروابط المعرفية في Obsidian",
+      "github_file": "categories/10-productivity/plugins/obsidian.md"
     },
     {
       "id": "obsidian/obsidian-headless",
@@ -319,7 +455,11 @@
       "description": "Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian Sync or Obsidian Publish on a server, in CI, or from a terminal, or change a vault's Sync or Publish settings.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "نشر وإطلاق «headless» ضمن إدارة الملاحظات والروابط المعرفية في Obsidian.",
+      "use_case_ar": "عند العمل على headless في obsidian",
+      "plugin_ar": "إدارة الملاحظات والروابط المعرفية في Obsidian",
+      "github_file": "categories/10-productivity/plugins/obsidian.md"
     },
     {
       "id": "obsidian/obsidian-markdown",
@@ -328,7 +468,11 @@
       "description": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء «markdown» ضمن إدارة الملاحظات والروابط المعرفية في Obsidian.",
+      "use_case_ar": "عند العمل على markdown في obsidian",
+      "plugin_ar": "إدارة الملاحظات والروابط المعرفية في Obsidian",
+      "github_file": "categories/10-productivity/plugins/obsidian.md"
     },
     {
       "id": "pandadoc/pandadoc-approval-send",
@@ -337,7 +481,11 @@
       "description": "Create a document from a template and route it through its internal approval chain — read the approval steps, send through the chain where the API allows it, and hand off to PandaDoc where it does not. Use when a document needs internal sign-off before it reaches the counterparty.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء التنقل وتوجيه المسارات عبر pandadoc (approval send).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء التنقل وتوجيه المسارات",
+      "plugin_ar": "إنشاء وإرسال العروض والعقود عبر PandaDoc",
+      "github_file": "categories/10-productivity/plugins/pandadoc.md"
     },
     {
       "id": "pandadoc/pandadoc-contract-register",
@@ -346,7 +494,11 @@
       "description": "Build a register of signed contracts with their key terms — counterparty, dates, value and negotiated provisions — from PandaDoc's extracted metadata, labelled with how confident each value is. Use when someone wants a contract register, key terms pulled out, or all agreements for a customer.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء العقود والتوقيع الإلكتروني عبر pandadoc (contract register).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء العقود والتوقيع الإلكتروني",
+      "plugin_ar": "إنشاء وإرسال العروض والعقود عبر PandaDoc",
+      "github_file": "categories/10-productivity/plugins/pandadoc.md"
     },
     {
       "id": "pandadoc/pandadoc-docs",
@@ -355,7 +507,11 @@
       "description": "Answer PandaDoc product and developer questions from the current Help Center and developer documentation. Use when someone asks how a PandaDoc feature works, how to configure it, or how the API, SDK, webhooks, integrations, or MCP server behave.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إعداد وتخصيص المستندات والتوثيق عبر pandadoc (docs).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص المستندات والتوثيق",
+      "plugin_ar": "إنشاء وإرسال العروض والعقود عبر PandaDoc",
+      "github_file": "categories/10-productivity/plugins/pandadoc.md"
     },
     {
       "id": "pandadoc/pandadoc-engagement-tracker",
@@ -364,7 +520,11 @@
       "description": "Track per-recipient signing progress across documents that are out — who has signed, who has not, in what order, and which documents have stalled. Use when someone asks who is holding up a deal or what the state of play is across sent documents.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "تحليل ومراقبة العقود والتوقيع الإلكتروني عبر pandadoc (engagement tracker).",
+      "use_case_ar": "عند الحاجة إلى تحليل ومراقبة العقود والتوقيع الإلكتروني",
+      "plugin_ar": "إنشاء وإرسال العروض والعقود عبر PandaDoc",
+      "github_file": "categories/10-productivity/plugins/pandadoc.md"
     },
     {
       "id": "pandadoc/pandadoc-followup-list",
@@ -373,7 +533,11 @@
       "description": "Sweep documents that are still out for signature, rank them by how long they have been waiting and what they are worth, and draft a follow-up message for each. Use when someone asks what needs chasing, which documents are stuck, or wants nudges drafted.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء العقود والتوقيع الإلكتروني عبر pandadoc (followup list).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء العقود والتوقيع الإلكتروني",
+      "plugin_ar": "إنشاء وإرسال العروض والعقود عبر PandaDoc",
+      "github_file": "categories/10-productivity/plugins/pandadoc.md"
     },
     {
       "id": "pandadoc/pandadoc-invoice-handoff",
@@ -382,7 +546,11 @@
       "description": "Turn a signed quote or proposal into an invoice — find quotes that completed and have not been invoiced yet, reuse their pricing, create the invoice from a template, and send it on confirmation. Use when someone asks to invoice a closed deal or wants signed quotes swept for invoicing.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء الفواتير عبر pandadoc (invoice handoff).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الفواتير",
+      "plugin_ar": "إنشاء وإرسال العروض والعقود عبر PandaDoc",
+      "github_file": "categories/10-productivity/plugins/pandadoc.md"
     },
     {
       "id": "pandadoc/pandadoc-nda-fast-send",
@@ -391,7 +559,11 @@
       "description": "Send a standard NDA to a counterparty in one motion — find the right NDA template, prefill the counterparty, make sure every signature is assigned, confirm, then send. Use when someone wants an NDA, mutual NDA or confidentiality agreement issued.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "بحث واستخراج العقود والتوقيع الإلكتروني عبر pandadoc (nda fast send).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج العقود والتوقيع الإلكتروني",
+      "plugin_ar": "إنشاء وإرسال العروض والعقود عبر PandaDoc",
+      "github_file": "categories/10-productivity/plugins/pandadoc.md"
     },
     {
       "id": "pandadoc/pandadoc-onboarding-agreement",
@@ -400,7 +572,11 @@
       "description": "Generate an onboarding or employment document from a template with the new joiner's details prefilled, make sure every field is assigned to them, then send for signature. Use when someone is onboarding a hire and needs paperwork issued.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء العقود والتوقيع الإلكتروني عبر pandadoc (onboarding agreement).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء العقود والتوقيع الإلكتروني",
+      "plugin_ar": "إنشاء وإرسال العروض والعقود عبر PandaDoc",
+      "github_file": "categories/10-productivity/plugins/pandadoc.md"
     },
     {
       "id": "pandadoc/pandadoc-quote-builder",
@@ -409,7 +585,11 @@
       "description": "Build a priced PandaDoc quote or proposal from a template — fill the Quote block (or a classic pricing table) and variables, verify the totals and discount actually landed as asked, confirm, then send for signature. Use when someone wants a quote, proposal or priced offer created for a client.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "فحص وتدقيق المتغيرات وإعدادات البيئة عبر pandadoc (quote builder).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق المتغيرات وإعدادات البيئة",
+      "plugin_ar": "إنشاء وإرسال العروض والعقود عبر PandaDoc",
+      "github_file": "categories/10-productivity/plugins/pandadoc.md"
     },
     {
       "id": "pandadoc/pandadoc-renewal-radar",
@@ -418,7 +598,11 @@
       "description": "Digest of signed contracts approaching renewal or expiry, with counterparty, value and days remaining. Reads the extracted renewal fields (renewal action deadline, term lengths, renewal type, opt-out period) rather than guessing a term from the document body, and distinguishes a contract's own end date from the signing-link expiry, which are not the same thing. Use when someone asks what is coming up for renewal.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "تشغيل وإدارة العقود والتوقيع الإلكتروني عبر pandadoc (renewal radar).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة العقود والتوقيع الإلكتروني",
+      "plugin_ar": "إنشاء وإرسال العروض والعقود عبر PandaDoc",
+      "github_file": "categories/10-productivity/plugins/pandadoc.md"
     },
     {
       "id": "pandadoc/pandadoc-signing-velocity",
@@ -427,7 +611,11 @@
       "description": "Build a signing pipeline report — status counts, average time to sign, value in flight, and documents that are stuck. Computed client-side with the sample size and method stated. Use when someone wants a weekly signing report or pipeline overview.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "إنشاء وبناء العقود والتوقيع الإلكتروني عبر pandadoc (signing velocity).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء العقود والتوقيع الإلكتروني",
+      "plugin_ar": "إنشاء وإرسال العروض والعقود عبر PandaDoc",
+      "github_file": "categories/10-productivity/plugins/pandadoc.md"
     },
     {
       "id": "pandadoc/pandadoc-transcript-proposal",
@@ -436,7 +624,11 @@
       "description": "Turn pasted meeting notes or a call transcript into a draft PandaDoc proposal — extract the deal context, pick a workspace template, prefill its fields and pricing (Quote block or classic pricing table), verify what actually landed, and hand back the draft with a list of anything missing or uncertain. Never sends. Use when someone wants a proposal built from call notes or a transcript.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "فحص وتدقيق الصوتيات والمكالمات عبر pandadoc (transcript proposal).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الصوتيات والمكالمات",
+      "plugin_ar": "إنشاء وإرسال العروض والعقود عبر PandaDoc",
+      "github_file": "categories/10-productivity/plugins/pandadoc.md"
     },
     {
       "id": "scriptivox/interview-analysis",
@@ -445,7 +637,11 @@
       "description": "Analyse recorded interviews (user research, hiring, journalism, customer calls) with Scriptivox — themes, quotes with timestamps, and how each answer compares across interviews. Use when someone shares one or more interview recordings or transcripts and asks what people said, what patterns came up, or for quotes to use.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "بحث واستخراج تحليل المقابلات عبر scriptivox (interview analysis).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج تحليل المقابلات",
+      "plugin_ar": "تفريغ وتحليل الصوتيات والاجتماعات والمحاضرات Scriptivox",
+      "github_file": "categories/10-productivity/plugins/scriptivox.md"
     },
     {
       "id": "scriptivox/lecture-notes",
@@ -454,7 +650,11 @@
       "description": "Turn a recorded lecture, class, webinar or talk into study notes with Scriptivox — an outline, key terms with definitions, worked examples, and review questions, each tied to timestamps. Use when someone shares a lecture or talk recording or link and wants notes, a summary to study from, or questions to test themselves.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "اختبار ومحاكاة ملخصات المحاضرات عبر scriptivox (lecture notes).",
+      "use_case_ar": "عند الحاجة إلى اختبار ومحاكاة ملخصات المحاضرات",
+      "plugin_ar": "تفريغ وتحليل الصوتيات والاجتماعات والمحاضرات Scriptivox",
+      "github_file": "categories/10-productivity/plugins/scriptivox.md"
     },
     {
       "id": "scriptivox/meeting-minutes",
@@ -463,7 +663,11 @@
       "description": "Turn a recorded meeting into minutes — summary, decisions, and action items with owners and due dates — using Scriptivox to transcribe it. Use when someone shares a meeting recording or link, asks for minutes or action items from a call, or wants to send a bot to record an upcoming call.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "تحويل ومعالجة محاضر الاجتماعات عبر scriptivox (meeting minutes).",
+      "use_case_ar": "عند الحاجة إلى تحويل ومعالجة محاضر الاجتماعات",
+      "plugin_ar": "تفريغ وتحليل الصوتيات والاجتماعات والمحاضرات Scriptivox",
+      "github_file": "categories/10-productivity/plugins/scriptivox.md"
     },
     {
       "id": "scriptivox/podcast-show-notes",
@@ -472,7 +676,11 @@
       "description": "Write podcast or video show notes — title ideas, a summary, chapters with timestamps, key quotes and links mentioned — from an episode transcribed with Scriptivox. Use when someone shares an episode link or file and asks for show notes, chapters, a description, or quotes.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "تشغيل وإدارة الفيديو عبر scriptivox (podcast show notes).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الفيديو",
+      "plugin_ar": "تفريغ وتحليل الصوتيات والاجتماعات والمحاضرات Scriptivox",
+      "github_file": "categories/10-productivity/plugins/scriptivox.md"
     },
     {
       "id": "scriptivox/subtitles",
@@ -481,7 +689,11 @@
       "description": "Make SRT or WebVTT subtitles for a video with Scriptivox, check and fix their timing in the subtitle editor, and translate them into another language with the same timings. Use when someone wants captions or subtitles for a video, or a subtitle file translated.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "فحص وتدقيق الفيديو عبر scriptivox (subtitles).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الفيديو",
+      "plugin_ar": "تفريغ وتحليل الصوتيات والاجتماعات والمحاضرات Scriptivox",
+      "github_file": "categories/10-productivity/plugins/scriptivox.md"
     },
     {
       "id": "scriptivox/translated-captions",
@@ -490,7 +702,11 @@
       "description": "Make subtitles in another language for a video with Scriptivox — transcribe it in its own language, then translate the captions while keeping every timestamp. Use when someone wants subtitles, captions or an SRT/VTT file in a language other than the one spoken in the video.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "تحويل ومعالجة الفيديو عبر scriptivox (translated captions).",
+      "use_case_ar": "عند الحاجة إلى تحويل ومعالجة الفيديو",
+      "plugin_ar": "تفريغ وتحليل الصوتيات والاجتماعات والمحاضرات Scriptivox",
+      "github_file": "categories/10-productivity/plugins/scriptivox.md"
     },
     {
       "id": "scriptivox/upload-from-computer",
@@ -499,7 +715,11 @@
       "description": "Send an audio or video file from this computer to Scriptivox and start its transcription, in an app that can run terminal commands (Claude Code, Codex, Cursor). Use when someone gives the path of a recording on their computer. In Claude chat, Cowork and ChatGPT, use the upload box (upload_file) instead.",
       "source": "plugin",
       "status": "catalog",
-      "category": "productivity"
+      "category": "productivity",
+      "summary_ar": "تشغيل وإدارة الصوتيات والمكالمات عبر scriptivox (upload from computer).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الصوتيات والمكالمات",
+      "plugin_ar": "تفريغ وتحليل الصوتيات والاجتماعات والمحاضرات Scriptivox",
+      "github_file": "categories/10-productivity/plugins/scriptivox.md"
     }
   ]
 }

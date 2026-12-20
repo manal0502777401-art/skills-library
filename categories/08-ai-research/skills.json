@@ -17,7 +17,15 @@
       "mumo",
       "tavily",
       "whywontai"
-    ]
+    ],
+    "folder": "categories/08-ai-research",
+    "guide_ar": "تطوير تطبيقات الذكاء الاصطناعي بواجهة Gemini API، البحث المعمّق واستخلاص البيانات من الويب، مقارنة آراء عدة نماذج، وفحص ظهور المواقع في محركات الذكاء الاصطناعي.",
+    "when_to_use_ar": [
+      "عند بناء ميزات ذكاء اصطناعي وتوليد نصوص/صور/فيديو باستخدام Gemini API.",
+      "عند إجراء أبحاث ويب موثّقة واستخراج جداول ومعلومات من صفحات متعددة (Tavily / Firecrawl / Keenable).",
+      "عند تحليل القرارات المعقدة عبر عدة نماذج (Mumo) أو فحص جاهزية موقعك لمحركات AI (WhyWontAI)."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/08-ai-research"
   },
   "skills": [
     {
@@ -27,7 +35,11 @@
       "description": "Use the browse CLI for Browserbase browser automation, Browserbase cloud APIs, Browserbase Functions, templates, web fetch/search, diagnostics, and Browse.sh skill discovery/installation. Use when the user asks to navigate pages, inspect browser state, run local or remote browser sessions, manage Browserbase resources, call Browserbase Functions, browse or scaffold Browserbase templates, fetch or search web content, diagnose browse setup, find or install a skill for a website task, discover site-specific Browse.sh skills, or install/refresh this browse skill.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "فحص وتدقيق واجهات البرمجة API عبر browse (browse).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق واجهات البرمجة API",
+      "plugin_ar": "تصفح واستخلاص بيانات صفحات الويب",
+      "github_file": "categories/08-ai-research/plugins/browse.md"
     },
     {
       "id": "firecrawl/firecrawl",
@@ -36,7 +48,11 @@
       "description": "Use when a request needs external sources, current facts, listings, a supplied URL, papers, or library and API documentation. When using Firecrawl for the request, use firecrawl_search to find sources and firecrawl_scrape to read a supplied or discovered URL. Firecrawl also retrieves documents, collects structured data, and tracks website changes. Respect explicit source and tool preferences.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "بحث واستخراج مجموعات وطلبات الـ API عبر firecrawl (firecrawl).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج مجموعات وطلبات الـ API",
+      "plugin_ar": "زحف واستخراج محتوى صفحات الويب النظيف Firecrawl",
+      "github_file": "categories/08-ai-research/plugins/firecrawl.md"
     },
     {
       "id": "firecrawl/firecrawl-deep-research",
@@ -45,7 +61,11 @@
       "description": "Research complex questions and synthesize relevant evidence into a clear, cited answer. Useful for competitive and market analysis, company research, prospect discovery, enrichment, historical comparisons, and evaluating conflicting claims. Adapt the depth and format to the question; use when a focused search or single-page read is insufficient.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "بحث واستخراج «deep research» ضمن زحف واستخراج محتوى صفحات الويب النظيف Firecrawl.",
+      "use_case_ar": "عند العمل على deep research في firecrawl",
+      "plugin_ar": "زحف واستخراج محتوى صفحات الويب النظيف Firecrawl",
+      "github_file": "categories/08-ai-research/plugins/firecrawl.md"
     },
     {
       "id": "gemini-api/gemini-api-cli",
@@ -54,7 +74,11 @@
       "description": "Call the Gemini API from the shell with gemini-api. Use for media generation (images, TTS, music, video), file and YouTube analysis, audio/video transcription, Deep Research, and sandboxed agents.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "بحث واستخراج واجهات البرمجة API وأوامر سطر الأوامر CLI عبر gemini-api (cli).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج واجهات البرمجة API وأوامر سطر الأوامر CLI",
+      "plugin_ar": "تطوير تطبيقات الذكاء الاصطناعي عبر Gemini API",
+      "github_file": "categories/08-ai-research/plugins/gemini-api.md"
     },
     {
       "id": "gemini-api/gemini-api-dev",
@@ -63,7 +87,11 @@
       "description": "Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, interactive world simulation (Genie 4), audio transcription (speech-to-text), speech generation (TTS), voice design, voice replication, voice remixing, music generation and editing, streaming responses, background research tasks, function calling, structured output, calibrated decisions (yes/no, choice, rubric scoring), or migrating from the old generateContent API. Covers SDK usage and best practices for Gemini models and agents in Python and TypeScript.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "إنشاء وبناء واجهات البرمجة API عبر gemini-api (dev).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء واجهات البرمجة API",
+      "plugin_ar": "تطوير تطبيقات الذكاء الاصطناعي عبر Gemini API",
+      "github_file": "categories/08-ai-research/plugins/gemini-api.md"
     },
     {
       "id": "gemini-api/gemini-live-api-dev",
@@ -72,7 +100,11 @@
       "description": "Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1/3.5/3.8) to Gemini 4 Live, Gemini 4 Live Translate, and Gemini Transcribe Live 1. Covers WebSocket-based audio/video/text streaming, Proactive Video, mid-session context updates, 2,000+ preset voices, voice activity detection (VAD), background reasoning, asynchronous function calling, session management, ephemeral tokens, live transcription, and live translation. SDKs covered - google-genai (Python), @google/genai (JavaScript/TypeScript).",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "تحويل ومعالجة واجهات البرمجة API عبر gemini-api (live api dev).",
+      "use_case_ar": "عند الحاجة إلى تحويل ومعالجة واجهات البرمجة API",
+      "plugin_ar": "تطوير تطبيقات الذكاء الاصطناعي عبر Gemini API",
+      "github_file": "categories/08-ai-research/plugins/gemini-api.md"
     },
     {
       "id": "gemini-api/gemini-omni-flash-api",
@@ -81,7 +113,11 @@
       "description": "Use this skill for generative video editing, text-to-video, image- and video-referenced video generation, first-frame-to-video, first-and-last-frame transitions, and video extensions using Gemini Omni 1.2 Flash (gemini-omni-1.2-flash) via the official google-genai SDK. Includes workflows for pre-processing/optimizing high-resolution or long source videos with ffmpeg, stripping audio for full sound regeneration, and handling turn-by-turn video editing and parallel execution.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر gemini-api (omni flash api).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "تطوير تطبيقات الذكاء الاصطناعي عبر Gemini API",
+      "github_file": "categories/08-ai-research/plugins/gemini-api.md"
     },
     {
       "id": "gemini-api/genie-4-live-world",
@@ -90,7 +126,11 @@
       "description": "Use this skill when building real-time interactive world generation and simulation apps with Genie 4 (models/genie-4) over the Live Interactions API (interactions.connect via WebRTC or WebSocket), or migrating early-access raw WebRTC/WebSocket world-model prototypes to the google-genai and @google/genai SDKs. Covers ephemeral auth tokens (interactions.auth_tokens / interactions.authTokens), world_setup initialization from text and/or reference images, keyboard and action controls (user_action), mid-session prompt steering, continuous 16:9 24 fps video + 48 kHz stereo audio streaming, and session lifecycle (complete vs detach). Don't use for clip-based video generation (use gemini-omni-flash-api) or conversational voice Live API (use gemini-live-api-dev).",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "أتمتة وربط المحاكاة والنمذجة عبر gemini-api (genie 4 live world).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط المحاكاة والنمذجة",
+      "plugin_ar": "تطوير تطبيقات الذكاء الاصطناعي عبر Gemini API",
+      "github_file": "categories/08-ai-research/plugins/gemini-api.md"
     },
     {
       "id": "keenable/keenable-web",
@@ -99,7 +139,11 @@
       "description": "Search and read the web with Keenable. Use when a task needs current information, sources for a claim, documentation, release notes, news, prices, or the content of a known URL.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "نشر وإطلاق «web» ضمن البحث والقراءة الموثّقة عبر الويب Keenable.",
+      "use_case_ar": "عند العمل على web في keenable",
+      "plugin_ar": "البحث والقراءة الموثّقة عبر الويب Keenable",
+      "github_file": "categories/08-ai-research/plugins/keenable.md"
     },
     {
       "id": "keenable-select/keenable-select",
@@ -108,7 +152,11 @@
       "description": "Answer a question across many web pages at once with Keenable SELECT and return a table. Use for lists, comparisons, counts and structured fields (prices, versions, dates, names) that would otherwise take dozens of searches and page reads.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "تشغيل وإدارة قواعد البيانات عبر keenable-select (select).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة قواعد البيانات",
+      "plugin_ar": "استخراج المقارنات والجداول من عدة صفحات Keenable SELECT",
+      "github_file": "categories/08-ai-research/plugins/keenable-select.md"
     },
     {
       "id": "mumo/mumo",
@@ -117,7 +165,11 @@
       "description": "For contested decisions or questions with multiple defensible framings, connects to AI models from different labs (Claude, GPT, Gemini, Grok, Kimi, and more) via mumo's MCP server. Runs a multi-model deliberation, where the models answer the prompt and then react to each other's answers, or asks a single model for a second opinion. Use for architecture/product decisions, design and plan review before implementation, pre-launch pressure tests, or when the user explicitly requests a panel, a second opinion from another model, or another lab's model. Especially valuable before implementing changes touching auth, security, tokens, payments, data exposure, or migrations. Also fits when the user says they are going in circles, wants fresh eyes on something, or asks what they are missing or what to cut. Connects via mumo OAuth sign-in in Google Antigravity.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "نشر وإطلاق الذكاء الاصطناعي والنماذج اللغوية عبر mumo (mumo).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "استشارة ومقارنة آراء عدة نماذج ذكاء اصطناعي Mumo",
+      "github_file": "categories/08-ai-research/plugins/mumo.md"
     },
     {
       "id": "tavily/tavily-entity",
@@ -126,7 +178,11 @@
       "description": "Fill in a company, person, or organization for a CRM from the web, using Tavily, including a CSV of rows the user already has. Identifies the right entity when others share the name, then fills the fields from authoritative sources. Use when the user wants to enrich an account, a spreadsheet, or a pasted list of known names, or says \"enrich\", \"CRM\", or \"who is\". For discovering matches use tavily-list. For a deep comprehensive report use tavily-research.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "بحث واستخراج «entity» ضمن البحث الذكي المعمّق عبر الويب للوكلاء Tavily.",
+      "use_case_ar": "عند العمل على entity في tavily",
+      "plugin_ar": "البحث الذكي المعمّق عبر الويب للوكلاء Tavily",
+      "github_file": "categories/08-ai-research/plugins/tavily.md"
     },
     {
       "id": "tavily/tavily-list",
@@ -135,7 +191,11 @@
       "description": "Build a deduplicated table of matches for a set, using Tavily. The table is what search returned, not every match that exists. Use when the user wants a list, all of something, or a table with duplicates removed. Confirm the columns and a cap before searching. For one CRM record, or a CSV of rows they already have, use tavily-entity. For a deep comprehensive report use tavily-research.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "إنشاء وبناء قواعد البيانات عبر tavily (list).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء قواعد البيانات",
+      "plugin_ar": "البحث الذكي المعمّق عبر الويب للوكلاء Tavily",
+      "github_file": "categories/08-ai-research/plugins/tavily.md"
     },
     {
       "id": "tavily/tavily-monitor",
@@ -144,7 +204,11 @@
       "description": "Build a Tavily search or extraction that runs on a cadence, with a saved baseline. Search monitors set max_age_hours to the interval so a cached copy from before it is not returned. Use when the user wants to monitor, track, watch, or be alerted when something changes, or asks for a recurring check of a query or a page. For a deep comprehensive report use tavily-research. For a one-time lookup use tavily-search. For a one-time table use tavily-list.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "تحليل ومراقبة التنبيهات والمراقبة عبر tavily (monitor).",
+      "use_case_ar": "عند الحاجة إلى تحليل ومراقبة التنبيهات والمراقبة",
+      "plugin_ar": "البحث الذكي المعمّق عبر الويب للوكلاء Tavily",
+      "github_file": "categories/08-ai-research/plugins/tavily.md"
     },
     {
       "id": "tavily/tavily-research",
@@ -153,7 +217,11 @@
       "description": "Research a topic in depth with Tavily. Use this skill when a question needs many sources gathered and weighed together: analysing a market, policy, technology or trend, comparing options across several criteria, reviewing the literature, or any request to research, investigate or analyze something in depth. A single fact or answer to find, even one with many clues, is a tavily-search task. For one CRM record use tavily-entity, for a table of matches use tavily-list, and for a recurring check use tavily-monitor.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "بحث واستخراج «research» ضمن البحث الذكي المعمّق عبر الويب للوكلاء Tavily.",
+      "use_case_ar": "عند العمل على research في tavily",
+      "plugin_ar": "البحث الذكي المعمّق عبر الويب للوكلاء Tavily",
+      "github_file": "categories/08-ai-research/plugins/tavily.md"
     },
     {
       "id": "tavily/tavily-sdk",
@@ -162,7 +230,11 @@
       "description": "Build production-ready Tavily integrations with best practices baked in. Reference documentation for developers using coding assistants to implement web search, content extraction, crawling, and research in agentic workflows, RAG systems, or autonomous agents.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "إنشاء وبناء حزمة التطوير SDK عبر tavily (sdk).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء حزمة التطوير SDK",
+      "plugin_ar": "البحث الذكي المعمّق عبر الويب للوكلاء Tavily",
+      "github_file": "categories/08-ai-research/plugins/tavily.md"
     },
     {
       "id": "tavily/tavily-search",
@@ -171,7 +243,11 @@
       "description": "Use this skill whenever a task needs the web: searching for information, checking current facts or news, finding sources, reading a URL, finding a page on a site, or collecting many pages from a site. Use it for anything past your training data or anything the user wants verified online.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "بحث واستخراج المهام وقوائم العمل عبر tavily (search).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج المهام وقوائم العمل",
+      "plugin_ar": "البحث الذكي المعمّق عبر الويب للوكلاء Tavily",
+      "github_file": "categories/08-ai-research/plugins/tavily.md"
     },
     {
       "id": "whywontai/agent-directory-listing",
@@ -180,7 +256,11 @@
       "description": "Check whether a product can be listed in AI agent directories (official MCP Registry, Claude Connectors Directory, ChatGPT apps, skills.sh, Manus) and give the next steps for each. Use when someone asks how to get their product, MCP server, connector, app or skill into Claude, ChatGPT or other agent directories.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "فحص وتدقيق وكلاء الذكاء الاصطناعي عبر whywontai (agent directory listing).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "فحص ظهور موقعك لمحركات البحث والذكاء الاصطناعي GEO/SEO",
+      "github_file": "categories/08-ai-research/plugins/whywontai.md"
     },
     {
       "id": "whywontai/ai-visibility-scan",
@@ -189,7 +269,11 @@
       "description": "Run a Why Won't AI scan of a website and report its SEO, AEO and GEO score and issues. Use when someone asks why AI assistants or search engines do not mention or show their product.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "فحص وتدقيق الذكاء الاصطناعي والنماذج اللغوية عبر whywontai (ai visibility scan).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "فحص ظهور موقعك لمحركات البحث والذكاء الاصطناعي GEO/SEO",
+      "github_file": "categories/08-ai-research/plugins/whywontai.md"
     },
     {
       "id": "whywontai/check-ai-crawler-access",
@@ -198,7 +282,11 @@
       "description": "Check which search and AI crawlers (GPTBot, ClaudeBot, PerplexityBot, CCBot, Google-Extended and more) a website's robots.txt allows. Use when someone asks why an AI assistant cannot see or cite a site.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "فحص وتدقيق الذكاء الاصطناعي والنماذج اللغوية وتحسين محركات البحث SEO/GEO عبر whywontai (check ai crawler access).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الذكاء الاصطناعي والنماذج اللغوية وتحسين محركات البحث SEO/GEO",
+      "plugin_ar": "فحص ظهور موقعك لمحركات البحث والذكاء الاصطناعي GEO/SEO",
+      "github_file": "categories/08-ai-research/plugins/whywontai.md"
     },
     {
       "id": "whywontai/whywontai",
@@ -207,7 +295,11 @@
       "description": "Check what GPTBot, ClaudeBot, PerplexityBot and other AI crawlers get from a website, and run a Why Won't AI scan for its SEO, AEO and GEO score and issues. Use when someone asks why ChatGPT, Claude, Perplexity or Google does not mention, cite or show their site or product.",
       "source": "plugin",
       "status": "catalog",
-      "category": "ai-research"
+      "category": "ai-research",
+      "summary_ar": "فحص وتدقيق الذكاء الاصطناعي والنماذج اللغوية عبر whywontai (whywontai).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "فحص ظهور موقعك لمحركات البحث والذكاء الاصطناعي GEO/SEO",
+      "github_file": "categories/08-ai-research/plugins/whywontai.md"
     }
   ]
 }

@@ -1,87 +1,91 @@
 # 🛡️ الأمن السيبراني والهوية والصلاحيات (Security, Identity & SOC)
 
-> المصادقة والهوية، فحص الثغرات، تحليل التهديدات، وعمليات مركز الأمن السيبراني.
+[🖥️ فتح هذا القسم في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#cat=security-iam) | [← الصفحة الرئيسية](../../README.md) | [🧩 دليل الإضافات](../../plugins/README.md)
 
-[← العودة إلى الصفحة الرئيسية](../../README.md) | [المهارات المفعّلة](../../00-active-skills/README.md) | [دليل الإضافات](../../plugins/README.md)
+## 💡 شرح القسم قبل الاستعمال
 
-## ملخص التصنيف
+حماية التطبيقات وإدارة الهوية وتسجيل الدخول (Auth0 / Clerk / PingOne)، فحص ثغرات المكتبات البرمجية، تحليل التهديدات، وعمليات مركز الأمن السيبراني (SOC).
 
-| المؤشر | القيمة |
-| :--- | :---: |
-| إجمالي المهارات | **42** |
-| عدد الإضافات | **6** |
-| المهارات المفعّلة الآن | **0** |
-| ملف البيانات | [`skills.json`](./skills.json) |
+**متى تستعين بهذا القسم؟**
+- عند إضافة تسجيل الدخول والصلاحيات والمصادقة المتعددة عبر Clerk أو Auth0 أو PingOne.
+- عند فحص الاعتماديات والثغرات الأمنية في الكود عبر Endor Labs أو تحليل الملفات بـ VirusTotal.
+- عند فرز وتحقيق التنبيهات الأمنية وضبط قواعد الاكتشاف في مركز العمليات الأمنية (SOC).
 
-## الإضافات داخل هذا التصنيف
+## 📊 ملخص القسم
 
-| الإضافة (Plugin) | عدد المهارات | الحالة | ملف المهارات |
-| :--- | :---: | :---: | :--- |
-| **`auth0`** | 1 | 📦 متاحة بالكتالوج | [plugins/auth0.md](./plugins/auth0.md) |
-| **`clerk`** | 21 | 📦 متاحة بالكتالوج | [plugins/clerk.md](./plugins/clerk.md) |
-| **`endor-labs-agent-kit`** | 12 | 📦 متاحة بالكتالوج | [plugins/endor-labs-agent-kit.md](./plugins/endor-labs-agent-kit.md) |
-| **`ping-identity-pingone`** | 4 | 📦 متاحة بالكتالوج | [plugins/ping-identity-pingone.md](./plugins/ping-identity-pingone.md) |
-| **`soc`** | 3 | 📦 متاحة بالكتالوج | [plugins/soc.md](./plugins/soc.md) |
-| **`virustotal`** | 1 | 📦 متاحة بالكتالوج | [plugins/virustotal.md](./plugins/virustotal.md) |
+| إجمالي المهارات | عدد الإضافات | المهارات المفعّلة | ملف البيانات |
+| :---: | :---: | :---: | :---: |
+| **42** | **6** | **0** | [`skills.json`](./skills.json) |
 
-## استعراض سريع لجميع المهارات
+## 🧩 الإضافات داخل هذا القسم
 
-### `auth0` (1)
+| الإضافة | شرح الإضافة بالعربية | عدد المهارات | الحالة | ملف المهارات |
+| :--- | :--- | :---: | :---: | :--- |
+| **`auth0`** | إدارة المصادقة والهوية والصلاحيات Auth0 | 1 | 📦 كتالوج | [عرض المهارات](./plugins/auth0.md) |
+| **`clerk`** | مصادقة المستخدمين وإدارة الحسابات والمؤسسات Clerk | 21 | 📦 كتالوج | [عرض المهارات](./plugins/clerk.md) |
+| **`endor-labs-agent-kit`** | فحص أمن المكتبات وسلسلة التوريد البرمجية Endor Labs | 12 | 📦 كتالوج | [عرض المهارات](./plugins/endor-labs-agent-kit.md) |
+| **`ping-identity-pingone`** | إدارة الهوية والوصول للمؤسسات PingOne | 4 | 📦 كتالوج | [عرض المهارات](./plugins/ping-identity-pingone.md) |
+| **`soc`** | عمليات مركز الأمن السيبراني والتحقيق في التنبيهات SOC | 3 | 📦 كتالوج | [عرض المهارات](./plugins/soc.md) |
+| **`virustotal`** | فحص الروابط والملفات وتحليل التهديدات VirusTotal | 1 | 📦 كتالوج | [عرض المهارات](./plugins/virustotal.md) |
 
-- **`auth0`**: Use when adding, fixing, or improving how an app authenticates users or protects an API, or when using or configuring any Auth0 feature — signing users in and out, sessions and tok...
+## 🔎 دليل سريع لوظيفة كل مهارة في القسم
 
-### `clerk` (21)
+### `auth0` — إدارة المصادقة والهوية والصلاحيات Auth0 (1)
 
-- **`clerk`**: Clerk authentication router. Use when user asks about Clerk CLI operations, adding authentication, setting up Clerk, custom sign-in flows, Swift or native iOS auth, native Android ...
-- **`clerk-android`**: Implement Clerk authentication for native Android apps using Kotlin and Jetpack Compose with clerk-android source-guided patterns. Use for prebuilt AuthView/UserButton or custom AP...
-- **`clerk-astro-patterns`**: Astro patterns with Clerk — middleware, SSR pages, island components, API routes, static vs SSR rendering. Triggers on: astro clerk, clerk astro middleware, astro protected page, c...
-- **`clerk-backend-api`**: Clerk Backend REST API explorer and executor. Browse tags, inspect endpoint schemas, and execute authenticated requests. Use when listing users, managing organizations, or calling ...
-- **`clerk-billing`**: Clerk Billing for subscription management - render Clerk's PricingTable and in-app checkout drawer, configure subscription plans, seat-limit plans for B2B, feature entitlements wit...
-- **`clerk-chrome-extension-patterns`**: Chrome Extension auth with @clerk/chrome-extension -- popup/sidepanel setup, syncHost for OAuth/SAML via web app, createClerkClient for service workers and headless extensions, sta...
-- **`clerk-cli`**: Operate the Clerk CLI (`clerk` binary) for authentication, user/org/session management, impersonation, local webhook testing, deploy verification, instance config, security audits,...
-- **`clerk-custom-ui`**: Custom authentication flows and component appearance - hooks (useSignIn, useSignUp), themes, colors, fonts, CSS. Use for custom sign-in/sign-up flows, appearance styling, visual cu...
-- **`clerk-expo`**: Add Clerk authentication to Expo and React Native apps using @clerk/expo. Use for Expo setup, prebuilt native components (AuthView, UserButton), custom sign-in/sign-up flows (email...
-- **`clerk-migrate`**: Migrate users into Clerk from another auth provider, or between Clerk instances, using the `clerk migrate` command family. Use when the user says "migrate my users to Clerk", "impo...
-- **`clerk-nextjs-patterns`**: Advanced Next.js patterns - middleware, Server Actions, caching with Clerk.
-- **`clerk-nuxt-patterns`**: Nuxt 3 auth patterns with @clerk/nuxt - middleware, composables, server API routes, SSR. Triggers on: Nuxt auth, useAuth composable, clerkMiddleware Nuxt, server API Clerk, Nuxt ro...
-- **`clerk-orgs`**: Clerk Organizations for B2B and multi-tenant apps - org switching, roles and permissions, verified domains, and enterprise SSO. Use for team workspaces, RBAC, org-scoped routing, m...
-- **`clerk-react-patterns`**: React SPA auth patterns with @clerk/react for Vite/CRA - ClerkProvider setup, useAuth/useUser/useClerk hooks, React Router protected routes, custom sign-in flows. Triggers on: Vite...
-- **`clerk-react-router-patterns`**: React Router v7/v8 patterns with Clerk — rootAuthLoader, getAuth in loaders, clerkMiddleware, protected routes, SSR user data, org switching. Triggers on: react-router auth, rootAu...
-- **`clerk-setup`**: Set up Clerk authentication in any project with the Clerk CLI and official framework quickstarts. Use when adding Clerk, initializing Clerk, scaffolding a new app with Clerk, or mi...
-- **`clerk-swift`**: Implement Clerk authentication UI in native Swift apps on iOS and macOS with ClerkKitUI prebuilt views or custom ClerkKit flows. Set up Clerk first with the iOS setup prompt, which...
-- **`clerk-tanstack-patterns`**: TanStack React Start auth patterns with @clerk/tanstack-react-start - createServerFn, beforeLoad guards, loaders, Vite plugin, server middleware. Triggers on: TanStack auth, create...
-- **`clerk-testing`**: E2E testing for Clerk apps. Use with Playwright or Cypress for auth flow tests.
-- **`clerk-vue-patterns`**: Vue 3 patterns with Clerk — composables (useAuth, useUser, useClerk, useOrganization), Vue Router guards, Pinia auth store integration. Triggers on: vue clerk, useAuth vue, clerk c...
-- **`clerk-webhooks`**: Clerk webhooks for real-time events and data syncing. Verify with verifyWebhook from the framework-specific package. Handle user, session, organization, billing, and payment events...
+- **`auth0`**: فحص وتدقيق واجهات البرمجة API عبر auth0 (auth0).
 
-### `endor-labs-agent-kit` (12)
+### `clerk` — مصادقة المستخدمين وإدارة الحسابات والمؤسسات Clerk (21)
 
-- **`ai-sast-remediation`**: Triages Endor AI SAST findings using exploit-reproduction evidence, data-flow context, and remediation guidance to distinguish actionable vulnerabilities from noise. It can prepare...
-- **`cicd-posture`**: Assesses CI/CD and software supply-chain security across an Endor namespace, GitHub organization, selected repositories, or the current repository. It combines existing Endor SCPM,...
-- **`configuration-automation`**: Compares GitHub repository inventory with Endor projects, GitHub App coverage, monitored branches, scan profiles, package-manager integrations, dependency resolution, and reachabil...
-- **`dependency-reviewer`**: Evaluates an exact package version, summarizes package risk, or reviews dependencies declared by a repository through one focused workflow. It uses available vulnerability, malware...
-- **`endor-agent-kit-setup`**: Use when setting up Endor Labs Agent Kit for Antigravity CLI, checking readiness, verifying Endor auth, choosing namespaces, or diagnosing missing endorctl, gh, Antigravity CLI, En...
-- **`findings-browser`**: Browses, filters, and summarizes existing Endor findings without starting new scans or performing remediation. It shows the applied scope and filters, relevant severity and reachab...
-- **`malware-responder`**: Correlates current software supply-chain malware intelligence for affected packages and versions with Endor inventory across a namespace and its child namespaces. It distinguishes ...
-- **`oss-upgrade-investigator`**: Evaluates candidate dependency upgrades using Endor VersionUpgrade data, Code Impact Analysis, findings, breaking-change information, and Endor-provided manifest targets. It compar...
-- **`remediation-planning`**: Previews safe remediation options for existing Endor findings without changing code or opening a pull request. It compares VersionUpgrade and Upgrade Impact Analysis candidates usi...
-- **`sca-remediation`**: Plans and applies dependency-vulnerability fixes using Endor SCA findings, VersionUpgrade and Upgrade Impact Analysis evidence, deterministic risk decisions, and local validation. ...
-- **`troubleshooting`**: Diagnoses Endor setup, authentication, integration, scanning, dependency-resolution, container, reachability, policy, and workflow problems. It gathers the smallest useful set of r...
-- **`vulnerability-explainer`**: Explains a CVE, GHSA, or Endor vulnerability, optionally in the context of a supplied package and version. It summarizes severity, exploitability signals, affected and fixed versio...
+- **`clerk`**: تشخيص وحل مشكلات المصادقة والهوية والصلاحيات عبر clerk (clerk).
+- **`clerk-android`**: إنشاء وبناء تطبيقات Android عبر clerk (android).
+- **`clerk-astro-patterns`**: تشغيل وإدارة مكونات الواجهة عبر clerk (astro patterns).
+- **`clerk-backend-api`**: فحص وتدقيق واجهات البرمجة API عبر clerk (backend api).
+- **`clerk-billing`**: إعداد وتخصيص فواتير الموردين عبر clerk (billing).
+- **`clerk-chrome-extension-patterns`**: إعداد وتخصيص المصادقة والهوية والصلاحيات عبر clerk (chrome extension patterns).
+- **`clerk-cli`**: فحص وتدقيق أوامر سطر الأوامر CLI عبر clerk (cli).
+- **`clerk-custom-ui`**: تشغيل وإدارة التصميم وأنظمة الواجهات عبر clerk (custom ui).
+- **`clerk-expo`**: إعداد وتخصيص تطبيقات Expo / React Native عبر clerk (expo).
+- **`clerk-migrate`**: إعداد وتخصيص المصادقة والهوية والصلاحيات عبر clerk (migrate).
+- **`clerk-nextjs-patterns`**: تشغيل وإدارة تطبيقات React و Next.js عبر clerk (nextjs patterns).
+- **`clerk-nuxt-patterns`**: تشغيل وإدارة المصادقة والهوية والصلاحيات عبر clerk (nuxt patterns).
+- **`clerk-orgs`**: تشغيل وإدارة النطاقات وإعدادات DNS عبر clerk (orgs).
+- **`clerk-react-patterns`**: إعداد وتخصيص تطبيقات React و Next.js عبر clerk (react patterns).
+- **`clerk-react-router-patterns`**: تشغيل وإدارة تطبيقات React و Next.js عبر clerk (react router patterns).
+- **`clerk-setup`**: إعداد وتخصيص المصادقة والهوية والصلاحيات عبر clerk (setup).
+- **`clerk-swift`**: إعداد وتخصيص المصادقة والهوية والصلاحيات عبر clerk (swift).
+- **`clerk-tanstack-patterns`**: تشغيل وإدارة المصادقة والهوية والصلاحيات عبر clerk (tanstack patterns).
+- **`clerk-testing`**: اختبار ومحاكاة الاختبارات البرمجية عبر clerk (testing).
+- **`clerk-vue-patterns`**: تشغيل وإدارة المصادقة والهوية والصلاحيات عبر clerk (vue patterns).
+- **`clerk-webhooks`**: فحص وتدقيق الويب هوك والربط البرمجي عبر clerk (webhooks).
 
-### `ping-identity-pingone` (4)
+### `endor-labs-agent-kit` — فحص أمن المكتبات وسلسلة التوريد البرمجية Endor Labs (12)
 
-- **`davinci-flow-design`**: Use when designing or building a PingOne DaVinci flow — registration with email verification, login, MFA enrollment and step-up, passwordless and passkey flows, progressive profili...
-- **`davinci-flow-engineering`**: Use when tracing, debugging, or explaining a PingOne DaVinci flow execution failure.
-- **`pingone-app-integration`**: Use when writing code that integrates an application with PingOne (multi-tenant) — Ping SDK setup for Android, iOS, and JavaScript/React, OIDC authorization code + PKCE against aut...
-- **`pingone-platform-ops`**: Use this skill whenever a user needs a PingOne audit-event investigation: failed logins, authentication history, admin actions, compliance or event-history queries, correlation IDs...
+- **`ai-sast-remediation`**: إنشاء وبناء الذكاء الاصطناعي والنماذج اللغوية عبر endor-labs-agent-kit (ai sast remediation).
+- **`cicd-posture`**: تشغيل وإدارة النشر والـ CI/CD عبر endor-labs-agent-kit (cicd posture).
+- **`configuration-automation`**: فحص وتدقيق «configuration automation» ضمن فحص أمن المكتبات وسلسلة التوريد البرمجية Endor Labs.
+- **`dependency-reviewer`**: أتمتة وربط خطوط المعالجة وسير العمل عبر endor-labs-agent-kit (dependency reviewer).
+- **`endor-agent-kit-setup`**: إعداد وتخصيص وكلاء الذكاء الاصطناعي عبر endor-labs-agent-kit (agent kit setup).
+- **`findings-browser`**: تشغيل وإدارة «findings browser» ضمن فحص أمن المكتبات وسلسلة التوريد البرمجية Endor Labs.
+- **`malware-responder`**: تشغيل وإدارة الأمن السيبراني والثغرات عبر endor-labs-agent-kit (malware responder).
+- **`oss-upgrade-investigator`**: إعداد وتخصيص «oss upgrade investigator» ضمن فحص أمن المكتبات وسلسلة التوريد البرمجية Endor Labs.
+- **`remediation-planning`**: إعداد وتخصيص مجموعات وطلبات الـ API عبر endor-labs-agent-kit (remediation planning).
+- **`sca-remediation`**: إعداد وتخصيص الأمن السيبراني والثغرات عبر endor-labs-agent-kit (sca remediation).
+- **`troubleshooting`**: إعداد وتخصيص المصادقة والهوية والصلاحيات عبر endor-labs-agent-kit (troubleshooting).
+- **`vulnerability-explainer`**: تشغيل وإدارة الأمن السيبراني والثغرات عبر endor-labs-agent-kit (vulnerability explainer).
 
-### `soc` (3)
+### `ping-identity-pingone` — إدارة الهوية والوصول للمؤسسات PingOne (4)
 
-- **`rule-tuning`**: Find NOISY detection rules in Exabeam New-Scale — noisy, not merely loud — and propose specific, actionable tuning. Use when the analyst asks to "find noisy rules", "what's generat...
-- **`soc-investigate`**: Investigate and triage a security alert or case in Exabeam New-Scale, end to end. Use when the analyst hands over an alert/case ID or payload, or asks to "investigate", "triage thi...
-- **`triage-cases`**: Prioritize a queue of open Exabeam New-Scale cases — decide what needs a human's attention first. Use when the analyst asks to "triage the queue", "what should I look at", "what ne...
+- **`davinci-flow-design`**: إنشاء وبناء البريد الإلكتروني عبر ping-identity-pingone (davinci flow design).
+- **`davinci-flow-engineering`**: تشغيل وإدارة التتبع والأداء Tracing عبر ping-identity-pingone (davinci flow engineering).
+- **`pingone-app-integration`**: إعداد وتخصيص تطبيقات Android عبر ping-identity-pingone (pingone app integration).
+- **`pingone-platform-ops`**: فحص وتدقيق المصادقة والهوية والصلاحيات عبر ping-identity-pingone (pingone platform ops).
 
-### `virustotal` (1)
+### `soc` — عمليات مركز الأمن السيبراني والتحقيق في التنبيهات SOC (3)
 
-- **`threat-intelligence`**: Investigates file hashes, URLs, domains and IP addresses with VirusTotal reports. Guides authorized analysis requests, sharing decisions and recovery of uncertain submissions.
+- **`rule-tuning`**: نشر وإطلاق «rule tuning» ضمن عمليات مركز الأمن السيبراني والتحقيق في التنبيهات SOC.
+- **`soc-investigate`**: تشخيص وحل مشكلات الأمن السيبراني والثغرات عبر soc (investigate).
+- **`triage-cases`**: تشخيص وحل مشكلات القضايا والتشريعات القانونية عبر soc (triage cases).
+
+### `virustotal` — فحص الروابط والملفات وتحليل التهديدات VirusTotal (1)
+
+- **`threat-intelligence`**: تشغيل وإدارة الأمن السيبراني والثغرات عبر virustotal (threat intelligence).

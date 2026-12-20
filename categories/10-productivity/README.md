@@ -1,122 +1,126 @@
 # 📄 الإنتاجية والمستندات وإدارة المعرفة (Productivity, Office & Knowledge)
 
-> تطبيقات Google Workspace، و Notion و Obsidian و Dropbox والتوقيع الإلكتروني وتفريغ الصوتيات.
+[🖥️ فتح هذا القسم في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#cat=productivity) | [← الصفحة الرئيسية](../../README.md) | [🧩 دليل الإضافات](../../plugins/README.md)
 
-[← العودة إلى الصفحة الرئيسية](../../README.md) | [المهارات المفعّلة](../../00-active-skills/README.md) | [دليل الإضافات](../../plugins/README.md)
+## 💡 شرح القسم قبل الاستعمال
 
-## ملخص التصنيف
+إدارة البريد والتقويم والمستندات وجداول البيانات والعروض عبر Google Workspace، وتنظيم المعرفة في Notion و Obsidian، والتوقيع الإلكتروني وتفريغ المحاضرات والاجتماعات.
 
-| المؤشر | القيمة |
-| :--- | :---: |
-| إجمالي المهارات | **53** |
-| عدد الإضافات | **12** |
-| المهارات المفعّلة الآن | **0** |
-| ملف البيانات | [`skills.json`](./skills.json) |
+**متى تستعين بهذا القسم؟**
+- عند العمل مع Gmail و Google Drive و Docs و Sheets و Slides و Calendar.
+- عند بناء قواعد معرفة وملاحظات منظمة في Notion أو Obsidian أو إدارة ملفات Dropbox.
+- عند إرسال العقود للتوقيع (DocuSign / PandaDoc) أو تلخيص الاجتماعات والمحاضرات الصوتية (Scriptivox).
 
-## الإضافات داخل هذا التصنيف
+## 📊 ملخص القسم
 
-| الإضافة (Plugin) | عدد المهارات | الحالة | ملف المهارات |
-| :--- | :---: | :---: | :--- |
-| **`docusign`** | 3 | 📦 متاحة بالكتالوج | [plugins/docusign.md](./plugins/docusign.md) |
-| **`dropbox`** | 6 | 📦 متاحة بالكتالوج | [plugins/dropbox.md](./plugins/dropbox.md) |
-| **`gcalendar`** | 1 | 📦 متاحة بالكتالوج | [plugins/gcalendar.md](./plugins/gcalendar.md) |
-| **`gdocs`** | 1 | 📦 متاحة بالكتالوج | [plugins/gdocs.md](./plugins/gdocs.md) |
-| **`gdrive`** | 1 | 📦 متاحة بالكتالوج | [plugins/gdrive.md](./plugins/gdrive.md) |
-| **`gmail`** | 1 | 📦 متاحة بالكتالوج | [plugins/gmail.md](./plugins/gmail.md) |
-| **`gsheets`** | 1 | 📦 متاحة بالكتالوج | [plugins/gsheets.md](./plugins/gsheets.md) |
-| **`gslides`** | 1 | 📦 متاحة بالكتالوج | [plugins/gslides.md](./plugins/gslides.md) |
-| **`notion`** | 12 | 📦 متاحة بالكتالوج | [plugins/notion.md](./plugins/notion.md) |
-| **`obsidian`** | 7 | 📦 متاحة بالكتالوج | [plugins/obsidian.md](./plugins/obsidian.md) |
-| **`pandadoc`** | 12 | 📦 متاحة بالكتالوج | [plugins/pandadoc.md](./plugins/pandadoc.md) |
-| **`scriptivox`** | 7 | 📦 متاحة بالكتالوج | [plugins/scriptivox.md](./plugins/scriptivox.md) |
+| إجمالي المهارات | عدد الإضافات | المهارات المفعّلة | ملف البيانات |
+| :---: | :---: | :---: | :---: |
+| **53** | **12** | **0** | [`skills.json`](./skills.json) |
 
-## استعراض سريع لجميع المهارات
+## 🧩 الإضافات داخل هذا القسم
 
-### `docusign` (3)
+| الإضافة | شرح الإضافة بالعربية | عدد المهارات | الحالة | ملف المهارات |
+| :--- | :--- | :---: | :---: | :--- |
+| **`docusign`** | إرسال ومتابعة التوقيع الإلكتروني للعقود DocuSign | 3 | 📦 كتالوج | [عرض المهارات](./plugins/docusign.md) |
+| **`dropbox`** | إدارة وتنظيم ملفات التخزين السحابي Dropbox | 6 | 📦 كتالوج | [عرض المهارات](./plugins/dropbox.md) |
+| **`gcalendar`** | إدارة المواعيد والاجتماعات في تقويم Google Calendar | 1 | 📦 كتالوج | [عرض المهارات](./plugins/gcalendar.md) |
+| **`gdocs`** | إنشاء وتحرير مستندات Google Docs | 1 | 📦 كتالوج | [عرض المهارات](./plugins/gdocs.md) |
+| **`gdrive`** | البحث وإدارة الملفات والمجلدات في Google Drive | 1 | 📦 كتالوج | [عرض المهارات](./plugins/gdrive.md) |
+| **`gmail`** | قراءة وإدارة وإرسال رسائل البريد Gmail | 1 | 📦 كتالوج | [عرض المهارات](./plugins/gmail.md) |
+| **`gsheets`** | قراءة وتحليل وتحديث جداول Google Sheets | 1 | 📦 كتالوج | [عرض المهارات](./plugins/gsheets.md) |
+| **`gslides`** | إنشاء وتعديل العروض التقديمية Google Slides | 1 | 📦 كتالوج | [عرض المهارات](./plugins/gslides.md) |
+| **`notion`** | إدارة الصفحات وقواعد البيانات والمعرفة في Notion | 12 | 📦 كتالوج | [عرض المهارات](./plugins/notion.md) |
+| **`obsidian`** | إدارة الملاحظات والروابط المعرفية في Obsidian | 7 | 📦 كتالوج | [عرض المهارات](./plugins/obsidian.md) |
+| **`pandadoc`** | إنشاء وإرسال العروض والعقود عبر PandaDoc | 12 | 📦 كتالوج | [عرض المهارات](./plugins/pandadoc.md) |
+| **`scriptivox`** | تفريغ وتحليل الصوتيات والاجتماعات والمحاضرات Scriptivox | 7 | 📦 كتالوج | [عرض المهارات](./plugins/scriptivox.md) |
 
-- **`docusign-build`**: Build or extend Docusign integration code in an application, including template-based signing and envelope status. Use for implementation requests, rather than requests only to sen...
-- **`docusign-debug`**: Diagnose and fix Docusign integration errors in authentication, template mapping, envelope creation, and status retrieval. Use when a developer supplies a failure or unexpected beh...
-- **`docusign-test`**: Test an existing Docusign application integration and document developer-account results. Use for integration verification, test planning, and deployment-readiness checks.
+## 🔎 دليل سريع لوظيفة كل مهارة في القسم
 
-### `dropbox` (6)
+### `docusign` — إرسال ومتابعة التوقيع الإلكتروني للعقود DocuSign (3)
 
-- **`clean-up-dropbox-content`**: Clean up Dropbox content by identifying obsolete, duplicate, temporary, or unwanted files and deleting only after explicit review. Use when the user explicitly asks to delete, remo...
-- **`collect-files-with-request`**: Create, inspect, and manage Dropbox file requests for collecting uploads from other people. Use when the user asks to collect files, request uploads, create an upload portal, check...
-- **`find-dropbox-content`**: Find Dropbox files and folders relevant to a user request. Use when the user asks to search Dropbox, find a document, locate recent files, browse a folder, identify likely source f...
-- **`inspect-dropbox-file`**: Inspect a Dropbox file or folder by checking metadata, shared links, and file content when needed. Use when the user asks what a file is, whether it is shared, when it changed, wha...
-- **`organize-dropbox-folder`**: Organize Dropbox files and folders by creating folders, copying content, or moving content into a cleaner structure. Use when the user asks to organize, archive, consolidate, restr...
-- **`share-dropbox-content`**: Share Dropbox files or folders by creating shared links, inspecting existing shared links, or explaining current shared-link state. Use only when the user explicitly asks to create...
+- **`docusign-build`**: إنشاء وبناء العقود والتوقيع الإلكتروني عبر docusign (build).
+- **`docusign-debug`**: تشخيص وحل مشكلات المصادقة والهوية والصلاحيات عبر docusign (debug).
+- **`docusign-test`**: اختبار ومحاكاة الاختبارات البرمجية عبر docusign (test).
 
-### `gcalendar` (1)
+### `dropbox` — إدارة وتنظيم ملفات التخزين السحابي Dropbox (6)
 
-- **`gcalendar`**: Read, create, and manage Google Calendar events. Use when the user shares a calendar.google.com URL, asks what is on their schedule, wants an event found, created, updated, deleted...
+- **`clean-up-dropbox-content`**: إرشاد ومراجعة «clean up dropbox content» ضمن إدارة وتنظيم ملفات التخزين السحابي Dropbox.
+- **`collect-files-with-request`**: فحص وتدقيق مجموعات وطلبات الـ API عبر dropbox (collect files with request).
+- **`find-dropbox-content`**: بحث واستخراج مجموعات وطلبات الـ API عبر dropbox (find dropbox content).
+- **`inspect-dropbox-file`**: فحص وتدقيق «inspect dropbox file» ضمن إدارة وتنظيم ملفات التخزين السحابي Dropbox.
+- **`organize-dropbox-folder`**: إدارة وتنظيم «organize dropbox folder» ضمن إدارة وتنظيم ملفات التخزين السحابي Dropbox.
+- **`share-dropbox-content`**: فحص وتدقيق «share dropbox content» ضمن إدارة وتنظيم ملفات التخزين السحابي Dropbox.
 
-### `gdocs` (1)
+### `gcalendar` — إدارة المواعيد والاجتماعات في تقويم Google Calendar (1)
 
-- **`gdocs`**: Read, create, edit, and manage Google Docs. Use when the user shares a docs.google.com URL, asks to summarize or extract content from a doc, wants a doc drafted, edited, formatted,...
+- **`gcalendar`**: إنشاء وبناء التقويم والفعاليات عبر gcalendar (gcalendar).
 
-### `gdrive` (1)
+### `gdocs` — إنشاء وتحرير مستندات Google Docs (1)
 
-- **`gdrive`**: Browse, search, and manage Google Drive files and folders. Use when the user shares a drive.google.com URL, asks what is in a folder, wants a file found, downloaded, uploaded, upda...
+- **`gdocs`**: إنشاء وبناء المستندات والتوثيق عبر gdocs (gdocs).
 
-### `gmail` (1)
+### `gdrive` — البحث وإدارة الملفات والمجلدات في Google Drive (1)
 
-- **`gmail`**: Read, search, send, and manage Gmail messages, drafts, labels, and emoji reactions using a Go CLI. Use when reading emails, searching inbox, sending messages, reacting to messages ...
+- **`gdrive`**: بحث واستخراج «gdrive» ضمن البحث وإدارة الملفات والمجلدات في Google Drive.
 
-### `gsheets` (1)
+### `gmail` — قراءة وإدارة وإرسال رسائل البريد Gmail (1)
 
-- **`gsheets`**: Read, write, format, and manage Google Sheets. Use when the user shares a sheets.google.com or docs.google.com/spreadsheets URL, asks to read or summarize spreadsheet data, wants c...
+- **`gmail`**: بحث واستخراج الرسائل والاتصالات عبر gmail (gmail).
 
-### `gslides` (1)
+### `gsheets` — قراءة وتحليل وتحديث جداول Google Sheets (1)
 
-- **`gslides`**: Read, create, and edit Google Slides presentations. Use when creating presentations, when the user shares a slides.google.com URL, asks to summarize or extract content from a deck,...
+- **`gsheets`**: تحليل ومراقبة جداول البيانات عبر gsheets (gsheets).
 
-### `notion` (12)
+### `gslides` — إنشاء وتعديل العروض التقديمية Google Slides (1)
 
-- **`notion-build-my-engineering-wiki`**: Build a personalized Notion engineering home from technical docs, project context, and chat or connected sources. Use to get started with an engineering wiki and a clear view of cu...
-- **`notion-create-my-team-handbook`**: Create a team handbook in Notion from scattered processes, team documents, requests, and chat context. Make procedures easy to find, show who maintains them, and track related requ...
-- **`notion-database-designer`**: Turns scattered notes and recurring work into useful Notion trackers for requests, content plans, or team work. Use to set up or improve a tracker, choosing its fields and views fr...
-- **`notion-knowledge-capture`**: Captures conversations and supplied notes as Notion wiki pages, how-to guides, FAQs, decision records, or retrospectives. Use when saving or updating durable knowledge from existin...
-- **`notion-meeting-prep`**: Prepares meeting agendas, internal pre-reads, and decision briefs using Notion context and relevant research. Use for preparing the next or upcoming meeting, meeting preparation, r...
-- **`notion-organize-my-semester`**: Organize a semester in Notion from course notes, syllabi, assignments, and chat context. Use when getting organized for a course or semester to keep notes clear and upcoming work e...
-- **`notion-plan-marketing-campaigns`**: Organize campaign briefs, content ideas, and production work in Notion. Use when planning a marketing campaign, building a content calendar, or tracking content production.
-- **`notion-research-documentation`**: Researches questions across Notion sources and synthesizes cited briefs, comparisons, or reports. Use when answering requires discovering and reconciling workspace information, opt...
-- **`notion-set-up-my-project`**: Create a useful initial Notion project home with tasks, docs, and meeting notes, then work with the user to confirm the team and choose a Projects database. Use when starting or or...
-- **`notion-setup`**: Set up Notion so your agents can remember your preferences, find your work, and pick up where you left off.
-- **`notion-spec-to-implementation`**: Converts Notion product or technical specs into implementation plans, linked tasks, and evidence-based progress updates. Use for planning or implementing a spec, creating tasks fro...
-- **`notion-weekly-project-digest`**: Produces evidence-based weekly project or team updates by comparing reporting periods, tasks, decisions, and blockers in Notion. Use for recurring status digests; use spec-to-imple...
+- **`gslides`**: إنشاء وبناء العروض التقديمية عبر gslides (gslides).
 
-### `obsidian` (7)
+### `notion` — إدارة الصفحات وقواعد البيانات والمعرفة في Notion (12)
 
-- **`defuddle`**: Extract clean Markdown from HTML pages with Defuddle CLI.
-- **`json-canvas`**: Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or whe...
-- **`knap`**: Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-generate Markdown files,...
-- **`obsidian-bases`**: Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the use...
-- **`obsidian-cli`**: Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme development with command...
-- **`obsidian-headless`**: Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian Sync or Obsidian Pu...
-- **`obsidian-markdown`**: Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when th...
+- **`notion-build-my-engineering-wiki`**: إنشاء وبناء المستندات والتوثيق عبر notion (build my engineering wiki).
+- **`notion-create-my-team-handbook`**: إنشاء وبناء مجموعات وطلبات الـ API عبر notion (create my team handbook).
+- **`notion-database-designer`**: إعداد وتخصيص قواعد البيانات عبر notion (database designer).
+- **`notion-knowledge-capture`**: بحث واستخراج «knowledge capture» ضمن إدارة الصفحات وقواعد البيانات والمعرفة في Notion.
+- **`notion-meeting-prep`**: بحث واستخراج محاضر الاجتماعات عبر notion (meeting prep).
+- **`notion-organize-my-semester`**: إدارة وتنظيم «organize my semester» ضمن إدارة الصفحات وقواعد البيانات والمعرفة في Notion.
+- **`notion-plan-marketing-campaigns`**: إرشاد ومراجعة «plan marketing campaigns» ضمن إدارة الصفحات وقواعد البيانات والمعرفة في Notion.
+- **`notion-research-documentation`**: بحث واستخراج المستندات والتوثيق عبر notion (research documentation).
+- **`notion-set-up-my-project`**: إعداد وتخصيص المهام وقوائم العمل عبر notion (set up my project).
+- **`notion-setup`**: إعداد وتخصيص وكلاء الذكاء الاصطناعي عبر notion (setup).
+- **`notion-spec-to-implementation`**: تشغيل وإدارة المهام وقوائم العمل عبر notion (spec to implementation).
+- **`notion-weekly-project-digest`**: تشغيل وإدارة المهام وقوائم العمل عبر notion (weekly project digest).
 
-### `pandadoc` (12)
+### `obsidian` — إدارة الملاحظات والروابط المعرفية في Obsidian (7)
 
-- **`pandadoc-approval-send`**: Create a document from a template and route it through its internal approval chain — read the approval steps, send through the chain where the API allows it, and hand off to PandaD...
-- **`pandadoc-contract-register`**: Build a register of signed contracts with their key terms — counterparty, dates, value and negotiated provisions — from PandaDoc's extracted metadata, labelled with how confident e...
-- **`pandadoc-docs`**: Answer PandaDoc product and developer questions from the current Help Center and developer documentation. Use when someone asks how a PandaDoc feature works, how to configure it, o...
-- **`pandadoc-engagement-tracker`**: Track per-recipient signing progress across documents that are out — who has signed, who has not, in what order, and which documents have stalled. Use when someone asks who is hold...
-- **`pandadoc-followup-list`**: Sweep documents that are still out for signature, rank them by how long they have been waiting and what they are worth, and draft a follow-up message for each. Use when someone ask...
-- **`pandadoc-invoice-handoff`**: Turn a signed quote or proposal into an invoice — find quotes that completed and have not been invoiced yet, reuse their pricing, create the invoice from a template, and send it on...
-- **`pandadoc-nda-fast-send`**: Send a standard NDA to a counterparty in one motion — find the right NDA template, prefill the counterparty, make sure every signature is assigned, confirm, then send. Use when som...
-- **`pandadoc-onboarding-agreement`**: Generate an onboarding or employment document from a template with the new joiner's details prefilled, make sure every field is assigned to them, then send for signature. Use when ...
-- **`pandadoc-quote-builder`**: Build a priced PandaDoc quote or proposal from a template — fill the Quote block (or a classic pricing table) and variables, verify the totals and discount actually landed as asked...
-- **`pandadoc-renewal-radar`**: Digest of signed contracts approaching renewal or expiry, with counterparty, value and days remaining. Reads the extracted renewal fields (renewal action deadline, term lengths, re...
-- **`pandadoc-signing-velocity`**: Build a signing pipeline report — status counts, average time to sign, value in flight, and documents that are stuck. Computed client-side with the sample size and method stated. U...
-- **`pandadoc-transcript-proposal`**: Turn pasted meeting notes or a call transcript into a draft PandaDoc proposal — extract the deal context, pick a workspace template, prefill its fields and pricing (Quote block or ...
+- **`defuddle`**: بحث واستخراج أوامر سطر الأوامر CLI عبر obsidian (defuddle).
+- **`json-canvas`**: إنشاء وبناء «json canvas» ضمن إدارة الملاحظات والروابط المعرفية في Obsidian.
+- **`knap`**: إنشاء وبناء أوامر سطر الأوامر CLI عبر obsidian (knap).
+- **`obsidian-bases`**: إنشاء وبناء «bases» ضمن إدارة الملاحظات والروابط المعرفية في Obsidian.
+- **`obsidian-cli`**: فحص وتدقيق أوامر سطر الأوامر CLI عبر obsidian (cli).
+- **`obsidian-headless`**: نشر وإطلاق «headless» ضمن إدارة الملاحظات والروابط المعرفية في Obsidian.
+- **`obsidian-markdown`**: إنشاء وبناء «markdown» ضمن إدارة الملاحظات والروابط المعرفية في Obsidian.
 
-### `scriptivox` (7)
+### `pandadoc` — إنشاء وإرسال العروض والعقود عبر PandaDoc (12)
 
-- **`interview-analysis`**: Analyse recorded interviews (user research, hiring, journalism, customer calls) with Scriptivox — themes, quotes with timestamps, and how each answer compares across interviews. Us...
-- **`lecture-notes`**: Turn a recorded lecture, class, webinar or talk into study notes with Scriptivox — an outline, key terms with definitions, worked examples, and review questions, each tied to times...
-- **`meeting-minutes`**: Turn a recorded meeting into minutes — summary, decisions, and action items with owners and due dates — using Scriptivox to transcribe it. Use when someone shares a meeting recordi...
-- **`podcast-show-notes`**: Write podcast or video show notes — title ideas, a summary, chapters with timestamps, key quotes and links mentioned — from an episode transcribed with Scriptivox. Use when someone...
-- **`subtitles`**: Make SRT or WebVTT subtitles for a video with Scriptivox, check and fix their timing in the subtitle editor, and translate them into another language with the same timings. Use whe...
-- **`translated-captions`**: Make subtitles in another language for a video with Scriptivox — transcribe it in its own language, then translate the captions while keeping every timestamp. Use when someone want...
-- **`upload-from-computer`**: Send an audio or video file from this computer to Scriptivox and start its transcription, in an app that can run terminal commands (Claude Code, Codex, Cursor). Use when someone gi...
+- **`pandadoc-approval-send`**: إنشاء وبناء التنقل وتوجيه المسارات عبر pandadoc (approval send).
+- **`pandadoc-contract-register`**: إنشاء وبناء العقود والتوقيع الإلكتروني عبر pandadoc (contract register).
+- **`pandadoc-docs`**: إعداد وتخصيص المستندات والتوثيق عبر pandadoc (docs).
+- **`pandadoc-engagement-tracker`**: تحليل ومراقبة العقود والتوقيع الإلكتروني عبر pandadoc (engagement tracker).
+- **`pandadoc-followup-list`**: إنشاء وبناء العقود والتوقيع الإلكتروني عبر pandadoc (followup list).
+- **`pandadoc-invoice-handoff`**: إنشاء وبناء الفواتير عبر pandadoc (invoice handoff).
+- **`pandadoc-nda-fast-send`**: بحث واستخراج العقود والتوقيع الإلكتروني عبر pandadoc (nda fast send).
+- **`pandadoc-onboarding-agreement`**: إنشاء وبناء العقود والتوقيع الإلكتروني عبر pandadoc (onboarding agreement).
+- **`pandadoc-quote-builder`**: فحص وتدقيق المتغيرات وإعدادات البيئة عبر pandadoc (quote builder).
+- **`pandadoc-renewal-radar`**: تشغيل وإدارة العقود والتوقيع الإلكتروني عبر pandadoc (renewal radar).
+- **`pandadoc-signing-velocity`**: إنشاء وبناء العقود والتوقيع الإلكتروني عبر pandadoc (signing velocity).
+- **`pandadoc-transcript-proposal`**: فحص وتدقيق الصوتيات والمكالمات عبر pandadoc (transcript proposal).
+
+### `scriptivox` — تفريغ وتحليل الصوتيات والاجتماعات والمحاضرات Scriptivox (7)
+
+- **`interview-analysis`**: بحث واستخراج تحليل المقابلات عبر scriptivox (interview analysis).
+- **`lecture-notes`**: اختبار ومحاكاة ملخصات المحاضرات عبر scriptivox (lecture notes).
+- **`meeting-minutes`**: تحويل ومعالجة محاضر الاجتماعات عبر scriptivox (meeting minutes).
+- **`podcast-show-notes`**: تشغيل وإدارة الفيديو عبر scriptivox (podcast show notes).
+- **`subtitles`**: فحص وتدقيق الفيديو عبر scriptivox (subtitles).
+- **`translated-captions`**: تحويل ومعالجة الفيديو عبر scriptivox (translated captions).
+- **`upload-from-computer`**: تشغيل وإدارة الصوتيات والمكالمات عبر scriptivox (upload from computer).

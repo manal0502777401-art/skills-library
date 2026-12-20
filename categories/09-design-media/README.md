@@ -1,125 +1,129 @@
 # 🎨 التصميم والوسائط والفيديو والـ 3D (Design, UI/UX, Video & 3D/CAD)
 
-> تصميم الواجهات عبر Figma و Canva، توليد الفيديو، النماذج ثلاثية الأبعاد، والتصميم الهندسي CAD.
+[🖥️ فتح هذا القسم في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#cat=design-media) | [← الصفحة الرئيسية](../../README.md) | [🧩 دليل الإضافات](../../plugins/README.md)
 
-[← العودة إلى الصفحة الرئيسية](../../README.md) | [المهارات المفعّلة](../../00-active-skills/README.md) | [دليل الإضافات](../../plugins/README.md)
+## 💡 شرح القسم قبل الاستعمال
 
-## ملخص التصنيف
+تصميم الواجهات والهويات البصرية عبر Figma و Canva و Mobbin، إنتاج وتحرير الفيديو بالذكاء الاصطناعي (InVideo / Kling AI)، والنمذجة ثلاثية الأبعاد والـ CAD.
 
-| المؤشر | القيمة |
-| :--- | :---: |
-| إجمالي المهارات | **68** |
-| عدد الإضافات | **9** |
-| المهارات المفعّلة الآن | **0** |
-| ملف البيانات | [`skills.json`](./skills.json) |
+**متى تستعين بهذا القسم؟**
+- عند تحويل تصاميم Figma إلى كود أو إنشاء عروض وتصاميم تسويقية عبر Canva.
+- عند توليد فيديوهات احترافية أو إعلانية باستخدام Kling AI أو InVideo.
+- عند توليد نماذج ثلاثية الأبعاد (Meshy / Tripo 3D) أو تصميم قطع هندسية ثلاثية الأبعاد (CAD).
 
-## الإضافات داخل هذا التصنيف
+## 📊 ملخص القسم
 
-| الإضافة (Plugin) | عدد المهارات | الحالة | ملف المهارات |
-| :--- | :---: | :---: | :--- |
-| **`cad`** | 8 | 📦 متاحة بالكتالوج | [plugins/cad.md](./plugins/cad.md) |
-| **`canva`** | 15 | 📦 متاحة بالكتالوج | [plugins/canva.md](./plugins/canva.md) |
-| **`designkit`** | 7 | 📦 متاحة بالكتالوج | [plugins/designkit.md](./plugins/designkit.md) |
-| **`figma`** | 18 | 📦 متاحة بالكتالوج | [plugins/figma.md](./plugins/figma.md) |
-| **`invideo`** | 11 | 📦 متاحة بالكتالوج | [plugins/invideo.md](./plugins/invideo.md) |
-| **`kling-ai`** | 3 | 📦 متاحة بالكتالوج | [plugins/kling-ai.md](./plugins/kling-ai.md) |
-| **`meshy`** | 1 | 📦 متاحة بالكتالوج | [plugins/meshy.md](./plugins/meshy.md) |
-| **`mobbin`** | 4 | 📦 متاحة بالكتالوج | [plugins/mobbin.md](./plugins/mobbin.md) |
-| **`tripo-3d`** | 1 | 📦 متاحة بالكتالوج | [plugins/tripo-3d.md](./plugins/tripo-3d.md) |
+| إجمالي المهارات | عدد الإضافات | المهارات المفعّلة | ملف البيانات |
+| :---: | :---: | :---: | :---: |
+| **68** | **9** | **0** | [`skills.json`](./skills.json) |
 
-## استعراض سريع لجميع المهارات
+## 🧩 الإضافات داخل هذا القسم
 
-### `cad` (8)
+| الإضافة | شرح الإضافة بالعربية | عدد المهارات | الحالة | ملف المهارات |
+| :--- | :--- | :---: | :---: | :--- |
+| **`cad`** | التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD | 8 | 📦 كتالوج | [عرض المهارات](./plugins/cad.md) |
+| **`canva`** | إنشاء وتعديل التصاميم والعروض الجرافيكية Canva | 15 | 📦 كتالوج | [عرض المهارات](./plugins/canva.md) |
+| **`designkit`** | أنظمة التصميم والمكونات البصرية DesignKit | 7 | 📦 كتالوج | [عرض المهارات](./plugins/designkit.md) |
+| **`figma`** | تصميم الواجهات وتحويل التصاميم للكود Figma | 18 | 📦 كتالوج | [عرض المهارات](./plugins/figma.md) |
+| **`invideo`** | إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo | 11 | 📦 كتالوج | [عرض المهارات](./plugins/invideo.md) |
+| **`kling-ai`** | توليد الفيديو والصور بالذكاء الاصطناعي Kling AI | 3 | 📦 كتالوج | [عرض المهارات](./plugins/kling-ai.md) |
+| **`meshy`** | توليد النماذج ثلاثية الأبعاد بالذكاء الاصطناعي Meshy | 1 | 📦 كتالوج | [عرض المهارات](./plugins/meshy.md) |
+| **`mobbin`** | استلهام أنماط واجهات التطبيقات والمواقع Mobbin | 4 | 📦 كتالوج | [عرض المهارات](./plugins/mobbin.md) |
+| **`tripo-3d`** | إنشاء مجسمات ثلاثية الأبعاد سريعة Tripo 3D | 1 | 📦 كتالوج | [عرض المهارات](./plugins/tripo-3d.md) |
 
-- **`cad-ecad`**: Commercial desktop PCB layout, schematics, ECAD-MCAD co-design, DRC/DFM, fabrication exports (STEP, Gerber, ODB++, IPC-2581, BOM), and desktop analog SPICE. Don't use when open-sou...
-- **`cad-mcad`**: Commercial desktop and cloud mechanical 3D CAD: parametric parts, assemblies, drawings, sheet metal, CAM, FEA, and PDM workflows. Use for native MCAD files, live desktop sessions, ...
-- **`cad-simulation`**: Enterprise CAE (FEA, CFD, thermal, multiphysics), EM/SI/PI/RF simulation, Touchstone S-parameter/TDR analysis (.s1p/.s2p/.s4p/.s8p), datacenter BIM, and industrial design. Don't us...
-- **`gemcad-cots`**: Sources COTS 3D STEP/STL models, KiCad footprints, mating specs, and datasheets from built-in maker_cots (servos, motors, bearings, sensors), ISO/DIN/JEDEC fasteners, local KiCad/F...
-- **`gemcad-integrations`**: Configures and queries external CAD, PLM, BOM, distributor, and SCM REST/GraphQL connectors (`gemcad_service_connectors`) and manages API keys/tokens in the local OS keychain (`gem...
-- **`gemcad-opensource`**: Open-source CAD, 3D printing, PCB, FEA, SPICE, physics, and 3D rendering (Build123d, CadQuery, FreeCAD, OpenSCAD, KiCad, CalculiX/Gmsh, Ngspice, MuJoCo, Blender Cycles/EEVEE/bpy/bl...
-- **`gemcad-plm`**: Read-only, vault-safe enterprise PLM queries: part/CAD document search, multi-level BOM, where-used, AML/AVL sourcing, ECO status, and neutral STEP/PDF/PVZ downloads. Don't use for...
-- **`gemcad-spice-power`**: Analog SPICE verification (`ngspice_run_simulation`), Buck/Boost/Buck-Boost/LDO power-stage sizing (`gemcad_power_and_spice_calc`), schematic-to-SPICE transcription, and KiCad elec...
+## 🔎 دليل سريع لوظيفة كل مهارة في القسم
 
-### `canva` (15)
+### `cad` — التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD (8)
 
-- **`canva-agent-guide`**: Start here for any Canva task. Explains how to discover the Canva MCP tools and skills available in the current session, which tool to use for which design job, the shape every mul...
-- **`canva-autofill`**: Populate Canva Brand Templates (or existing Canva designs) with structured data through the Canva MCP autofill flow - find a template with data fields, read its field schema, map t...
-- **`canva-brand-check`**: Check a Canva design against a brand kit and report where it diverges — off-palette colors, non-brand fonts, logo misuse, and off-tone copy. Read-only; makes no changes. Use when t...
-- **`canva-bulk-create`**: Bulk-create Canva designs from tabular data using a brand template with autofill fields, producing one design per row. Use when users say "bulk create designs from this CSV", "gene...
-- **`canva-cli`**: Use the Canva CLI (`canva api`) for Canva REST API workflows with local files, scripts, and coding agents. Use when the request needs direct, programmatic work with Canva designs, ...
-- **`canva-create-flyer`**: Create a new single-page flyer in Canva from a brief. Collects the facts the flyer must carry, settles paper size and brand starting point, generates an editable design, checks eve...
-- **`canva-design-feedback`**: Read a Canva design and return structured, actionable design feedback — visual hierarchy, copy/messaging, layout & spacing, consistency, readability, and accessibility. Read-only; ...
-- **`canva-edit-design`**: Make edits to an existing Canva design — change or fix text, replace/insert/delete images and videos, reformat text (size, weight, style, color, alignment, lists, line height), rep...
-- **`canva-implement-feedback`**: Implement reviewer feedback on a Canva design. Reads all comment threads, synthesises what reviewers want, makes the clear-cut changes directly, and flags anything that needs a hum...
-- **`canva-instagram-post`**: Create one editable Instagram feed post, Story, or multi-page carousel in Canva from a brief or brand reference.
-- **`canva-product-ad`**: Create an editable ecommerce product ad in Canva from the user's own product image. Takes product details from a message, a CSV or spreadsheet, a product page URL, or a connected s...
-- **`canva-resize-for-social-media`**: Resize existing Canva artwork for TikTok, Instagram, LinkedIn, Facebook, YouTube, Pinterest, X or custom dimensions. Use when users ask for size variants by channel, platform-ready...
-- **`canva-social-media-campaign`**: Create a coordinated, editable social campaign in Canva from a brief, website, product image, document or existing design. Use for a campaign or a set of assets whose copy, crop an...
-- **`canva-template-autofill-setup`**: Turn a Canva design into a reusable, fillable template. Use when someone wants to reuse, repurpose, scale or bulk-generate from a template, fill a design from emails, CRM, sheets o...
-- **`canva-thumbnail-maker`**: Create editable Canva YouTube thumbnails from a user's video or stills. When browser tools are available, research top thumbnails from the last 30 days in the video's category and ...
+- **`cad-ecad`**: إنشاء وبناء التصميم الهندسي CAD عبر cad (ecad).
+- **`cad-mcad`**: تشغيل وإدارة التصميم الهندسي CAD عبر cad (mcad).
+- **`cad-simulation`**: إنشاء وبناء التصميم الهندسي CAD والمحاكاة والنمذجة عبر cad (simulation).
+- **`gemcad-cots`**: تشغيل وإدارة النماذج ثلاثية الأبعاد عبر cad (gemcad cots).
+- **`gemcad-integrations`**: تشغيل وإدارة التصميم الهندسي CAD عبر cad (gemcad integrations).
+- **`gemcad-opensource`**: تشغيل وإدارة النماذج ثلاثية الأبعاد عبر cad (gemcad opensource).
+- **`gemcad-plm`**: بحث واستخراج التصميم الهندسي CAD عبر cad (gemcad plm).
+- **`gemcad-spice-power`**: إرشاد ومراجعة «gemcad spice power» ضمن التصميم الهندسي والنمذجة ثلاثية الأبعاد CAD.
 
-### `designkit` (7)
+### `canva` — إنشاء وتعديل التصاميم والعروض الجرافيكية Canva (15)
 
-- **`brand-visual-design`**: Develop logo directions, brand-guideline visuals, packaging concepts, and branded application mockups with Designkit. Use for new identity concepts or applications of brand assets;...
-- **`design-revision`**: Modify an existing Designkit design or an uploaded design reference: change copy or colors, make a reference-guided redesign, or adapt the layout to new sizes. Use the existing roo...
-- **`designkit-presentations`**: Create slide presentations with Designkit and export completed slides as presentation or editable PPTX files. Use for new decks and PowerPoint export; use design-revision to change...
-- **`ecommerce-design`**: Create ecommerce product visuals with Designkit, including listing image sets, A+ or detail-page modules, white-background images, lifestyle scenes, and product variants. Use for n...
-- **`get-started`**: Help a user who asks to set up Designkit, browse its available experts or presets, or choose a first marketing design workflow. Do not activate for every ordinary creation or revis...
-- **`social-campaign-design`**: Create new marketing posters, image-ad concepts, branded social posts, educational visual posts, and coordinated carousels with Designkit. Use for a campaign or topic that needs fi...
-- **`video-creation`**: Generate product promotion, UGC-style and close-up videos through Designkit's unified designkit_create_task tool, then check progress and actual video media with designkit_get_arti...
+- **`canva-agent-guide`**: إرشاد ومراجعة وكلاء الذكاء الاصطناعي عبر canva (agent guide).
+- **`canva-autofill`**: إنشاء وبناء وكلاء الذكاء الاصطناعي عبر canva (autofill).
+- **`canva-brand-check`**: فحص وتدقيق «brand check» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.
+- **`canva-bulk-create`**: إنشاء وبناء «bulk create» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.
+- **`canva-cli`**: تشغيل وإدارة أوامر سطر الأوامر CLI عبر canva (cli).
+- **`canva-create-flyer`**: إنشاء وبناء «create flyer» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.
+- **`canva-design-feedback`**: إنشاء وبناء الرسائل والاتصالات عبر canva (design feedback).
+- **`canva-edit-design`**: إنشاء وبناء الفيديو عبر canva (edit design).
+- **`canva-implement-feedback`**: تشخيص وحل مشكلات «implement feedback» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.
+- **`canva-instagram-post`**: إنشاء وبناء «instagram post» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.
+- **`canva-product-ad`**: نشر وإطلاق الصور والرسوميات عبر canva (product ad).
+- **`canva-resize-for-social-media`**: بحث واستخراج «resize for social media» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.
+- **`canva-social-media-campaign`**: إنشاء وبناء الصور والرسوميات عبر canva (social media campaign).
+- **`canva-template-autofill-setup`**: إعداد وتخصيص «template autofill setup» ضمن إنشاء وتعديل التصاميم والعروض الجرافيكية Canva.
+- **`canva-thumbnail-maker`**: إنشاء وبناء الفيديو عبر canva (thumbnail maker).
 
-### `figma` (18)
+### `designkit` — أنظمة التصميم والمكونات البصرية DesignKit (7)
 
-- **`figma-3d-transforms`**: Add or edit 3D transforms — depth, perspective, z-axis rotation, tilt, isometric, and parallax looks that flat 2D rotation cannot express. Use whenever a request reaches into the t...
-- **`figma-code-connect`**: Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user mentions Code Connect, Figma component mapping, design-to-code...
-- **`figma-code-workflows`**: Use this skill to bring an existing local project, HTML file, or GitHub repo into Figma as code, or to pull GitHub updates into linked Figma code. It covers editable Design layers,...
-- **`figma-create-new-file`**: Always use this skill when the user wants to create a new Figma Design, FigJam, or Slides file. You MUST invoke this skill BEFORE every `create_new_file` tool call.
-- **`figma-design-to-code`**: **MANDATORY prerequisite** — you MUST invoke this skill BEFORE calling the `get_design_context` Figma MCP tool. You MUST trigger this skill whenever the user wants to implement, bu...
-- **`figma-generate-design`**: Use this skill alongside figma-use when the task involves translating an application page, view, or multi-section layout into Figma. Triggers: 'write to Figma', 'create in Figma fr...
-- **`figma-generate-diagram`**: MANDATORY prerequisite — load this skill BEFORE every `generate_diagram` tool call. NEVER call `generate_diagram` directly without loading this skill first. Trigger whenever the us...
-- **`figma-generate-library`**: Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variables/tokens, build component libraries, create individual compon...
-- **`figma-generative-plugins`**: **MANDATORY prerequisite** — load this skill before calling `create_generative_plugin` or `update_generative_plugin`. Use when the user asks to create, author, change, fix, or exte...
-- **`figma-implement-motion`**: Translates Figma motion and animations into production-ready application code. Use when implementing animation/motion from a Figma design — user mentions "implement this motion", "...
-- **`figma-shaders`**: **MANDATORY prerequisite** — load this skill before calling `create_shader` or `update_shader`. Use when the user asks to create, author, change, fix, or iterate on a shader effect...
-- **`figma-spec`**: This skill is required to create, read, edit, review, or comment on Figma specs. You must read it when working on a PRD, brief, RFC or any kind of document in either a standalone F...
-- **`figma-swiftui`**: SwiftUI ↔ Figma translation. Use whenever the user mentions Swift, SwiftUI, iOS, iPhone, or iPad — in EITHER direction — translating a Figma design into SwiftUI (design → code), or...
-- **`figma-use`**: **MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` directly without loading this skill first. Skipping it causes com...
-- **`figma-use-figjam`**: This skill helps agents use Figma's use_figma MCP tool in the FigJam context. Can be used alongside figma-use which has foundational context for using the use_figma tool.
-- **`figma-use-motion`**: Motion / animation context for the `use_figma` MCP tool — animating Figma nodes via manual keyframes, animation styles, easing, and timeline duration. Load alongside figma-use when...
-- **`figma-use-slides`**: This skill helps agents use Figma's use_figma MCP tool in the Slides context. Can be used alongside figma-use which has foundational context for using the use_figma tool.
-- **`figma-weave-workflows`**: Use BEFORE building, editing or wiring up a Figma Weave workflow graph or AI pipeline with the weave_* MCP tools. Carries the DAG, handle-typing, node-choice and wiring rules those...
+- **`brand-visual-design`**: إنشاء وبناء الخرائط والمواقع عبر designkit (brand visual design).
+- **`design-revision`**: إنشاء وبناء «design revision» ضمن أنظمة التصميم والمكونات البصرية DesignKit.
+- **`designkit-presentations`**: إنشاء وبناء العروض التقديمية عبر designkit (presentations).
+- **`ecommerce-design`**: إنشاء وبناء الصور والرسوميات عبر designkit (ecommerce design).
+- **`get-started`**: إنشاء وبناء خطوط المعالجة وسير العمل عبر designkit (get started).
+- **`social-campaign-design`**: إنشاء وبناء الصور والرسوميات عبر designkit (social campaign design).
+- **`video-creation`**: فحص وتدقيق الفيديو عبر designkit (video creation).
 
-### `invideo` (11)
+### `figma` — تصميم الواجهات وتحويل التصاميم للكود Figma (18)
 
-- **`higgsfield-to-invideo`**: Use when the person has clips from Higgsfield and wants a finished video: put the clips in order, add captions and music, export.
-- **`hyperframes-to-invideo`**: Use when the person has a HyperFrames composition and wants it finished in invideo: render it to MP4, upload it, then cut it, caption it, add music and export.
-- **`invideo`**: Use for any video job: make, edit, trim, stitch, caption or grade clips; ads, launches, product and personal videos, invitations, intros, explainers, films, shorts. Unlike an ffmpe...
-- **`invideo-generate`**: Generate images, video, voice-over, music, sound effects and 3D for an invideo video: picking and prompting a model, pricing, narration first, retries.
-- **`invideo-media`**: Get and check media for an invideo video: the person's uploads, stock video, images and music, rights, and the craft of voice-over, music, sound effects, cleanup and dubbing.
-- **`invideo-pipeline`**: Use for scale and automation: a CSV to many videos, `--json`, idempotency keys, CI with device sign-in, outreach at scale, course batches, bulk orders, and several agents sharing o...
-- **`invideo-timeline`**: Use for operations depth on an invideo timeline: frame math, tracks and layering, keyframes and motion, speed ramps, grades, LUTs, effects and custom shaders, audio buses, ducking ...
-- **`magnific-to-invideo`**: Use when the person has clips from Magnific and wants a finished video: put the clips in order, add captions and music, export.
-- **`openedit-to-invideo`**: Use when the person has an OpenEdit plan and wants it finished in invideo: render it to MP4, upload it, then cut it, caption it, add music and export.
-- **`remotion-to-invideo`**: Use when the person has a Remotion composition and wants it finished in invideo: render it to MP4, upload it, then cut it, caption it, add music and export.
-- **`runway-to-invideo`**: Use when the person has clips from Runway and wants a finished video: put the clips in order, add captions and music, export.
+- **`figma-3d-transforms`**: إعداد وتخصيص النماذج ثلاثية الأبعاد والتصميم وأنظمة الواجهات عبر figma (3d transforms).
+- **`figma-code-connect`**: أتمتة وربط التصميم وأنظمة الواجهات عبر figma (code connect).
+- **`figma-code-workflows`**: نشر وإطلاق خطوط المعالجة وسير العمل والتصميم وأنظمة الواجهات عبر figma (code workflows).
+- **`figma-create-new-file`**: إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (create new file).
+- **`figma-design-to-code`**: إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (design to code).
+- **`figma-generate-design`**: إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (generate design).
+- **`figma-generate-diagram`**: إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (generate diagram).
+- **`figma-generate-library`**: إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (generate library).
+- **`figma-generative-plugins`**: تشخيص وحل مشكلات التصميم وأنظمة الواجهات عبر figma (generative plugins).
+- **`figma-implement-motion`**: إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (implement motion).
+- **`figma-shaders`**: تشخيص وحل مشكلات التصميم وأنظمة الواجهات عبر figma (shaders).
+- **`figma-spec`**: إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (spec).
+- **`figma-swiftui`**: إنشاء وبناء التصميم وأنظمة الواجهات عبر figma (swiftui).
+- **`figma-use`**: فحص وتدقيق التصميم وأنظمة الواجهات عبر figma (use).
+- **`figma-use-figjam`**: تشغيل وإدارة التصميم وأنظمة الواجهات عبر figma (use figjam).
+- **`figma-use-motion`**: تشغيل وإدارة التصميم وأنظمة الواجهات عبر figma (use motion).
+- **`figma-use-slides`**: تشغيل وإدارة التصميم وأنظمة الواجهات والعروض التقديمية عبر figma (use slides).
+- **`figma-weave-workflows`**: أتمتة وربط خطوط المعالجة وسير العمل والتصميم وأنظمة الواجهات عبر figma (weave workflows).
 
-### `kling-ai` (3)
+### `invideo` — إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo (11)
 
-- **`kling-ai`**: Handle Kling AI / 可灵 requests in Antigravity, including prompt-only planning, missing-asset next steps, generation preparation and approved image/video creation. Route creative wor...
-- **`kling-ai-generate-image`**: Write or refine Kling AI image prompts, including prompt-only requests, or generate and edit images through the Kling AI MCP in Antigravity. Use for posters, product photography, p...
-- **`kling-ai-generate-video`**: Write Kling AI / 可灵 video prompts and storyboards, prepare video settings including HDR for approval, and submit authorized text-to-video, image-to-video, omni reference, keyframe,...
+- **`higgsfield-to-invideo`**: تحويل ومعالجة الفيديو عبر invideo (higgsfield to invideo).
+- **`hyperframes-to-invideo`**: تحويل ومعالجة «hyperframes to invideo» ضمن إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo.
+- **`invideo`**: إعداد وتخصيص الفيديو عبر invideo (invideo).
+- **`invideo-generate`**: إنشاء وبناء الصوتيات والمكالمات عبر invideo (generate).
+- **`invideo-media`**: فحص وتدقيق الصوتيات والمكالمات عبر invideo (media).
+- **`invideo-pipeline`**: أتمتة وربط خطوط المعالجة وسير العمل عبر invideo (pipeline).
+- **`invideo-timeline`**: تشغيل وإدارة «timeline» ضمن إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo.
+- **`magnific-to-invideo`**: تحويل ومعالجة الفيديو عبر invideo (magnific to invideo).
+- **`openedit-to-invideo`**: إرشاد ومراجعة «openedit to invideo» ضمن إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo.
+- **`remotion-to-invideo`**: تحويل ومعالجة «remotion to invideo» ضمن إنتاج وتحرير الفيديوهات بالذكاء الاصطناعي InVideo.
+- **`runway-to-invideo`**: تحويل ومعالجة الفيديو عبر invideo (runway to invideo).
 
-### `meshy` (1)
+### `kling-ai` — توليد الفيديو والصور بالذكاء الاصطناعي Kling AI (3)
 
-- **`meshy`**: Generates 3D models and reference images with Meshy (text to 3D, image to 3D, texturing) with explicit credit-cost confirmation, then downloads GLB, FBX, OBJ or USDZ files. Use whe...
+- **`kling-ai`**: إدارة وتنظيم الذكاء الاصطناعي والنماذج اللغوية عبر kling-ai (kling ai).
+- **`kling-ai-generate-image`**: إنشاء وبناء الصور والرسوميات والذكاء الاصطناعي والنماذج اللغوية عبر kling-ai (generate image).
+- **`kling-ai-generate-video`**: إنشاء وبناء الفيديو والذكاء الاصطناعي والنماذج اللغوية عبر kling-ai (generate video).
 
-### `mobbin` (4)
+### `meshy` — توليد النماذج ثلاثية الأبعاد بالذكاء الاصطناعي Meshy (1)
 
-- **`best-practices`**: Tells your agent what Mobbin can and can't do and how the Mobbin skills work together, so it picks the right one or says when Mobbin isn't the right tool. Read it first, before any...
-- **`plain-writing`**: Makes every report a Mobbin skill writes read like a person wrote it, in plain interface terms. Use only when a Mobbin skill writes prose for the user or asks for this skill by nam...
-- **`redesign-screen`**: Redesign any screen from patterns real apps ship. Share a screenshot, your code or a design file, and the skill finds how apps on Mobbin handle the same screen. Explore a few direc...
-- **`search`**: Gets better results from every Mobbin search, so the references match what you're working on. Use before every call to search_screens, search_flows or search_sections. Covers the t...
+- **`meshy`**: إنشاء وبناء الصور والرسوميات عبر meshy (meshy).
 
-### `tripo-3d` (1)
+### `mobbin` — استلهام أنماط واجهات التطبيقات والمواقع Mobbin (4)
 
-- **`tripo-3d`**: Plans and runs Tripo 3D generation and post-processing (text, image or multiview to 3D, texturing, rigging, animation, retopology, conversion) with explicit cost confirmation. Use ...
+- **`best-practices`**: إنشاء وبناء وكلاء الذكاء الاصطناعي عبر mobbin (best practices).
+- **`plain-writing`**: إنشاء وبناء «plain writing» ضمن استلهام أنماط واجهات التطبيقات والمواقع Mobbin.
+- **`redesign-screen`**: تشخيص وحل مشكلات «redesign screen» ضمن استلهام أنماط واجهات التطبيقات والمواقع Mobbin.
+- **`search`**: بحث واستخراج «search» ضمن استلهام أنماط واجهات التطبيقات والمواقع Mobbin.
+
+### `tripo-3d` — إنشاء مجسمات ثلاثية الأبعاد سريعة Tripo 3D (1)
+
+- **`tripo-3d`**: إنشاء وبناء النماذج ثلاثية الأبعاد عبر tripo-3d (tripo 3d).

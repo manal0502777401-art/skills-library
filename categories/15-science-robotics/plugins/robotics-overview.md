@@ -1,20 +1,20 @@
-# 📦 `robotics-overview`
+# 📦 `robotics-overview` — مدخل وتوجيه شامل لهندسة الروبوتات
 
-- **التصنيف:** 🔬 [العلوم والأبحاث الحيوية والروبوتات والتعليم](../README.md) (`Science, Biotech, Robotics & EdTech`)
-- **عدد المهارات:** 2
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 🔬 [العلوم والأبحاث الحيوية والروبوتات والتعليم](../README.md) (`Science, Biotech, Robotics & EdTech`)
+- **عدد المهارات:** 2 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `robotics-overview` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=robotics-overview)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`robotics-overview`** | 📦 إضافة | Overview and routing guide for the Antigravity Robotics plugin suite and CAD and Simulation plugin. Use when the user asks what robotics plugins exist, which robotics plugin to install for a task, or runs /robotics-overview. Don't use for executing a simulation, robot control, hardware design, or HRI task directly (use the matching domain plugin's skills). |
-| **`share-example`** | 📦 إضافة | Packages a real-robot or simulation demo (compact transcript.jsonl, final files, videos under 10 MB) into a scrubbed bundle with a pre-filled Show and tell GitHub Discussions URL. Use only when sharing a robotics example to GitHub Discussions. Don't use for creating repos, PRs, or issues. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`robotics-overview`** | إنشاء وبناء الروبوتات والتحكم عبر robotics-overview (overview). | عند الحاجة إلى إنشاء وبناء الروبوتات والتحكم | Overview and routing guide for the Antigravity Robotics plugin suite and CAD and Simulation plugin. Use when the user asks what robotics plu... |
+| **`share-example`** | تشغيل وإدارة الروبوتات والتحكم عبر robotics-overview (share example). | عند الحاجة إلى تشغيل وإدارة الروبوتات والتحكم | Packages a real-robot or simulation demo (compact transcript.jsonl, final files, videos under 10 MB) into a scrubbed bundle with a pre-fille... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة robotics-overview ضمن تصنيف العلوم والأبحاث الحيوية والروبوتات والتعليم لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة robotics-overview (مدخل وتوجيه شامل لهندسة الروبوتات) ضمن قسم العلوم والأبحاث الحيوية والروبوتات والتعليم لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

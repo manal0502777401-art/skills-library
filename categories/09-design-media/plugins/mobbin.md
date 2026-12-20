@@ -1,22 +1,22 @@
-# 📦 `mobbin`
+# 📦 `mobbin` — استلهام أنماط واجهات التطبيقات والمواقع Mobbin
 
-- **التصنيف:** 🎨 [التصميم والوسائط والفيديو والـ 3D](../README.md) (`Design, UI/UX, Video & 3D/CAD`)
-- **عدد المهارات:** 4
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 🎨 [التصميم والوسائط والفيديو والـ 3D](../README.md) (`Design, UI/UX, Video & 3D/CAD`)
+- **عدد المهارات:** 4 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `mobbin` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=mobbin)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`best-practices`** | 📦 إضافة | Tells your agent what Mobbin can and can't do and how the Mobbin skills work together, so it picks the right one or says when Mobbin isn't the right tool. Read it first, before any other Mobbin skill or tools, when the user asks about Mobbin or its connection, or starts a design task Mobbin could help with, including one that's too big or outside what Mobbin does. |
-| **`plain-writing`** | 📦 إضافة | Makes every report a Mobbin skill writes read like a person wrote it, in plain interface terms. Use only when a Mobbin skill writes prose for the user or asks for this skill by name; not for writing outside Mobbin skills. Removes the tells of AI-generated writing (em dashes, puffery, design buzzwords, rule-of-three, sign-offs) without changing a fact or adding one. |
-| **`redesign-screen`** | 📦 إضافة | Redesign any screen from patterns real apps ship. Share a screenshot, your code or a design file, and the skill finds how apps on Mobbin handle the same screen. Explore a few directions or fix specific problems, and see the evidence behind each change. You get a before and after image and a short report. The redesign stays in your own design system, and anything that already works is kept. Use whenever the user points at a screen, section, or component they have, or at a reference, a Mobbin result, one or more Mobbin collections or the screens they saved, and asks to redesign, improve, restyle, or rebuild it, or to see a few directions for it. |
-| **`search`** | 📦 إضافة | Gets better results from every Mobbin search, so the references match what you're working on. Use before every call to search_screens, search_flows or search_sections. Covers the tool, writing an effective query, the mode, pulling more results, and what to do when a search falls short. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`best-practices`** | إنشاء وبناء وكلاء الذكاء الاصطناعي عبر mobbin (best practices). | عند الحاجة إلى إنشاء وبناء وكلاء الذكاء الاصطناعي | Tells your agent what Mobbin can and can't do and how the Mobbin skills work together, so it picks the right one or says when Mobbin isn't t... |
+| **`plain-writing`** | إنشاء وبناء «plain writing» ضمن استلهام أنماط واجهات التطبيقات والمواقع Mobbin. | عند العمل على plain writing في mobbin | Makes every report a Mobbin skill writes read like a person wrote it, in plain interface terms. Use only when a Mobbin skill writes prose fo... |
+| **`redesign-screen`** | تشخيص وحل مشكلات «redesign screen» ضمن استلهام أنماط واجهات التطبيقات والمواقع Mobbin. | عند العمل على redesign screen في mobbin | Redesign any screen from patterns real apps ship. Share a screenshot, your code or a design file, and the skill finds how apps on Mobbin han... |
+| **`search`** | بحث واستخراج «search» ضمن استلهام أنماط واجهات التطبيقات والمواقع Mobbin. | عند العمل على search في mobbin | Gets better results from every Mobbin search, so the references match what you're working on. Use before every call to search_screens, searc... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة mobbin ضمن تصنيف التصميم والوسائط والفيديو والـ 3D لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة mobbin (استلهام أنماط واجهات التطبيقات والمواقع Mobbin) ضمن قسم التصميم والوسائط والفيديو والـ 3D لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

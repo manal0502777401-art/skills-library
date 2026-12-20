@@ -1,19 +1,19 @@
-# 📦 `github`
+# 📦 `github` — إدارة مستودعات GitHub وطلبات الدمج والمشاكل والأكشنز
 
-- **التصنيف:** 💻 [هندسة البرمجيات وجودة الكود و GitHub](../README.md) (`Software Engineering, QA & GitHub`)
-- **عدد المهارات:** 1
-- **الحالة:** ✅ مفعّلة (1)
+- **القسم:** 💻 [هندسة البرمجيات وجودة الكود و GitHub](../README.md) (`Software Engineering, QA & GitHub`)
+- **عدد المهارات:** 1 | **الحالة:** ✅ مفعّلة (1)
+- **فتح في الداش بورد:** [عرض مهارات `github` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=github)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`github`** | ✅ مفعّلة | Work with GitHub through the official gh CLI — pull requests (view, diff, checks, review, create, merge), issues, GitHub Actions runs and logs, releases, repos, code and issue search, and the raw REST/GraphQL API via gh api. Use when the user shares a github.com URL or an owner/repo reference, asks about a PR, issue, release, or repository on GitHub, references a project or codebase not present in the local workspace, wants CI on GitHub Actions debugged, or wants anything else done on GitHub. Don't use for Gerrit, GitLab, or Bitbucket. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`github`** | إدارة مستودعات GitHub وطلبات الدمج والمشاكل وGitHub Actions عبر gh CLI. | عند مراجعة PR أو فحص CI أو البحث والعمل على مستودعات GitHub | Work with GitHub through the official gh CLI — pull requests (view, diff, checks, review, create, merge), issues, GitHub Actions runs and lo... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة github ضمن تصنيف هندسة البرمجيات وجودة الكود و GitHub لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة github (إدارة مستودعات GitHub وطلبات الدمج والمشاكل والأكشنز) ضمن قسم هندسة البرمجيات وجودة الكود و GitHub لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

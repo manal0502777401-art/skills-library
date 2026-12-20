@@ -1,21 +1,21 @@
-# 📦 `zoho-desk-antigravity`
+# 📦 `zoho-desk-antigravity` — إدارة تذاكر الدعم الفني ومؤشرات SLA في Zoho Desk
 
-- **التصنيف:** ⚡ [الأتمتة والرسائل وخدمة العملاء](../README.md) (`Automation, Messaging & Support`)
-- **عدد المهارات:** 3
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** ⚡ [الأتمتة والرسائل وخدمة العملاء](../README.md) (`Automation, Messaging & Support`)
+- **عدد المهارات:** 3 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `zoho-desk-antigravity` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=zoho-desk-antigravity)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`support-specialist`** | 📦 إضافة | Respond to Zoho Desk Level 1 tickets using the company's published knowledge base. Resolve routine FAQs and policy questions, and escalate complex queries to a human agent. Use when drafting or sending a customer reply grounded in knowledge-base articles. |
-| **`ticket-prioritization`** | 📦 إضافة | Analyze Zoho Desk tickets to determine customer intent, urgency, and business impact, then recommend or update High, Medium, or Low priority. Use for ticket triage and priority assignment. |
-| **`zoho-desk-followup-sla`** | 📦 إضافة | Find and prioritize Zoho Desk tickets that need follow-up - awaiting customer response, idle, overdue, approaching SLA or due dates, or blocked by unresolved dependencies - and recommend reminder and escalation timing. Use whenever the user asks which tickets are overdue, stale, pending, at risk of breaching SLA, waiting on customers, need reminders, or asks for a daily or weekly follow-up list. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`support-specialist`** | تشخيص وحل مشكلات تذاكر الدعم الفني عبر zoho-desk (support specialist). | عند الحاجة إلى تشخيص وحل مشكلات تذاكر الدعم الفني | Respond to Zoho Desk Level 1 tickets using the company's published knowledge base. Resolve routine FAQs and policy questions, and escalate c... |
+| **`ticket-prioritization`** | تشخيص وحل مشكلات تذاكر الدعم الفني عبر zoho-desk (ticket prioritization). | عند الحاجة إلى تشخيص وحل مشكلات تذاكر الدعم الفني | Analyze Zoho Desk tickets to determine customer intent, urgency, and business impact, then recommend or update High, Medium, or Low priority... |
+| **`zoho-desk-followup-sla`** | بحث واستخراج اتفاقيات مستوى الخدمة SLA عبر zoho-desk (desk followup sla). | عند الحاجة إلى بحث واستخراج اتفاقيات مستوى الخدمة SLA | Find and prioritize Zoho Desk tickets that need follow-up - awaiting customer response, idle, overdue, approaching SLA or due dates, or bloc... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة zoho-desk-antigravity ضمن تصنيف الأتمتة والرسائل وخدمة العملاء لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة zoho-desk-antigravity (إدارة تذاكر الدعم الفني ومؤشرات SLA في Zoho Desk) ضمن قسم الأتمتة والرسائل وخدمة العملاء لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

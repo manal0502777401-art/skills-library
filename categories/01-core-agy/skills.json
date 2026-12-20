@@ -13,7 +13,15 @@
       "builtin",
       "forge-agent-lens",
       "google-antigravity-sdk"
-    ]
+    ],
+    "folder": "categories/01-core-agy",
+    "guide_ar": "يضم هذا القسم المهارات الأساسية المدمجة في منصة Antigravity لبناء واجهات تفاعلية، تهيئة بيئات العمل، إنشاء وتخصيص مهارات وقواعد جديدة، ونشر التطبيقات.",
+    "when_to_use_ar": [
+      "عند الرغبة في إنشاء مهارة جديدة (SKILL.md) أو قاعدة أو تخصيص سلوك الوكيل.",
+      "عند بناء لوحات تحكم أو رسوم تفاعلية (Generative UI) أو تهيئة بيئة مشروع جديد.",
+      "عند الاستفسار عن ميزات Antigravity أو نشر تطبيق سحابي سريع."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/01-core-agy"
   },
   "skills": [
     {
@@ -23,7 +31,11 @@
       "description": "Comprehensive guide and reference for the Antigravity Customization System. Use to explain how customizations work, their loading priority, discovery mechanisms, and to guide the creation of skills, rules, plugins, hooks, and MCP servers.",
       "source": "builtin",
       "status": "active",
-      "category": "core-agy"
+      "category": "core-agy",
+      "summary_ar": "دليل تخصيص Antigravity وبناء المهارات والقواعد والـ Hooks والـ MCP.",
+      "use_case_ar": "عند رغبتك في إنشاء مهارة جديدة أو تخصيص سلوك الوكيل",
+      "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
+      "github_file": "categories/01-core-agy/plugins/builtin.md"
     },
     {
       "id": "builtin/antigravity-guide",
@@ -32,7 +44,11 @@
       "description": "Guide and live docs workflow for Google Antigravity (AGY, `agy` CLI, App, IDE, extensions, Python SDK). Activate for questions on Antigravity features, models, sign-in, plans, Google Workspace, Gemini for business (Team Standard and Team Premium), pay-as-you-go (PAYG), pricing, billing, quotas, AI credits, upgrades, releases, or customizations—including short names (\"Neon\", \"Carbon\", \"Hydrogen\", \"Orchestrator\") when asking about models or plans, not unrelated products like Neon Postgres.",
       "source": "builtin",
       "status": "active",
-      "category": "core-agy"
+      "category": "core-agy",
+      "summary_ar": "مرجع رسمي لميزات Antigravity والنماذج والخطط والأسعار وواجهة CLI.",
+      "use_case_ar": "عند الاستفسار عن ميزات أو إعدادات أو خطط Antigravity",
+      "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
+      "github_file": "categories/01-core-agy/plugins/builtin.md"
     },
     {
       "id": "builtin/env-setup",
@@ -41,7 +57,11 @@
       "description": "Inspects the repository or pinned project files and Drive resources, installs dependencies and tools in the cloud environment, verifies builds or tests, and saves a repeatable setup script or project skill.",
       "source": "builtin",
       "status": "active",
-      "category": "core-agy"
+      "category": "core-agy",
+      "summary_ar": "فحص المشروع وتثبيت المتطلبات والحزم والتحقق من البناء والاختبارات.",
+      "use_case_ar": "عند بدء العمل على مستودع جديد أو تهيئة بيئة التشغيل",
+      "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
+      "github_file": "categories/01-core-agy/plugins/builtin.md"
     },
     {
       "id": "builtin/generative_ui",
@@ -50,7 +70,11 @@
       "description": "How to render rich interactive HTML widgets inline in the chat or as standalone artifacts. Use this skill when you want to show the user diagrams, data visualizations, interactive controls, educational walkthroughs, or any rich visual content beyond plain text and markdown.",
       "source": "builtin",
       "status": "active",
-      "category": "core-agy"
+      "category": "core-agy",
+      "summary_ar": "إنشاء واجهات ورسوم بيانية ولوحات تحكم HTML تفاعلية غنية.",
+      "use_case_ar": "عند طلب لوحة تحكم أو رسم توضيحي أو أداة تفاعلية",
+      "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
+      "github_file": "categories/01-core-agy/plugins/builtin.md"
     },
     {
       "id": "builtin/migrate-workflows",
@@ -59,7 +83,11 @@
       "description": "Automatically migrate legacy workflows to modern skills across global and workspace configurations. Scans for existing workflows, creates target SKILL.md files, and safely archives old workflow files.",
       "source": "builtin",
       "status": "active",
-      "category": "core-agy"
+      "category": "core-agy",
+      "summary_ar": "تحويل تدفقات العمل القديمة (Workflows) تلقائياً إلى مهارات SKILL.md حديثة.",
+      "use_case_ar": "عند ترقية ملفات workflows قديمة إلى نظام المهارات الجديد",
+      "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
+      "github_file": "categories/01-core-agy/plugins/builtin.md"
     },
     {
       "id": "builtin/web-app-development",
@@ -68,7 +96,11 @@
       "description": "Build or restyle web apps, websites, landing pages, and UI. Use for HTML/CSS/JS, Next.js/Vite/React scaffolding, or improving a page's design, styling, or layout.",
       "source": "builtin",
       "status": "active",
-      "category": "core-agy"
+      "category": "core-agy",
+      "summary_ar": "تصميم وبناء وتطوير تطبيقات وصفحات الويب الحديثة بـ HTML/React/Next.js.",
+      "use_case_ar": "عند بناء موقع أو تطبيق ويب أو تحسين تصميم واجهة",
+      "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
+      "github_file": "categories/01-core-agy/plugins/builtin.md"
     },
     {
       "id": "antigravity-apps/deploy-app",
@@ -77,7 +109,11 @@
       "description": "Deploy full-stack web apps to Cloud Run, map free .cloud.run custom domains, and configure Firestore and Firebase Auth Google Sign-In using gcloud alpha.",
       "source": "plugin",
       "status": "catalog",
-      "category": "core-agy"
+      "category": "core-agy",
+      "summary_ar": "نشر وإطلاق النشر والـ CI/CD عبر antigravity-apps (deploy app).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق النشر والـ CI/CD",
+      "plugin_ar": "تطبيقات ونشر Antigravity السحابية",
+      "github_file": "categories/01-core-agy/plugins/antigravity-apps.md"
     },
     {
       "id": "antigravity-apps/manage-project",
@@ -86,7 +122,11 @@
       "description": "Select an existing Google Cloud project, provision an isolated zero-card Starter Tier sandbox, or upgrade a Starter Tier project to standard billing via gcloud alpha.",
       "source": "plugin",
       "status": "catalog",
-      "category": "core-agy"
+      "category": "core-agy",
+      "summary_ar": "إدارة وتنظيم بيئات التشغيل المعزولة Sandbox عبر antigravity-apps (manage project).",
+      "use_case_ar": "عند الحاجة إلى إدارة وتنظيم بيئات التشغيل المعزولة Sandbox",
+      "plugin_ar": "تطبيقات ونشر Antigravity السحابية",
+      "github_file": "categories/01-core-agy/plugins/antigravity-apps.md"
     },
     {
       "id": "builtin/run-workflow",
@@ -95,7 +135,11 @@
       "description": "How to write and run a dynamic workflow script with the `run_workflow` tool: a Python script that orchestrates many agents with `agent`, `parallel`, `pipeline`, and `phase`. Use when a task splits into many independent or staged pieces of agent work (fan out over files, modules, bugs, or review angles, then aggregate), or when the user asks for a workflow. Don't use for a single delegated task (use a subagent) or for legacy workflow files (see migrate-workflows).",
       "source": "builtin",
       "status": "builtin_internal",
-      "category": "core-agy"
+      "category": "core-agy",
+      "summary_ar": "تشغيل وتنفيذ تدفقات العمل المعرّفة خطوة بخطوة داخل مساحة العمل.",
+      "use_case_ar": "عند تشغيل workflow محفوظ مسبقاً في المشروع",
+      "plugin_ar": "المهارات المدمجة الأساسية في Antigravity",
+      "github_file": "categories/01-core-agy/plugins/builtin.md"
     },
     {
       "id": "forge-agent-lens/agent-lens-setup",
@@ -104,7 +148,11 @@
       "description": "Verify, configure, or troubleshoot the CoreWeave Forge Agent Lens plugin, which sends each Antigravity turn to Agent Lens as a trace. Use when the user asks to check their Agent Lens setup, turn content capture on or off, or find out why traces are missing. Don't use for general coding, for adding tracing to the user's own application, or for W&B questions unrelated to this plugin.",
       "source": "plugin",
       "status": "catalog",
-      "category": "core-agy"
+      "category": "core-agy",
+      "summary_ar": "إعداد وتخصيص وكلاء الذكاء الاصطناعي عبر forge-agent-lens (agent lens setup).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "تتبع ومراقبة جلسات الوكيل عبر Forge Agent Lens",
+      "github_file": "categories/01-core-agy/plugins/forge-agent-lens.md"
     },
     {
       "id": "google-antigravity-sdk/google-antigravity-sdk",
@@ -113,7 +161,11 @@
       "description": "Design, implement, and debug autonomous AI agents and multi-agent systems using the Google Antigravity (AGY) SDK. ACTIVATE this skill when the user wants to create, configure, or orchestrate Google Antigravity agents.",
       "source": "plugin",
       "status": "catalog",
-      "category": "core-agy"
+      "category": "core-agy",
+      "summary_ar": "تشخيص وحل مشكلات حزمة التطوير SDK عبر google-sdk (antigravity sdk).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات حزمة التطوير SDK",
+      "plugin_ar": "حزمة تطوير Antigravity SDK",
+      "github_file": "categories/01-core-agy/plugins/google-antigravity-sdk.md"
     }
   ]
 }

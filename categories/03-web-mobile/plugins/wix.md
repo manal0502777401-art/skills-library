@@ -1,25 +1,25 @@
-# 📦 `wix`
+# 📦 `wix` — بناء وإدارة مواقع وتطبيقات متاجر Wix
 
-- **التصنيف:** 🌐 [تطوير الويب وتطبيقات الجوال والألعاب](../README.md) (`Web, Mobile & Game Development`)
-- **عدد المهارات:** 7
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 🌐 [تطوير الويب وتطبيقات الجوال والألعاب](../README.md) (`Web, Mobile & Game Development`)
+- **عدد المهارات:** 7 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `wix` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=wix)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`wix-app`** | 📦 إضافة | Build and review Wix CLI app extensions — dashboard pages, modals, plugins, menu plugins, custom element widgets, Editor React components, site plugins, embedded scripts, context providers, function libraries, lightbox (popup) behavior, page onLoad contexts, backend APIs, backend events, service plugins, data collections, and App Market readiness. Use when building ANY feature or extension for a Wix CLI app or preparing a Wix app for App Market review. Triggers on: add, build, create, implement, help me, dashboard, widget, plugin, backend, API, event, collection, embedded script, service plugin, Editor React component, context provider, function library, onLoad, on page load, checkout, shipping, tax, discount, SPI, CMS, schema, tracking, popup, lightbox, admin panel, menu item, modal, validate, test, verify, register extension, App Market, app review, submission readiness. |
-| **`wix-design-system`** | 📦 إضافة | Wix Design System component reference. Use when building UI with @wix/design-system, choosing components, checking props and examples, or writing tests with component testkits. Triggers on "what component", "how do I make", "WDS", "show me props", "testkit", "driver", or component names like Button, Card, Modal, Box, Text. |
-| **`wix-docs`** | 📦 إضافة | Look up the Wix API/SDK documentation to confirm an exact endpoint, HTTP method, request/response shape, field, enum, or error before writing Wix code — never guess a Wix API from memory. A lookup is a short flow: find the right page, then read it. Two ways: (1) plain `curl` (zero dependencies) — find a page by **semantic search** (`POST /mcp-docs-search/v1/docs/search`, natural-language `{ search_term, document_type(s) }`, incl. the SKILLS recipe corpus for multi-step workflows) **or by browsing** a docs portal as a menu — a structured, typed, counted browse of the REST, SDK, CLI, Build Apps, and Headless portals (`POST /mcp-docs-search/v1/docs/menu/browse`), or the `.md` menu tree from the `llms.txt` root for any surface — then read the page by appending `.md` to its URL; (2) the Wix MCP doc tools when present. Triggers: look up a Wix API, find the Wix endpoint/method, confirm a Wix request body or field, verify a Wix API shape, explore Wix docs, which Wix API do I call, read a Wix method schema. |
-| **`wix-headless-kit`** | 📦 إضافة | Builds new Wix sites or puts the user's own site online, with or without a Wix account. The pages are code in any web technology, and Wix runs the backend. Adds working business features from ready-made Wix code: a store, bookings, a blog, members and more. Use when the user wants a site on Wix or wants their site online, or asks for Wix Headless. Managing an existing site's products, bookings or other data belongs to wix-manage. |
-| **`wix-manage`** | 📦 إضافة | REST recipes to configure and manage a Wix site's business solutions — stores, bookings, donations, payments, CMS, and more — and to publish HTML, CSS and JavaScript files as a live Wix site, with or without a Wix account. Open the matching recipe for the exact endpoint, method, and payload before calling — never guess a Wix API, never write Wix dashboard URL from memory. Routes to: automations, stores, bookings, donations, get-paid, CMS, contacts, forms, media, app-installation, custom-apps, pricing-plans, restaurants, ricos rich-content, sites, studio-workspace, blog, calendar, domains, events, site-properties, ecommerce, marketing, online-programs, google-ads, google-business-profile, analytics, accessibility, seo, dashboard-navigation. |
-| **`wix-readme`** | 📦 إضافة | What the Wix plugin holds and how to work with Wix through it: the flow the Wix MCP README returns, an index of the plugin's skills with what each does, and the Wix MCP tools with what each does. Use when the plugin was just installed or when the user asks what the Wix plugin can do or which skill or tool fits a task. |
-| **`wix-studio-two`** | 📦 إضافة | Create a Wix Studio Two site, including a new site the user calls Wix Studio, Studio Two or Studio 2, or build on an existing one by chat, with no local setup - its pages, sections, text, images, colors or layout - or import, copy or move a Studio Two site or another project's pages into a new or existing one. The site's code is exported to a remote machine, edited and previewed there, and saved to Wix when the user asks. Not for existing sites built in the Wix Editor or Studio 1, not for headless sites, which belong to wix-headless-kit, and not for products, bookings, blog posts or other business data, which belong to wix-manage, and not for publishing HTML files or a static build the user already has, which belongs to wix-headless-kit. Never publishes. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`wix-app`** | فحص وتدقيق مواقع وتطبيقات Wix عبر wix (app). | عند الحاجة إلى فحص وتدقيق مواقع وتطبيقات Wix | Build and review Wix CLI app extensions — dashboard pages, modals, plugins, menu plugins, custom element widgets, Editor React components, s... |
+| **`wix-design-system`** | إنشاء وبناء التصميم وأنظمة الواجهات ومواقع وتطبيقات Wix عبر wix (design system). | عند الحاجة إلى إنشاء وبناء التصميم وأنظمة الواجهات ومواقع وتطبيقات Wix | Wix Design System component reference. Use when building UI with @wix/design-system, choosing components, checking props and examples, or wr... |
+| **`wix-docs`** | فحص وتدقيق المستندات والتوثيق ومواقع وتطبيقات Wix عبر wix (docs). | عند الحاجة إلى فحص وتدقيق المستندات والتوثيق ومواقع وتطبيقات Wix | Look up the Wix API/SDK documentation to confirm an exact endpoint, HTTP method, request/response shape, field, enum, or error before writin... |
+| **`wix-headless-kit`** | إدارة وتنظيم مواقع وتطبيقات Wix عبر wix (headless kit). | عند الحاجة إلى إدارة وتنظيم مواقع وتطبيقات Wix | Builds new Wix sites or puts the user's own site online, with or without a Wix account. The pages are code in any web technology, and Wix ru... |
+| **`wix-manage`** | إدارة وتنظيم مواقع وتطبيقات Wix عبر wix (manage). | عند الحاجة إلى إدارة وتنظيم مواقع وتطبيقات Wix | REST recipes to configure and manage a Wix site's business solutions — stores, bookings, donations, payments, CMS, and more — and to publish... |
+| **`wix-readme`** | تشغيل وإدارة المستندات والتوثيق ومواقع وتطبيقات Wix عبر wix (readme). | عند الحاجة إلى تشغيل وإدارة المستندات والتوثيق ومواقع وتطبيقات Wix | What the Wix plugin holds and how to work with Wix through it: the flow the Wix MCP README returns, an index of the plugin's skills with wha... |
+| **`wix-studio-two`** | إنشاء وبناء مواقع وتطبيقات Wix عبر wix (studio two). | عند الحاجة إلى إنشاء وبناء مواقع وتطبيقات Wix | Create a Wix Studio Two site, including a new site the user calls Wix Studio, Studio Two or Studio 2, or build on an existing one by chat, w... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة wix ضمن تصنيف تطوير الويب وتطبيقات الجوال والألعاب لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة wix (بناء وإدارة مواقع وتطبيقات متاجر Wix) ضمن قسم تطوير الويب وتطبيقات الجوال والألعاب لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

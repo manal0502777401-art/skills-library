@@ -1,25 +1,25 @@
-# 📦 `mongodb-atlas`
+# 📦 `mongodb-atlas` — قاعدة البيانات الوثائقية السحابية MongoDB Atlas
 
-- **التصنيف:** 🗄️ [البيانات وقواعد البيانات والتحليلات](../README.md) (`Data, Databases & Analytics`)
-- **عدد المهارات:** 7
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 🗄️ [البيانات وقواعد البيانات والتحليلات](../README.md) (`Data, Databases & Analytics`)
+- **عدد المهارات:** 7 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `mongodb-atlas` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=mongodb-atlas)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`mongodb-atlas-stream-processing`** | 📦 إضافة | Manages MongoDB Atlas Stream Processing (ASP) workflows. Handles workspace provisioning, data source/sink connections, processor lifecycle operations, debugging diagnostics, and tier sizing. Supports Kafka, Atlas clusters, S3, HTTPS, and Lambda integrations for streaming data workloads and event processing. NOT for general MongoDB queries or Atlas cluster management. Requires MongoDB MCP Server with Atlas API credentials. |
-| **`mongodb-connection`** | 📦 إضافة | Optimize MongoDB client connection configuration (pools, timeouts, patterns) for any supported driver language. Use this skill when working/updating/reviewing on functions that instantiate or configure a MongoDB client (eg, when calling `connect()`), configuring connection pools, troubleshooting connection errors (ECONNREFUSED, timeouts, pool exhaustion), optimizing performance issues related to connections. This includes scenarios like building serverless functions with MongoDB, creating API endpoints that use MongoDB, optimizing high-traffic MongoDB applications, creating long-running tasks and concurrency, or debugging connection-related failures. |
-| **`mongodb-natural-language-querying`** | 📦 إضافة | Generate read-only MongoDB queries (find) or aggregation pipelines using natural language, with collection schema context and sample documents. Use this skill whenever the user asks to write, create, or generate MongoDB queries, wants to filter/query/aggregate data in MongoDB, asks "how do I query...", needs help with query syntax, or discusses finding/filtering/grouping MongoDB documents. Also use for translating SQL-like requests to MongoDB syntax. Does NOT handle Atlas Search ($search operator), vector/semantic search ($vectorSearch operator), fuzzy matching, autocomplete indexes, or relevance scoring - use search-and-ai for those. Does NOT analyze or optimize existing queries - use mongodb-query-optimizer for that. Does NOT handle aggregation pipelines that involve write operations. Requires MongoDB MCP server. |
-| **`mongodb-qe-size-estimation`** | 📦 إضافة | Estimates the storage and memory impact of encrypting fields in collections with Queryable Encryption (QE) enabled. Do NOT use for collections that use Client-Side Field Level Encryption (CSFLE) instead of QE. |
-| **`mongodb-query-optimizer`** | 📦 إضافة | Help with MongoDB query optimization and indexing. Use only when the user asks for optimization or performance: "How do I optimize this query?", "How do I index this?", "Why is this query slow?", "Can you fix my slow queries?", "What are the slow queries on my cluster?", etc. Do not invoke for general MongoDB query writing unless user asks for performance or index help. Prefer indexing as optimization strategy. Use MongoDB MCP when available. |
-| **`mongodb-schema-design`** | 📦 إضافة | MongoDB schema design patterns and anti-patterns. Use when designing data models, reviewing schemas, migrating from SQL, or troubleshooting performance issues caused by schema problems. Triggers on "design schema", "embed vs reference", "MongoDB data model", "schema review", "unbounded arrays", "one-to-many", "tree structure", "16MB limit", "schema validation", "JSON Schema", "time series", "schema migration", "polymorphic", "TTL", "data lifecycle", "archive", "index explosion", "unnecessary indexes", "approximation pattern", "document versioning". |
-| **`mongodb-search-and-ai`** | 📦 إضافة | Covers everything about search in MongoDB: Atlas Search (full-text), Vector Search (semantic), and Hybrid Search. Use this skill for ANY question about MongoDB search, including open-ended and explanatory ones asked before the user has any data or use case — 'how does search work in MongoDB?', 'I'm new to MongoDB search, where do I start?', 'what's the difference between Atlas Search and Vector Search?', 'which search type should I use?', 'what is vector search?', 'how does automated embedding work?', 'can you explain hybrid search?'. Do not answer these from general knowledge; use this skill. Also use to build search features: full-text queries, autocomplete, fuzzy matching, faceted search, semantic similarity, embeddings, RAG, text containment or substring matching ('contains', 'includes'), case-insensitive or multi-field text search, and filtering across many fields. Provides workflows for choosing a search type, creating indexes, writing queries, and optimizing performance via the MongoDB MCP server. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`mongodb-atlas-stream-processing`** | تشغيل وإدارة قواعد البيانات عبر mongodb-atlas (stream processing). | عند الحاجة إلى تشغيل وإدارة قواعد البيانات | Manages MongoDB Atlas Stream Processing (ASP) workflows. Handles workspace provisioning, data source/sink connections, processor lifecycle o... |
+| **`mongodb-connection`** | إعداد وتخصيص قواعد البيانات عبر mongodb-atlas (connection). | عند الحاجة إلى إعداد وتخصيص قواعد البيانات | Optimize MongoDB client connection configuration (pools, timeouts, patterns) for any supported driver language. Use this skill when working/... |
+| **`mongodb-natural-language-querying`** | إنشاء وبناء قواعد البيانات عبر mongodb-atlas (natural language querying). | عند الحاجة إلى إنشاء وبناء قواعد البيانات | Generate read-only MongoDB queries (find) or aggregation pipelines using natural language, with collection schema context and sample documen... |
+| **`mongodb-qe-size-estimation`** | تشغيل وإدارة قواعد البيانات عبر mongodb-atlas (qe size estimation). | عند الحاجة إلى تشغيل وإدارة قواعد البيانات | Estimates the storage and memory impact of encrypting fields in collections with Queryable Encryption (QE) enabled. Do NOT use for collectio... |
+| **`mongodb-query-optimizer`** | بحث واستخراج قواعد البيانات والاستعلامات وSQL عبر mongodb-atlas (query optimizer). | عند الحاجة إلى بحث واستخراج قواعد البيانات والاستعلامات وSQL | Help with MongoDB query optimization and indexing. Use only when the user asks for optimization or performance: "How do I optimize this quer... |
+| **`mongodb-schema-design`** | إنشاء وبناء قواعد البيانات عبر mongodb-atlas (schema design). | عند الحاجة إلى إنشاء وبناء قواعد البيانات | MongoDB schema design patterns and anti-patterns. Use when designing data models, reviewing schemas, migrating from SQL, or troubleshooting ... |
+| **`mongodb-search-and-ai`** | بحث واستخراج قواعد البيانات والذكاء الاصطناعي والنماذج اللغوية عبر mongodb-atlas (search and ai). | عند الحاجة إلى بحث واستخراج قواعد البيانات والذكاء الاصطناعي والنماذج اللغوية | Covers everything about search in MongoDB: Atlas Search (full-text), Vector Search (semantic), and Hybrid Search. Use this skill for ANY que... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة mongodb-atlas ضمن تصنيف البيانات وقواعد البيانات والتحليلات لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة mongodb-atlas (قاعدة البيانات الوثائقية السحابية MongoDB Atlas) ضمن قسم البيانات وقواعد البيانات والتحليلات لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

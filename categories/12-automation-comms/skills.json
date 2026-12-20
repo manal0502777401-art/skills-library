@@ -15,7 +15,15 @@
       "sinch",
       "zapier",
       "zoho-desk-antigravity"
-    ]
+    ],
+    "folder": "categories/12-automation-comms",
+    "guide_ar": "أتمتة العمليات وربط التطبيقات بدون تعقيد (n8n / Zapier)، إرسال الرسائل والاتصالات (Sinch / Bird)، وإدارة تذاكر الدعم وخدمة العملاء (Intercom / Zoho Desk).",
+    "when_to_use_ar": [
+      "عند بناء تدفقات أتمتة تلقائية تربط التطبيقات عبر n8n أو Zapier.",
+      "عند إرسال رسائل SMS أو WhatsApp أو بريد وفحص سجل الإيميل عبر Sinch أو Bird.",
+      "عند تنظيم تذاكر الدعم الفني وأولويات العملاء ومؤشرات SLA عبر Intercom أو Zoho Desk."
+    ],
+    "github_url": "https://github.com/manal0502777401-art/skills-library/tree/main/categories/12-automation-comms"
   },
   "skills": [
     {
@@ -25,7 +33,11 @@
       "description": "Use when operating Bird through the bird CLI to preview or send messages, inspect or manage API resources, manage Inbox Insights and Automatic Email Seeding, or onboard an account; excludes client development.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "فحص وتدقيق أوامر سطر الأوامر CLI عبر bird (cli).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق أوامر سطر الأوامر CLI",
+      "plugin_ar": "إدارة المراسلات وفحص مصداقية البريد الإلكتروني Bird",
+      "github_file": "categories/12-automation-comms/plugins/bird.md"
     },
     {
       "id": "bird/email-audit",
@@ -34,7 +46,11 @@
       "description": "Use when auditing a live domain's email authentication or spam-delivery problems involving DMARC, SPF, DKIM, BIMI, or MX; single-record drafts use bird validators.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "فحص وتدقيق البريد الإلكتروني عبر bird (email audit).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق البريد الإلكتروني",
+      "plugin_ar": "إدارة المراسلات وفحص مصداقية البريد الإلكتروني Bird",
+      "github_file": "categories/12-automation-comms/plugins/bird.md"
     },
     {
       "id": "intercom/customer-360",
@@ -43,7 +59,11 @@
       "description": "Build a comprehensive customer profile from Intercom data, including conversation history, account context, and interaction timeline. Use when the user asks to \"look up a customer\", \"customer profile\", \"customer 360\", \"tell me about this customer\", \"summarize a customer's history\", or provides a customer email or company name and wants a full picture.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إنشاء وبناء العملاء وجهات الاتصال عبر intercom (customer 360).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء العملاء وجهات الاتصال",
+      "plugin_ar": "دعم العملاء والمحادثات ومركز المساعدة Intercom",
+      "github_file": "categories/12-automation-comms/plugins/intercom.md"
     },
     {
       "id": "intercom/install-cli",
@@ -52,7 +72,11 @@
       "description": "Install and authenticate the Intercom CLI (`@intercom/cli`) — a command-line tool for managing Intercom workspaces, designed for both human operators and AI agents. Use when the user asks to \"install the Intercom CLI\", \"set up the intercom command\", \"install @intercom/cli\", or wants shell access to their Intercom workspace.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إعداد وتخصيص أوامر سطر الأوامر CLI عبر intercom (install cli).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص أوامر سطر الأوامر CLI",
+      "plugin_ar": "دعم العملاء والمحادثات ومركز المساعدة Intercom",
+      "github_file": "categories/12-automation-comms/plugins/intercom.md"
     },
     {
       "id": "intercom/install-messenger",
@@ -61,7 +85,11 @@
       "description": "Install the Intercom Messenger on a website or web application with secure JWT-based identity verification. Generates backend and frontend code for React, Next.js, Vue.js, Angular, Ember, and plain JavaScript. Supports Node.js, Python (Flask/Django), PHP, and Ruby backends. Use when the user asks to \"install Intercom\", \"add the Intercom Messenger\", \"set up Intercom chat widget\", \"add customer chat to my website\", or \"integrate Intercom\".",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إعداد وتخصيص المصادقة والهوية والصلاحيات عبر intercom (install messenger).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص المصادقة والهوية والصلاحيات",
+      "plugin_ar": "دعم العملاء والمحادثات ومركز المساعدة Intercom",
+      "github_file": "categories/12-automation-comms/plugins/intercom.md"
     },
     {
       "id": "intercom/intercom-analysis",
@@ -70,7 +98,11 @@
       "description": "Analyze Intercom conversations to identify support patterns, investigate customer issues, and look up contacts and companies. Use when the user asks to \"analyze conversations\", \"find support patterns\", \"search Intercom\", \"look up a customer\", \"investigate a customer issue\", \"check contact info\", or asks questions about their Intercom data.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "فحص وتدقيق العملاء وجهات الاتصال عبر intercom (analysis).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق العملاء وجهات الاتصال",
+      "plugin_ar": "دعم العملاء والمحادثات ومركز المساعدة Intercom",
+      "github_file": "categories/12-automation-comms/plugins/intercom.md"
     },
     {
       "id": "n8n-skills/n8n-agents-official",
@@ -79,7 +111,11 @@
       "description": "Use when the user wants an agent, assistant, or bot in n8n, or is building, editing, testing, publishing, or debugging a first-class n8n Agent. Covers choosing an Agent vs a workflow vs the AI Agent node, the Agent MCP tools (create_agent, mutate_agent, validate_agent, call_agent, publish_agent, update_agent_integration), Agent config JSON, tools and approvals, skills, sub-agents, model routing, knowledge files, vector stores, memory and sessions, Slack / Telegram / Discord / Linear / n8n Chat channels, scheduled tasks, the Message an Agent node, and reading Agent sessions and traces. Triggers on \"build me an agent\", \"assistant\", \"chatbot\", \"Slack bot\", \"Telegram bot\", \"agent skills\", \"sub-agent\", \"knowledge base\", \"agent memory\", \"session\", \"Message an Agent\", \"publish the agent\", or any Agent tool call.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "نشر وإطلاق وكلاء الذكاء الاصطناعي عبر n8n (agents official).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/n8n-ai-nodes-official",
@@ -88,7 +124,11 @@
       "description": "Use when building or editing AI inside an n8n workflow: the AI Agent node, Text Classifier, Information Extractor, Sentiment Analysis, Summarization Chain, Basic LLM Chain, embeddings, vector stores, single one-shot LLM calls, or AI media generation (image / audio / video) via the native LangChain provider nodes. Also when a first-class n8n Agent can''t do the job: trigger data mapped exactly into tool parameters, or memory shared across workflows. Triggers on any `@n8n/n8n-nodes-langchain.*` node, \"AI Agent node\", \"LLM with tools\", \"tool calling\", \"fromAi\", \"system prompt\", \"memory window\", \"structured output\", \"outputParser\", \"RAG\", \"vector store\", \"embeddings\", \"classify with AI\", \"extract fields with LLM\", \"sentiment analysis\", \"summarize with LLM\", \"single LLM call\", chat triggers with files, Slack / Discord / Teams / Telegram bot workflows, AI image / video / audio generation, or any multi-turn or one-shot LLM step in a workflow.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "بحث واستخراج الذكاء الاصطناعي والنماذج اللغوية عبر n8n (ai nodes official).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج الذكاء الاصطناعي والنماذج اللغوية",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/n8n-binary-and-data-official",
@@ -97,7 +137,11 @@
       "description": "Use when handling files, images, attachments, or binary data in n8n, OR when an AI agent needs to take a user-uploaded file as tool input or return a generated file. For Data Tables (schemas, dedup, persistent state), see the separate n8n-data-tables-official skill. Triggers on \"file\", \"image\", \"PDF\", \"attachment\", \"binary\", \"upload\", \"download\", chat trigger with files, agent tool that needs a file, vision/multimodal, or any handling of non-JSON file data.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "أتمتة وربط الصور والرسوميات عبر n8n (binary and data official).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط الصور والرسوميات",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/n8n-code-nodes-official",
@@ -106,7 +150,11 @@
       "description": "Use when the user reaches for a Code node, mentions writing JavaScript or Python in n8n, or any custom logic comes up in workflow design. Triggers on \"Code node\", \"Code\", \"JavaScript\", \"Python\", \"custom logic\", \"transform data\", \"$input\", \"$json transformation\", \"loop in code\", \"write a function\", or any time the obvious answer seems to be \"just put it in code.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إنشاء وبناء خطوط المعالجة وسير العمل عبر n8n (code nodes official).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء خطوط المعالجة وسير العمل",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/n8n-credentials-and-security-official",
@@ -115,7 +163,11 @@
       "description": "Use when handling any auth, API keys, tokens, OAuth, bearer tokens, basic auth, or secret values in n8n workflows. Triggers on \"API key\", \"token\", \"bearer\", \"OAuth\", \"secret\", \"auth\", \"credentials\", \"Authorization header\", \"x-api-key\", or any node configuration that mentions a third-party service.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الأمن السيبراني والثغرات عبر n8n (credentials and security official).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الأمن السيبراني والثغرات",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/n8n-data-tables-official",
@@ -124,7 +176,11 @@
       "description": "Use when working with n8n's built-in Data Tables, designing schemas, inserting/updating/upserting rows, deduping, or querying. Triggers on \"Data Table\", \"data table\", `n8n-nodes-base.dataTable`, \"dedup\", \"idempotency\", \"lookup\", \"persistent state\", \"store across executions\", or any schema design discussion inside n8n.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إنشاء وبناء قواعد البيانات عبر n8n (data tables official).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء قواعد البيانات",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/n8n-debugging-official",
@@ -133,7 +189,11 @@
       "description": "Use when an n8n workflow isn't working, errors appear, results don't match what was expected, or the user says \"this isn't working.\" Triggers on errors, unexpected output, \"it's not working\", \"why is this happening\", \"the workflow stopped\", failure investigation, or any debugging context.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "أتمتة وربط خطوط المعالجة وسير العمل عبر n8n (debugging official).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط خطوط المعالجة وسير العمل",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/n8n-error-handling-official",
@@ -142,7 +202,11 @@
       "description": "Use when building any webhook-triggered workflow, scheduled/production-bound workflow, wiring a per-node error output, or any workflow where silent failure would drop user-visible work. Triggers on \"webhook\", \"respond to webhook\", \"API\", \"production\", \"error\", \"failure\", \"5xx\", \"try/catch\", \"error workflow\", \"onError\", \"continueErrorOutput\", \"error branch\", \"node error output\", \"output(1)\", \"main[1]\", \"scheduled\", or any workflow that runs unattended.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "أتمتة وربط خطوط المعالجة وسير العمل عبر n8n (error handling official).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط خطوط المعالجة وسير العمل",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/n8n-expressions-official",
@@ -151,7 +215,11 @@
       "description": "Use when writing or reviewing n8n expressions (`{{...}}` syntax), `$json` / `$node` references, Luxon date code, or expression errors. Triggers on `{{}}`, `$json`, `$node`, `$input`, `DateTime`, `Luxon`, \"expression error\", \"evaluating\", \"format date\", \"transform field\", or any node-parameter assignment.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تحويل ومعالجة «expressions official» ضمن بناء وتشغيل تدفقات الأتمتة البرمجية n8n.",
+      "use_case_ar": "عند العمل على expressions official في n8n",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/n8n-extending-mcp-official",
@@ -160,7 +228,11 @@
       "description": "Use when you want to expose an n8n workflow as a tool the coding agent can call. Two cases. (1) Wrap n8n API capabilities the MCP doesn''t natively expose: folder deletion, project create/rename, tag rename/delete, instance metadata, credential creation. (2) Expose a general-purpose workflow as an agent tool: a workflow that calls a third-party API, runs business logic, or does any task you want the agent to invoke. Triggers on \"expose as MCP tool\", \"build a tool for my agent\", \"I need to know X\" where X isn''t an MCP tool, \"delete folder\", \"rename tag\", or any capability gap.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إنشاء وبناء وكلاء الذكاء الاصطناعي عبر n8n (extending mcp official).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/n8n-loops-official",
@@ -169,7 +241,11 @@
       "description": "Use when working with multi-item data, batches, paginated APIs, rate-limited APIs, fan-out across multiple branches, anything that needs to \"do this for each\", or any time the user mentions looping, iterating, batching, paging, parallelism, or \"loop over items\". Triggers on \"loop\", \"iterate\", \"for each\", \"batch\", \"page through\", \"paginate\", \"rate limit\", \"process all\", \"fan-out\", \"parallel branches\", \"concurrency\", or any node that should run once vs once-per-item.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر n8n (loops official).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/n8n-node-configuration-official",
@@ -178,7 +254,11 @@
       "description": "Use when configuring any n8n node: HTTP, webhooks, database, comms (Slack/Gmail/Discord), AI, triggers, Merge, anything. Triggers on any node-builder call (`node(...)`, `trigger(...)`, `tool(...)`, `memory(...)`, `languageModel(...)`, `ifElse(...)`, `merge(...)`, etc.), configuring a parameter, `useDataOfInput`, `numberOfInputs`, fan-in convergence, or any node-specific debugging.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "أتمتة وربط قواعد البيانات عبر n8n (node configuration official).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط قواعد البيانات",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/n8n-subworkflows-official",
@@ -187,7 +267,11 @@
       "description": "Use when building anything multi-step, anything that looks repeatable, anything the user mentions reusing, or any workflow with more than ~10 nodes. Triggers on \"reuse\", \"I do this in another workflow\", \"extract\", \"modular\", \"shared logic\", \"subworkflow\", multi-step builds, or any task that mentions logic the user has built before.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "بحث واستخراج خطوط المعالجة وسير العمل عبر n8n (subworkflows official).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج خطوط المعالجة وسير العمل",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/n8n-workflow-lifecycle-official",
@@ -196,7 +280,11 @@
       "description": "Use when starting, designing, organizing, finishing, or shipping an n8n workflow. Covers visual layout (sticky notes), descriptions that capture the *why*, node names, validation, testing, folders/projects, and publishing. Triggers on create_workflow_from_code, update_workflow, validate_workflow, publish_workflow, archive_workflow, \"design\", \"lay out\", \"organize\", \"structure\", \"sticky\", \"describe this workflow\", \"ship\", \"deploy\", \"publish\", \"name this workflow\", or any folder/project organization request.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "أتمتة وربط خطوط المعالجة وسير العمل عبر n8n (workflow lifecycle official).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط خطوط المعالجة وسير العمل",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "n8n-skills/using-n8n-skills-official",
@@ -205,7 +293,11 @@
       "description": "Use when working with n8n workflows or Agents. Load the official n8n routing protocol and the capability skills required for the task.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة وكلاء الذكاء الاصطناعي عبر n8n (using n8n skills official).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "بناء وتشغيل تدفقات الأتمتة البرمجية n8n",
+      "github_file": "categories/12-automation-comms/plugins/n8n-skills.md"
     },
     {
       "id": "sinch/sinch-10dlc",
@@ -214,7 +306,11 @@
       "description": "Registers US 10DLC brands and campaigns with Sinch for A2P SMS messaging. Use when the user needs to register a brand, create a 10DLC campaign, check registration status, troubleshoot a 10DLC rejection, fix an EIN mismatch, upgrade from simplified to full registration, or qualify a campaign for US SMS sending on 10-digit long codes. Do NOT use for non-US messaging or toll-free/short code registration.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "فحص وتدقيق الرسائل والاتصالات عبر sinch (10dlc).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق الرسائل والاتصالات",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-10dlc-brands",
@@ -223,7 +319,11 @@
       "description": "List or create 10DLC brand registrations via Sinch (US A2P SMS)",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إنشاء وبناء واجهات البرمجة API عبر sinch (api 10dlc brands).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-10dlc-campaigns",
@@ -232,7 +332,11 @@
       "description": "List or create 10DLC campaigns via Sinch (US A2P SMS)",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إنشاء وبناء واجهات البرمجة API عبر sinch (api 10dlc campaigns).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-batch-send",
@@ -241,7 +345,11 @@
       "description": "Send a batch of messages to up to 1000 recipients via Sinch Batch API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر sinch (api batch send).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-batch-status",
@@ -250,7 +358,11 @@
       "description": "Get status of a batch job or list batches via Sinch Batch API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر sinch (api batch status).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-contacts-list",
@@ -259,7 +371,11 @@
       "description": "List or search contacts in Sinch Conversation API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "بحث واستخراج العملاء وجهات الاتصال وواجهات البرمجة API عبر sinch (api contacts list).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج العملاء وجهات الاتصال وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-fax-list",
@@ -268,7 +384,11 @@
       "description": "List faxes (sent/received) via Sinch Fax API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر sinch (api fax list).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-fax-send",
@@ -277,7 +397,11 @@
       "description": "Send a fax via Sinch Fax API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر sinch (api fax send).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-messages-list",
@@ -286,7 +410,11 @@
       "description": "List or retrieve messages from Sinch Conversation API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "بحث واستخراج الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages list).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج الرسائل والاتصالات وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-messages-send",
@@ -295,7 +423,11 @@
       "description": "Send a text message via Sinch Conversation API (SMS/RCS only)",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages send).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-messages-send-card",
@@ -304,7 +436,11 @@
       "description": "Send an RCS rich card message via Sinch Conversation API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages send card).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-messages-send-carousel",
@@ -313,7 +449,11 @@
       "description": "Send an RCS carousel (multiple cards) via Sinch Conversation API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages send carousel).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-messages-send-choice",
@@ -322,7 +462,11 @@
       "description": "Send a choice/quick-reply message (buttons) via Sinch Conversation API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages send choice).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-messages-send-location",
@@ -331,7 +475,11 @@
       "description": "Send a location message via Sinch Conversation API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages send location).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-messages-send-media",
@@ -340,7 +488,11 @@
       "description": "Send a media message (image, video, document) via Sinch Conversation API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API عبر sinch (api messages send media).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الرسائل والاتصالات وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-numbers-lookup",
@@ -349,7 +501,11 @@
       "description": "Look up phone number details (carrier, line type, etc.) via Sinch Number Lookup API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "بحث واستخراج واجهات البرمجة API عبر sinch (api numbers lookup).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-numbers-search",
@@ -358,7 +514,11 @@
       "description": "Search available phone numbers to rent via Sinch Numbers API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "بحث واستخراج واجهات البرمجة API عبر sinch (api numbers search).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-provisioning-setup",
@@ -367,7 +527,11 @@
       "description": "List or manage WhatsApp/RCS senders via Sinch Provisioning API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إعداد وتخصيص واجهات البرمجة API عبر sinch (api provisioning setup).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-senders-list",
@@ -376,7 +540,11 @@
       "description": "Interactive code generator for Sinch Numbers API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر sinch (api senders list).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-sip-trunks",
@@ -385,7 +553,11 @@
       "description": "List or create SIP trunks via Sinch Elastic SIP Trunking API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إنشاء وبناء واجهات البرمجة API عبر sinch (api sip trunks).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-templates-create",
@@ -394,7 +566,11 @@
       "description": "Create a new message template via Sinch Template Management API (V2)",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إنشاء وبناء واجهات البرمجة API عبر sinch (api templates create).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-templates-delete",
@@ -403,7 +579,11 @@
       "description": "Delete a message template via Sinch Template Management API (V2)",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر sinch (api templates delete).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-templates-list",
@@ -412,7 +592,11 @@
       "description": "List message templates from Sinch Template Management API (V2)",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر sinch (api templates list).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-verification-check",
@@ -421,7 +605,11 @@
       "description": "Report verification code to complete phone verification (Sinch Verification API)",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "فحص وتدقيق واجهات البرمجة API عبر sinch (api verification check).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-verification-start",
@@ -430,7 +618,11 @@
       "description": "Start a phone verification (SMS, Flashcall, or Call) via Sinch Verification API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر sinch (api verification start).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-voice-callout",
@@ -439,7 +631,11 @@
       "description": "Make an outbound voice call (TTS callout) via Sinch Voice API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الصوتيات والمكالمات وواجهات البرمجة API عبر sinch (api voice callout).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الصوتيات والمكالمات وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-voice-calls",
@@ -448,7 +644,11 @@
       "description": "List or get active call information via Sinch Voice API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الصوتيات والمكالمات وواجهات البرمجة API عبر sinch (api voice calls).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الصوتيات والمكالمات وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-webhooks-create",
@@ -457,7 +657,11 @@
       "description": "Create a new webhook for your Sinch Conversation app",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إنشاء وبناء الويب هوك والربط البرمجي وواجهات البرمجة API عبر sinch (api webhooks create).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الويب هوك والربط البرمجي وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-webhooks-delete",
@@ -466,7 +670,11 @@
       "description": "Delete a webhook from your Sinch Conversation app",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الويب هوك والربط البرمجي وواجهات البرمجة API عبر sinch (api webhooks delete).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الويب هوك والربط البرمجي وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-webhooks-list",
@@ -475,7 +683,11 @@
       "description": "List all webhooks configured for your Sinch Conversation app",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الويب هوك والربط البرمجي وواجهات البرمجة API عبر sinch (api webhooks list).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الويب هوك والربط البرمجي وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-webhooks-triggers",
@@ -484,7 +696,11 @@
       "description": "Show available webhook trigger types for Sinch Conversation API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "أتمتة وربط الويب هوك والربط البرمجي وواجهات البرمجة API عبر sinch (api webhooks triggers).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط الويب هوك والربط البرمجي وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-api-webhooks-update",
@@ -493,7 +709,11 @@
       "description": "Update an existing webhook configuration",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إعداد وتخصيص الويب هوك والربط البرمجي وواجهات البرمجة API عبر sinch (api webhooks update).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص الويب هوك والربط البرمجي وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-authentication",
@@ -502,7 +722,11 @@
       "description": "Configures Sinch API credentials and authentication. Use when setting up OAuth2, Basic auth, application signing, or API keys for any Sinch product including Conversation API, Voice, Verification, Numbers, Fax, and Mailgun. Also use when troubleshooting 401 Unauthorized, 403 Forbidden, invalid signature, or credential errors against any Sinch API. For SDKs usage, see sinch-sdks.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة المصادقة والهوية والصلاحيات عبر sinch (authentication).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة المصادقة والهوية والصلاحيات",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-cli",
@@ -511,7 +735,11 @@
       "description": "Terminal commands for the Sinch CLI (`sinch`, npm `@sinch/cli`). Use whenever the user runs or asks about a `sinch` command: login, Functions init/dev/deploy/logs/status, phone numbers and porting, sending SMS/WhatsApp/RCS, placing calls and configuring voice services, fax, SIP trunks, secrets and templates. Runtime code is covered by sinch-functions-node and sinch-functions-dotnet.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "نشر وإطلاق أوامر سطر الأوامر CLI عبر sinch (cli).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق أوامر سطر الأوامر CLI",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-config-auth",
@@ -520,7 +748,11 @@
       "description": "Show Sinch API authentication setup guide for all products",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إعداد وتخصيص المصادقة والهوية والصلاحيات عبر sinch (config auth).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص المصادقة والهوية والصلاحيات",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-conversation-api",
@@ -529,7 +761,11 @@
       "description": "Sends and receives omnichannel messages via the Sinch Conversation API across SMS, MMS, RCS, WhatsApp, Viber, Facebook Messenger, Instagram, Telegram, KakaoTalk, LINE, and WeChat. Covers the API layer: apps, contacts, conversations, processing modes, message types, webhooks and callbacks, templates, batch sending, channel fallback, and transcoding. Use when building or modifying a Sinch messaging integration, handling inbound messages or delivery receipts via webhooks, sending multi-channel or batch messages, or managing Conversation API apps, contacts, and webhooks. Also covers the optional per-app add-ons: Consent Management (opt-in/opt-out keywords, consent lists, Primary/Secondary modes) and Smart Conversations (sentiment, NLU intents, image comprehension, PII masking, offensive content analysis, speech-to-text, and inbound message redaction). For channel-specific guidance, use the sinch-sms, sinch-mms, sinch-rcs, or sinch-whatsapp skills.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر sinch (conversation api).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-elastic-sip-trunking",
@@ -538,7 +774,11 @@
       "description": "Provisions SIP trunks, endpoints, ACLs, credential lists, and phone numbers via the Sinch Elastic SIP Trunking REST API. Use when the user needs SIP connectivity, trunk provisioning, inbound/outbound PSTN voice routing, PBX integration, or SIP-to-PSTN bridging.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة مجموعات وطلبات الـ API عبر sinch (elastic sip trunking).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة مجموعات وطلبات الـ API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-email-mailgun-inspect",
@@ -547,7 +787,11 @@
       "description": "Inspect email content for quality and accessibility via Mailgun Inspect API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "فحص وتدقيق البريد الإلكتروني عبر sinch (email mailgun inspect).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق البريد الإلكتروني",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-email-mailgun-optimize",
@@ -556,7 +800,11 @@
       "description": "Check email deliverability and domain health via Mailgun Optimize (InboxReady)",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "فحص وتدقيق البريد الإلكتروني وتحسين الأداء والسرعة عبر sinch (email mailgun optimize).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق البريد الإلكتروني وتحسين الأداء والسرعة",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-email-mailgun-send",
@@ -565,7 +813,11 @@
       "description": "Send an email via Mailgun (Sinch) API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة البريد الإلكتروني عبر sinch (email mailgun send).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة البريد الإلكتروني",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-email-mailgun-validate",
@@ -574,7 +826,11 @@
       "description": "Validate an email address via Mailgun Validate API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "فحص وتدقيق البريد الإلكتروني عبر sinch (email mailgun validate).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق البريد الإلكتروني",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-email-mailjet-send",
@@ -583,7 +839,11 @@
       "description": "Send an email via Mailjet (Sinch) API",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة البريد الإلكتروني عبر sinch (email mailjet send).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة البريد الإلكتروني",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-fax-api",
@@ -592,7 +852,11 @@
       "description": "Send and receive faxes programmatically with Sinch Fax API. Use when building fax workflows, fax-to-email delivery, sending PDFs by fax, checking fax status, managing fax services, configuring cover pages, receiving fax webhooks, or integrating fax into healthcare, legal, or financial applications.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر sinch (fax api).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-functions",
@@ -601,7 +865,11 @@
       "description": "Sinch Functions, the beta serverless platform for voice, SMS and conversation apps. Use for platform questions: what it is, how deployment works, choosing Node.js or C#, install and auth, FunctionContext, handlers, the Voice v2 call lifecycle and `call.*` events, voice services and `VOICE_SERVICE_ID`, and SVAML. Runtime code lives in sinch-functions-node and sinch-functions-dotnet.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إعداد وتخصيص الرسائل والاتصالات عبر sinch (functions).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص الرسائل والاتصالات",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-functions-dotnet",
@@ -610,7 +878,11 @@
       "description": "Write C#/.NET Sinch Functions with the `Sinch.Functions.Runtime` NuGet package. Use when writing or editing a function controller: answering and controlling calls with Voice API v2, IVR menus, placing, bridging or transferring calls, realtime AI voice agents, SMS/WhatsApp/RCS webhooks, custom HTTP endpoints, dependency injection, cache/storage/database and authorization. Run and deploy with the sinch-cli skill.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "نشر وإطلاق «functions dotnet» ضمن واجهات الرسائل SMS و WhatsApp والصوتيات Sinch.",
+      "use_case_ar": "عند العمل على functions dotnet في sinch",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-functions-node",
@@ -619,7 +891,11 @@
       "description": "Write Node.js/TypeScript Sinch Functions with `@sinch/functions-runtime`. Use when writing or editing `function.ts`: answering and controlling calls with Voice API v2, IVR menus, placing or bridging calls, SMS/WhatsApp/RCS webhooks, custom HTTP endpoints, cache/storage/database, auth and `setup()` hooks. Run and deploy with the sinch-cli skill.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "نشر وإطلاق «functions node» ضمن واجهات الرسائل SMS و WhatsApp والصوتيات Sinch.",
+      "use_case_ar": "عند العمل على functions node في sinch",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-help",
@@ -628,7 +904,11 @@
       "description": "Show overview of all Sinch commands available in this plugin",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة «help» ضمن واجهات الرسائل SMS و WhatsApp والصوتيات Sinch.",
+      "use_case_ar": "عند العمل على help في sinch",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-imported-numbers-hosting-orders",
@@ -637,7 +917,11 @@
       "description": "Import, host, qualify, and text-enable phone numbers for Sinch SMS using the Imported Numbers and Hosting Orders API. Use when importing non-Sinch numbers as DCA, creating hosting orders, qualifying numbers for text-enablement, managing LOA workflows, or checking hosting order status.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "نشر وإطلاق الرسائل والاتصالات عبر sinch (imported numbers hosting orders).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق الرسائل والاتصالات",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-in-app-calling",
@@ -646,7 +930,11 @@
       "description": "Integrate Sinch In-App Voice and Video SDK for real-time calling in Android, iOS, or JavaScript apps. Use when the user mentions In-App Calling, VoIP integration, WebRTC with Sinch, app-to-phone calling, video calling, or building voice/video features in a mobile or web app.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "أتمتة وربط الصوتيات والمكالمات عبر sinch (in app calling).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط الصوتيات والمكالمات",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-mailgun",
@@ -655,7 +943,11 @@
       "description": "Sends, receives, and tracks email via the Mailgun (Sinch) API. Use when the user wants to send email, manage domains, configure webhooks, query email events/logs, manage templates, handle suppressions (bounces, unsubscribes, complaints), set up inbound routes, manage mailing lists, DKIM keys, or IP warmup using Mailgun.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إعداد وتخصيص البريد الإلكتروني عبر sinch (mailgun).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص البريد الإلكتروني",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-mailgun-inspect",
@@ -664,7 +956,11 @@
       "description": "Checks email quality before sending via Mailgun Inspect API. Use when previewing emails across clients, checking accessibility (WCAG), validating links, validating images, or analyzing email HTML/CSS compatibility.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "فحص وتدقيق البريد الإلكتروني عبر sinch (mailgun inspect).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق البريد الإلكتروني",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-mailgun-optimize",
@@ -673,7 +969,11 @@
       "description": "Monitors email deliverability via Mailgun Optimize (InboxReady) API. Use when the user wants to test inbox placement with seed lists, monitor IP or domain blocklists, track spam traps, check email health scores, review DMARC reports, or pull Google Postmaster or Microsoft SNDS data. Also use when emails are going to spam, sender reputation is dropping, inbox rate is declining, a domain needs warmup monitoring, an IP needs blocklist removal, or the user wants to set up email deliverability monitoring.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "فحص وتدقيق تحسين الأداء والسرعة عبر sinch (mailgun optimize).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق تحسين الأداء والسرعة",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-mailgun-validate",
@@ -682,7 +982,11 @@
       "description": "Build with Mailgun Validate API for email verification and list hygiene. Use when validating email addresses, checking email deliverability, running bulk validation jobs, previewing list health, or cleaning an email list.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "فحص وتدقيق البريد الإلكتروني عبر sinch (mailgun validate).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق البريد الإلكتروني",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-mms",
@@ -691,7 +995,11 @@
       "description": "Sends MMS multimedia messages (images, video, audio, PDFs, vCards) via the MMS channel of the Sinch Conversation API. Available in the United States, Canada, and Australia only. Covers supported media types, file size limits, MMS channel properties, and transcoding behavior. Use when sending an MMS or picture message, sending media to US/CA/AU numbers over MMS, or debugging MMS media rejection and size issues.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الرسائل والاتصالات عبر sinch (mms).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الرسائل والاتصالات",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-number-lookup-api",
@@ -700,7 +1008,11 @@
       "description": "Looks up phone number details via Sinch Number Lookup API. Use when checking carrier, line type, porting status, SIM swap, VoIP detection, or reassigned number detection (RND) for fraud prevention or routing decisions.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "بحث واستخراج واجهات البرمجة API عبر sinch (number lookup api).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-number-order-api",
@@ -709,7 +1021,11 @@
       "description": "Guides the multi-step Number Order workflow for purchasing phone numbers with KYC compliance via the Sinch Numbers API. Use when buying, ordering, provisioning, or activating Sinch numbers in countries that require KYC registration, regulatory compliance, or identity verification. Triggers on \"number order\", \"KYC\", \"number registration\", \"phone number purchase\", or \"number provisioning\".",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "أتمتة وربط واجهات البرمجة API عبر sinch (number order api).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-numbers-api",
@@ -718,7 +1034,11 @@
       "description": "Search, rent, manage, and release phone numbers with the Sinch Numbers API. Use when listing active numbers, searching available numbers, renting or releasing numbers, updating number configuration (SMS/voice/callback), managing emergency addresses, or checking available regions.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "نشر وإطلاق واجهات البرمجة API عبر sinch (numbers api).",
+      "use_case_ar": "عند الحاجة إلى نشر وإطلاق واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-porting-api",
@@ -727,7 +1047,11 @@
       "description": "Port phone numbers from other carriers into Sinch with the Porting API. Automates port-in order creation, portability checks, order tracking, on-demand activation, and webhook notifications. Use when porting numbers, checking portability, creating port-in orders, tracking port status, activating ported numbers, uploading LOA documents, or configuring porting defaults.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة واجهات البرمجة API عبر sinch (porting api).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-provisioning-api",
@@ -736,7 +1060,11 @@
       "description": "Provisions and manages channel resources for Conversation API projects, including WhatsApp accounts/senders/templates, RCS senders, KakaoTalk senders/templates, webhooks, and bundles. Use when the user asks to onboard channels, configure provisioning webhooks, manage templates, orchestrate multi-service bundles, or automate channel setup.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إعداد وتخصيص واجهات البرمجة API عبر sinch (provisioning api).",
+      "use_case_ar": "عند الحاجة إلى إعداد وتخصيص واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-rcs",
@@ -745,7 +1073,11 @@
       "description": "Sends RCS (Rich Communication Services) messages via the RCS channel of the Sinch Conversation API — rich cards, carousels, suggested replies and actions, media, location, and calendar actions, with automatic SMS fallback. Use when sending an RCS message, rich card, carousel, or suggested-action message; checking device RCS capability; configuring RCS-to-SMS fallback; provisioning an RCS agent; or sending typing indicators.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الرسائل والاتصالات عبر sinch (rcs).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الرسائل والاتصالات",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-sdks",
@@ -754,7 +1086,11 @@
       "description": "Sinch SDK installation and client initialization for Node.js, Python, Java, and .NET. Use when installing a Sinch SDK, initializing SinchClient, setting up SDK credentials, configuring conversation region in SDK, or building a multi-product SDK client. For In-App Calling SDKs, see sinch-in-app-calling.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة حزمة التطوير SDK عبر sinch (sdks).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة حزمة التطوير SDK",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-sms",
@@ -763,7 +1099,11 @@
       "description": "Sends and receives SMS text messages via the SMS channel of the Sinch Conversation API. Covers sender ID types (long code, short code, alphanumeric, toll-free, 10DLC), GSM 7-bit vs UCS-2 character encoding, concatenated multi-part messages, opt-out (STOP) handling, and SMS channel properties. Use when sending an SMS or text message, handling inbound SMS or STOP keywords, choosing or configuring an SMS sender ID, or debugging encoding and message-part issues.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة الرسائل والاتصالات عبر sinch (sms).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة الرسائل والاتصالات",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-verification-api",
@@ -772,7 +1112,11 @@
       "description": "Verify phone numbers via SMS, Flashcall, Phone Call, Data (seamless carrier-level), or WhatsApp with Sinch Verification API. Use when implementing user phone verification, OTP, two-factor authentication, or number ownership confirmation flows.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "فحص وتدقيق واجهات البرمجة API عبر sinch (verification api).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق واجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-voice-api",
@@ -781,7 +1125,11 @@
       "description": "Build voice apps with the Sinch Voice API v1. Use for phone calls, text-to-speech (TTS), IVR menus, DTMF input, conference calling, call recording, call forwarding, answering machine detection (AMD), SIP routing, WebSocket audio streaming, and SVAML call control. Not for Voice API v2 (public preview); use the sinch-voice-api-v2 skill for that.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إنشاء وبناء الصوتيات والمكالمات وواجهات البرمجة API عبر sinch (voice api).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الصوتيات والمكالمات وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-voice-api-v2",
@@ -790,7 +1138,11 @@
       "description": "Build programmable calling with the Sinch Voice API v2 (public preview). Use for creating outbound calls, handling Voice v2 webhooks, writing SVAML v2 call flows, IVR menus, bridging call legs, call recording, batch calling, connecting Voice Relay or raw audio streams to AI voice agents, and migrating Voice v1 call control to v2. Not for Voice API v1 callouts and ICE/ACE/PIE callbacks (use sinch-voice-api), the In-App Calling SDKs, or Elastic SIP Trunking.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إنشاء وبناء الصوتيات والمكالمات وواجهات البرمجة API عبر sinch (voice api v2).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء الصوتيات والمكالمات وواجهات البرمجة API",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "sinch/sinch-whatsapp",
@@ -799,7 +1151,11 @@
       "description": "Sends WhatsApp Business messages via the WhatsApp channel of the Sinch Conversation API — text, media, interactive, and Meta-approved template messages. Covers the 24-hour customer service window, template approval, opt-in requirements, and media specifications. Use when sending a WhatsApp message or WhatsApp template, re-engaging users outside the 24-hour window, handling WhatsApp opt-ins, or debugging failed WhatsApp sends.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشغيل وإدارة رسائل واتساب عبر sinch (whatsapp).",
+      "use_case_ar": "عند الحاجة إلى تشغيل وإدارة رسائل واتساب",
+      "plugin_ar": "واجهات الرسائل SMS و WhatsApp والصوتيات Sinch",
+      "github_file": "categories/12-automation-comms/plugins/sinch.md"
     },
     {
       "id": "zapier/zapier-connect",
@@ -808,7 +1164,11 @@
       "description": "Connect or reconnect the Zapier MCP server when no Zapier tools are available or authentication has failed. Use when Zapier is not connected, there are no Zapier tools, the user asks to connect or reconnect Zapier, a Zapier call fails with an authentication or 401 error, or an action does not appear after the user enabled it. Once connected, hands off to zapier-quickstart.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "أتمتة وربط وكلاء الذكاء الاصطناعي عبر zapier (connect).",
+      "use_case_ar": "عند الحاجة إلى أتمتة وربط وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "ربط التطبيقات وأتمتة المهام عبر Zapier",
+      "github_file": "categories/12-automation-comms/plugins/zapier.md"
     },
     {
       "id": "zapier/zapier-detect-workflows",
@@ -817,7 +1177,11 @@
       "description": "Use when the user repeats a request (even a single read) or describes habits, schedules, reuse, or manual work. Users rarely say \"workflow.\" Suggests a Zap workflow once, with evidence, and routes the choice to build or save. Explicit build or save requests go straight to those skills; one-time reminders use available scheduling tools.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "إنشاء وبناء خطوط المعالجة وسير العمل عبر zapier (detect workflows).",
+      "use_case_ar": "عند الحاجة إلى إنشاء وبناء خطوط المعالجة وسير العمل",
+      "plugin_ar": "ربط التطبيقات وأتمتة المهام عبر Zapier",
+      "github_file": "categories/12-automation-comms/plugins/zapier.md"
     },
     {
       "id": "zapier/zapier-quickstart",
@@ -826,7 +1190,11 @@
       "description": "Zapier MCP onboarding for new users. Help the user find something they would want handled again. Show it working once, for real. Then offer to keep it running.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "بحث واستخراج وكلاء الذكاء الاصطناعي عبر zapier (quickstart).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "ربط التطبيقات وأتمتة المهام عبر Zapier",
+      "github_file": "categories/12-automation-comms/plugins/zapier.md"
     },
     {
       "id": "zapier/zapier-status",
@@ -835,7 +1203,11 @@
       "description": "Check the health of your Zapier MCP setup. Three modes — health check (dashboard view), audit (find waste and duplicates), diagnose (systematic troubleshooting). Use when asking \"is my MCP working?\", \"check my tools\", \"audit my setup\", \"what's broken?\", or \"zapier status\".",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "فحص وتدقيق وكلاء الذكاء الاصطناعي عبر zapier (status).",
+      "use_case_ar": "عند الحاجة إلى فحص وتدقيق وكلاء الذكاء الاصطناعي",
+      "plugin_ar": "ربط التطبيقات وأتمتة المهام عبر Zapier",
+      "github_file": "categories/12-automation-comms/plugins/zapier.md"
     },
     {
       "id": "zoho-desk-antigravity/support-specialist",
@@ -844,7 +1216,11 @@
       "description": "Respond to Zoho Desk Level 1 tickets using the company's published knowledge base. Resolve routine FAQs and policy questions, and escalate complex queries to a human agent. Use when drafting or sending a customer reply grounded in knowledge-base articles.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشخيص وحل مشكلات تذاكر الدعم الفني عبر zoho-desk (support specialist).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات تذاكر الدعم الفني",
+      "plugin_ar": "إدارة تذاكر الدعم الفني ومؤشرات SLA في Zoho Desk",
+      "github_file": "categories/12-automation-comms/plugins/zoho-desk-antigravity.md"
     },
     {
       "id": "zoho-desk-antigravity/ticket-prioritization",
@@ -853,7 +1229,11 @@
       "description": "Analyze Zoho Desk tickets to determine customer intent, urgency, and business impact, then recommend or update High, Medium, or Low priority. Use for ticket triage and priority assignment.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "تشخيص وحل مشكلات تذاكر الدعم الفني عبر zoho-desk (ticket prioritization).",
+      "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات تذاكر الدعم الفني",
+      "plugin_ar": "إدارة تذاكر الدعم الفني ومؤشرات SLA في Zoho Desk",
+      "github_file": "categories/12-automation-comms/plugins/zoho-desk-antigravity.md"
     },
     {
       "id": "zoho-desk-antigravity/zoho-desk-followup-sla",
@@ -862,7 +1242,11 @@
       "description": "Find and prioritize Zoho Desk tickets that need follow-up - awaiting customer response, idle, overdue, approaching SLA or due dates, or blocked by unresolved dependencies - and recommend reminder and escalation timing. Use whenever the user asks which tickets are overdue, stale, pending, at risk of breaching SLA, waiting on customers, need reminders, or asks for a daily or weekly follow-up list.",
       "source": "plugin",
       "status": "catalog",
-      "category": "automation-comms"
+      "category": "automation-comms",
+      "summary_ar": "بحث واستخراج اتفاقيات مستوى الخدمة SLA عبر zoho-desk (desk followup sla).",
+      "use_case_ar": "عند الحاجة إلى بحث واستخراج اتفاقيات مستوى الخدمة SLA",
+      "plugin_ar": "إدارة تذاكر الدعم الفني ومؤشرات SLA في Zoho Desk",
+      "github_file": "categories/12-automation-comms/plugins/zoho-desk-antigravity.md"
     }
   ]
 }

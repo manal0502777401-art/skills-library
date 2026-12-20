@@ -1,19 +1,19 @@
-# 📦 `browse`
+# 📦 `browse` — تصفح واستخلاص بيانات صفحات الويب
 
-- **التصنيف:** 🤖 [الذكاء الاصطناعي والبحث الذكي](../README.md) (`AI, LLMs, Web Search & Visibility`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 🤖 [الذكاء الاصطناعي والبحث الذكي](../README.md) (`AI, LLMs, Web Search & Visibility`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `browse` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=browse)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`browse`** | 📦 إضافة | Use the browse CLI for Browserbase browser automation, Browserbase cloud APIs, Browserbase Functions, templates, web fetch/search, diagnostics, and Browse.sh skill discovery/installation. Use when the user asks to navigate pages, inspect browser state, run local or remote browser sessions, manage Browserbase resources, call Browserbase Functions, browse or scaffold Browserbase templates, fetch or search web content, diagnose browse setup, find or install a skill for a website task, discover site-specific Browse.sh skills, or install/refresh this browse skill. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`browse`** | فحص وتدقيق واجهات البرمجة API عبر browse (browse). | عند الحاجة إلى فحص وتدقيق واجهات البرمجة API | Use the browse CLI for Browserbase browser automation, Browserbase cloud APIs, Browserbase Functions, templates, web fetch/search, diagnosti... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة browse ضمن تصنيف الذكاء الاصطناعي والبحث الذكي لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة browse (تصفح واستخلاص بيانات صفحات الويب) ضمن قسم الذكاء الاصطناعي والبحث الذكي لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

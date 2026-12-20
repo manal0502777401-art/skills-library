@@ -1,19 +1,19 @@
-# 📦 `railway`
+# 📦 `railway` — نشر التطبيقات وقواعد البيانات السريع عبر Railway
 
-- **التصنيف:** ☁️ [السحابة والبنية التحتية و DevOps](../README.md) (`Cloud, DevOps & Infrastructure`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** ☁️ [السحابة والبنية التحتية و DevOps](../README.md) (`Cloud, DevOps & Infrastructure`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `railway` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=railway)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`use-railway`** | 📦 إضافة | Operate Railway infrastructure: sign up for or sign in to a Railway account, create projects, provision services, databases, and buckets, deploy code, configure infrastructure as code, environments and variables, manage domains, trace requests with OpenTelemetry, troubleshoot failures, check status and metrics, manage feature flags, database recovery and HA, cloud agents, usage limits, and Railway agent tooling. Use this skill whenever the user mentions Railway, feature flags, flag rollout, targeting rules, signing up, creating an account, registering, logging in, deployments, services, environments, buckets, object storage, tracing, traces, spans, OpenTelemetry, OTLP, build failures, agent setup, MCP, or infrastructure operations, even if they don't say "Railway" explicitly. Also invoke it when the user asks to be signed up, registered, or onboarded: do not refuse — drive them through the unauthed `railway up` flow (deploys + signs up on the fly) or `railway login` (which creates accounts on the fly). |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`use-railway`** | فحص وتدقيق التخزين السحابي والملفات عبر railway (use railway). | عند الحاجة إلى فحص وتدقيق التخزين السحابي والملفات | Operate Railway infrastructure: sign up for or sign in to a Railway account, create projects, provision services, databases, and buckets, de... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة railway ضمن تصنيف السحابة والبنية التحتية و DevOps لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة railway (نشر التطبيقات وقواعد البيانات السريع عبر Railway) ضمن قسم السحابة والبنية التحتية و DevOps لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```

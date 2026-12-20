@@ -1,19 +1,19 @@
-# 📦 `gcalendar`
+# 📦 `gcalendar` — إدارة المواعيد والاجتماعات في تقويم Google Calendar
 
-- **التصنيف:** 📄 [الإنتاجية والمستندات وإدارة المعرفة](../README.md) (`Productivity, Office & Knowledge`)
-- **عدد المهارات:** 1
-- **الحالة:** 📦 متاحة بالكتالوج
+- **القسم:** 📄 [الإنتاجية والمستندات وإدارة المعرفة](../README.md) (`Productivity, Office & Knowledge`)
+- **عدد المهارات:** 1 | **الحالة:** 📦 كتالوج
+- **فتح في الداش بورد:** [عرض مهارات `gcalendar` في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#plugin=gcalendar)
 
-[← العودة للتصنيف](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
+[← العودة للقسم](../README.md) | [الصفحة الرئيسية](../../../README.md) | [دليل الإضافات](../../../plugins/README.md)
 
-## قائمة المهارات
+## قائمة المهارات وشرح وظيفة كل مهارة قبل الاستعمال
 
-| المهارة | الحالة | الوصف |
-| :--- | :---: | :--- |
-| **`gcalendar`** | 📦 إضافة | Read, create, and manage Google Calendar events. Use when the user shares a calendar.google.com URL, asks what is on their schedule, wants an event found, created, updated, deleted, or moved, wants to RSVP, wants free/busy or scheduling conflicts checked before proposing a time, wants focus time or an out-of-office block created, wants an event quick-added from a phrase or imported from an ICS file, or wants to know where someone is working from and which timezone they are in. Don't use for Gmail, Chat, or Tasks. |
+| المهارة | الوظيفة المختصرة بالعربية | متى تستعملها؟ | الوصف الأصلي |
+| :--- | :--- | :--- | :--- |
+| **`gcalendar`** | إنشاء وبناء التقويم والفعاليات عبر gcalendar (gcalendar). | عند الحاجة إلى إنشاء وبناء التقويم والفعاليات | Read, create, and manage Google Calendar events. Use when the user shares a calendar.google.com URL, asks what is on their schedule, wants a... |
 
-## طريقة الاستعانة بها في المحادثة
+## أمر جاهز للاستعانة بهذه الإضافة
 
 ```text
-أريد الاستعانة بمهارات إضافة gcalendar ضمن تصنيف الإنتاجية والمستندات وإدارة المعرفة لمساعدتي في: [اكتب وصف مهمتك هنا]
+أريد الاستعانة بمهارات إضافة gcalendar (إدارة المواعيد والاجتماعات في تقويم Google Calendar) ضمن قسم الإنتاجية والمستندات وإدارة المعرفة لمساعدتي في: [اكتب وصف مهمتك هنا]
 ```
