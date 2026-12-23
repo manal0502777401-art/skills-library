@@ -3,6 +3,20 @@
   "cron": "0 6 * * 0",
   "runs": [
     {
+      "timestamp_utc": "2026-12-23T08:13:27Z",
+      "total_skills": 1187,
+      "new_skills_added": 1,
+      "custom_added": 1,
+      "remote_added": 0,
+      "sources_checked": [
+        {
+          "name": "Local Custom Skills (custom-skills/*/SKILL.md)",
+          "status": "skipped",
+          "reason": "unknown url type: ''"
+        }
+      ]
+    },
+    {
       "timestamp_utc": "2026-12-20T10:39:48Z",
       "total_skills": 1186,
       "new_skills_added": 0,
@@ -73,8 +87,8 @@
       ]
     }
   ],
-  "last_updated_utc": "2026-12-20T10:39:48Z",
+  "last_updated_utc": "2026-12-23T08:13:27Z",
   "next_scheduled_utc": "2026-12-27T06:00:00Z",
-  "total_skills": 1186,
-  "total_plugins": 122
+  "total_skills": 1187,
+  "total_plugins": 123
 }

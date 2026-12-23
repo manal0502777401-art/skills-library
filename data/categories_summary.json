@@ -5,12 +5,13 @@
     "name_en": "Core & Antigravity Platform",
     "icon": "sparkles",
     "desc_ar": "المهارات المدمجة الأساسية، تخصيص الوكيل، بناء واجهات تفاعلية، وتهيئة بيئة العمل.",
-    "skill_count": 11,
-    "plugin_count": 4,
-    "active_count": 6,
+    "skill_count": 12,
+    "plugin_count": 5,
+    "active_count": 7,
     "plugins": [
       "antigravity-apps",
       "builtin",
+      "custom",
       "forge-agent-lens",
       "google-antigravity-sdk"
     ],

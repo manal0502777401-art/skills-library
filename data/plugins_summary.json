@@ -500,6 +500,19 @@
     ]
   },
   {
+    "plugin": "custom",
+    "plugin_ar": "مهارات مخصصة مضافة من المستخدم",
+    "category_id": "core-agy",
+    "category_ar": "المهارات الأساسية وتخصيص Antigravity",
+    "category_folder": "categories/01-core-agy",
+    "github_file": "categories/01-core-agy/plugins/custom.md",
+    "skill_count": 1,
+    "active_count": 1,
+    "skills": [
+      "arabic-thesis-formatting-standard"
+    ]
+  },
+  {
     "plugin": "dak",
     "plugin_ar": "حزمة تحليلات البيانات BigQuery و Spark و Looker (DAK)",
     "category_id": "data-db",

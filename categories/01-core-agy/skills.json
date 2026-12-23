@@ -5,12 +5,13 @@
     "name_en": "Core & Antigravity Platform",
     "icon": "sparkles",
     "desc_ar": "المهارات المدمجة الأساسية، تخصيص الوكيل، بناء واجهات تفاعلية، وتهيئة بيئة العمل.",
-    "skill_count": 11,
-    "plugin_count": 4,
-    "active_count": 6,
+    "skill_count": 12,
+    "plugin_count": 5,
+    "active_count": 7,
     "plugins": [
       "antigravity-apps",
       "builtin",
+      "custom",
       "forge-agent-lens",
       "google-antigravity-sdk"
     ],
@@ -166,6 +167,20 @@
       "use_case_ar": "عند الحاجة إلى تشخيص وحل مشكلات حزمة التطوير SDK",
       "plugin_ar": "حزمة تطوير Antigravity SDK",
       "github_file": "categories/01-core-agy/plugins/google-antigravity-sdk.md"
+    },
+    {
+      "id": "custom/arabic-thesis-formatting-standard",
+      "plugin": "custom",
+      "plugin_ar": "مهارات مخصصة مضافة من المستخدم",
+      "name": "arabic-thesis-formatting-standard",
+      "description": "مهارة مستخلصة من تحليل رسالة د. أحمد (الفجوة الغذائية في مصر، 756 صفحة) لتنسيق الرسائل العلمية العربية بالكامل — تشمل إعداد الصفحة والهوامش والخطوط والأحجام والمسافات واتجاهات العربية والإنجليزية وتنسيق الحواشي السفلية (م.س.ذ / نفس المرجع / Op.Cit / Ibid) وبنية قائمة المراجع وروابط المواقع المتصلة في سطر واحد.",
+      "source": "custom",
+      "status": "active",
+      "category": "core-agy",
+      "added_at": "2026-12-23",
+      "summary_ar": "تشغيل وإدارة «arabic thesis formatting standard» ضمن مهارات مخصصة مضافة من المستخدم.",
+      "use_case_ar": "عند العمل على arabic thesis formatting standard في custom",
+      "github_file": "categories/01-core-agy/plugins/custom.md"
     }
   ]
 }

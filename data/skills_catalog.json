@@ -1,12 +1,12 @@
 {
   "meta": {
-    "total_skills": 1186,
+    "total_skills": 1187,
     "total_categories": 15,
-    "total_plugins": 122,
-    "active_skills_count": 7,
+    "total_plugins": 123,
+    "active_skills_count": 8,
     "repo_url": "https://github.com/manal0502777401-art/skills-library",
     "pages_url": "https://manal0502777401-art.github.io/skills-library/",
-    "last_updated_utc": "2026-12-20T10:39:48Z",
+    "last_updated_utc": "2026-12-23T08:13:27Z",
     "next_scheduled_utc": "2026-12-27T06:00:00Z"
   },
   "categories": [
@@ -16,12 +16,13 @@
       "name_en": "Core & Antigravity Platform",
       "icon": "sparkles",
       "desc_ar": "المهارات المدمجة الأساسية، تخصيص الوكيل، بناء واجهات تفاعلية، وتهيئة بيئة العمل.",
-      "skill_count": 11,
-      "plugin_count": 4,
-      "active_count": 6,
+      "skill_count": 12,
+      "plugin_count": 5,
+      "active_count": 7,
       "plugins": [
         "antigravity-apps",
         "builtin",
+        "custom",
         "forge-agent-lens",
         "google-antigravity-sdk"
       ],
@@ -15852,6 +15853,20 @@
       "use_case_ar": "عند الحاجة إلى نشر وإطلاق مواقع ومحتوى WordPress",
       "plugin_ar": "إنشاء وإدارة ونشر محتوى مواقع WordPress",
       "github_file": "categories/03-web-mobile/plugins/wordpress.md"
+    },
+    {
+      "id": "custom/arabic-thesis-formatting-standard",
+      "plugin": "custom",
+      "plugin_ar": "مهارات مخصصة مضافة من المستخدم",
+      "name": "arabic-thesis-formatting-standard",
+      "description": "مهارة مستخلصة من تحليل رسالة د. أحمد (الفجوة الغذائية في مصر، 756 صفحة) لتنسيق الرسائل العلمية العربية بالكامل — تشمل إعداد الصفحة والهوامش والخطوط والأحجام والمسافات واتجاهات العربية والإنجليزية وتنسيق الحواشي السفلية (م.س.ذ / نفس المرجع / Op.Cit / Ibid) وبنية قائمة المراجع وروابط المواقع المتصلة في سطر واحد.",
+      "source": "custom",
+      "status": "active",
+      "category": "core-agy",
+      "added_at": "2026-12-23",
+      "summary_ar": "تشغيل وإدارة «arabic thesis formatting standard» ضمن مهارات مخصصة مضافة من المستخدم.",
+      "use_case_ar": "عند العمل على arabic thesis formatting standard في custom",
+      "github_file": "categories/01-core-agy/plugins/custom.md"
     }
   ]
 }

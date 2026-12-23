@@ -1,12 +1,13 @@
 # 🧩 دليل الإضافات الشامل (Plugins Directory)
 
-> **ما هذا القسم؟** يجمع جميع الإضافات (**122 إضافة + المهارات المدمجة**) مع شرح مختصر بالعربية لكل إضافة ورابط مباشر لمهاراتها.
+> **ما هذا القسم؟** يجمع جميع الإضافات (**123 إضافة + المهارات المدمجة**) مع شرح مختصر بالعربية لكل إضافة ورابط مباشر لمهاراتها.
 
 [🖥️ فتح دليل الإضافات في لوحة التحكم](https://manal0502777401-art.github.io/skills-library/#tab=plugins) | [← الصفحة الرئيسية](../README.md) | [✅ المهارات المفعّلة](../00-active-skills/README.md)
 
 | الإضافة (Plugin) | الوظيفة بالعربية | القسم | المهارات | الحالة | الرابط |
 | :--- | :--- | :--- | :---: | :---: | :--- |
 | **`builtin`** | المهارات المدمجة الأساسية في Antigravity | [المهارات الأساسية وتخصيص Antigravity](../categories/01-core-agy/README.md) | 7 | ✅ مفعّلة (6) | [المهارات](../categories/01-core-agy/plugins/builtin.md) |
+| **`custom`** | مهارات مخصصة مضافة من المستخدم | [المهارات الأساسية وتخصيص Antigravity](../categories/01-core-agy/README.md) | 1 | ✅ مفعّلة (1) | [المهارات](../categories/01-core-agy/plugins/custom.md) |
 | **`github`** | إدارة مستودعات GitHub وطلبات الدمج والمشاكل والأكشنز | [هندسة البرمجيات وجودة الكود و GitHub](../categories/02-swe-dev/README.md) | 1 | ✅ مفعّلة (1) | [المهارات](../categories/02-swe-dev/plugins/github.md) |
 | **`scandit-sdk`** | دمج مسح الباركود والهويات بـ Scandit SDK | [تطوير الويب وتطبيقات الجوال والألعاب](../categories/03-web-mobile/README.md) | 87 | 📦 كتالوج | [المهارات](../categories/03-web-mobile/plugins/scandit-sdk.md) |
 | **`harness-antigravity`** | أتمتة خطوط التسليم المستمر CI/CD عبر Harness | [السحابة والبنية التحتية و DevOps](../categories/04-cloud-devops/README.md) | 71 | 📦 كتالوج | [المهارات](../categories/04-cloud-devops/plugins/harness-antigravity.md) |

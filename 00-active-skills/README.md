@@ -13,6 +13,7 @@
 | **`migrate-workflows`** | تحويل تدفقات العمل القديمة (Workflows) تلقائياً إلى مهارات SKILL.md حديثة. | عند ترقية ملفات workflows قديمة إلى نظام المهارات الجديد | [المهارات الأساسية وتخصيص Antigravity](../categories/01-core-agy/README.md) |
 | **`web-app-development`** | تصميم وبناء وتطوير تطبيقات وصفحات الويب الحديثة بـ HTML/React/Next.js. | عند بناء موقع أو تطبيق ويب أو تحسين تصميم واجهة | [المهارات الأساسية وتخصيص Antigravity](../categories/01-core-agy/README.md) |
 | **`github`** | إدارة مستودعات GitHub وطلبات الدمج والمشاكل وGitHub Actions عبر gh CLI. | عند مراجعة PR أو فحص CI أو البحث والعمل على مستودعات GitHub | [هندسة البرمجيات وجودة الكود و GitHub](../categories/02-swe-dev/README.md) |
+| **`arabic-thesis-formatting-standard`** | تشغيل وإدارة «arabic thesis formatting standard» ضمن مهارات مخصصة مضافة من المستخدم. | عند العمل على arabic thesis formatting standard في custom | [المهارات الأساسية وتخصيص Antigravity](../categories/01-core-agy/README.md) |
 
 ## أوامر تشغيل سريعة
 
@@ -49,4 +50,9 @@
 ### `github` — إدارة مستودعات GitHub وطلبات الدمج والمشاكل وGitHub Actions عبر gh CLI.
 ```text
 استخدم مهارة github لمساعدتي في: [اكتب تفاصيل طلبك هنا]
+```
+
+### `arabic-thesis-formatting-standard` — تشغيل وإدارة «arabic thesis formatting standard» ضمن مهارات مخصصة مضافة من المستخدم.
+```text
+استخدم مهارة arabic-thesis-formatting-standard لمساعدتي في: [اكتب تفاصيل طلبك هنا]
 ```

@@ -89,5 +89,19 @@
     "use_case_ar": "عند مراجعة PR أو فحص CI أو البحث والعمل على مستودعات GitHub",
     "plugin_ar": "إدارة مستودعات GitHub وطلبات الدمج والمشاكل والأكشنز",
     "github_file": "categories/02-swe-dev/plugins/github.md"
+  },
+  {
+    "id": "custom/arabic-thesis-formatting-standard",
+    "plugin": "custom",
+    "plugin_ar": "مهارات مخصصة مضافة من المستخدم",
+    "name": "arabic-thesis-formatting-standard",
+    "description": "مهارة مستخلصة من تحليل رسالة د. أحمد (الفجوة الغذائية في مصر، 756 صفحة) لتنسيق الرسائل العلمية العربية بالكامل — تشمل إعداد الصفحة والهوامش والخطوط والأحجام والمسافات واتجاهات العربية والإنجليزية وتنسيق الحواشي السفلية (م.س.ذ / نفس المرجع / Op.Cit / Ibid) وبنية قائمة المراجع وروابط المواقع المتصلة في سطر واحد.",
+    "source": "custom",
+    "status": "active",
+    "category": "core-agy",
+    "added_at": "2026-12-23",
+    "summary_ar": "تشغيل وإدارة «arabic thesis formatting standard» ضمن مهارات مخصصة مضافة من المستخدم.",
+    "use_case_ar": "عند العمل على arabic thesis formatting standard في custom",
+    "github_file": "categories/01-core-agy/plugins/custom.md"
   }
 ]
