@@ -1,12 +1,12 @@
 {
   "meta": {
-    "total_skills": 1187,
+    "total_skills": 1188,
     "total_categories": 15,
     "total_plugins": 123,
-    "active_skills_count": 8,
+    "active_skills_count": 9,
     "repo_url": "https://github.com/manal0502777401-art/skills-library",
     "pages_url": "https://manal0502777401-art.github.io/skills-library/",
-    "last_updated_utc": "2026-12-23T08:13:27Z",
+    "last_updated_utc": "2026-12-23T08:14:32Z",
     "next_scheduled_utc": "2026-12-27T06:00:00Z"
   },
   "categories": [
@@ -16,9 +16,9 @@
       "name_en": "Core & Antigravity Platform",
       "icon": "sparkles",
       "desc_ar": "المهارات المدمجة الأساسية، تخصيص الوكيل، بناء واجهات تفاعلية، وتهيئة بيئة العمل.",
-      "skill_count": 12,
+      "skill_count": 13,
       "plugin_count": 5,
-      "active_count": 7,
+      "active_count": 8,
       "plugins": [
         "antigravity-apps",
         "builtin",
@@ -15866,6 +15866,20 @@
       "added_at": "2026-12-23",
       "summary_ar": "تشغيل وإدارة «arabic thesis formatting standard» ضمن مهارات مخصصة مضافة من المستخدم.",
       "use_case_ar": "عند العمل على arabic thesis formatting standard في custom",
+      "github_file": "categories/01-core-agy/plugins/custom.md"
+    },
+    {
+      "id": "custom/tanta-law-thesis-formatting",
+      "plugin": "custom",
+      "plugin_ar": "مهارات مخصصة مضافة من المستخدم",
+      "name": "tanta-law-thesis-formatting",
+      "description": "حقوق طنطا — مهارة تنسيق الرسائل العلمية لكلية الحقوق جامعة طنطا (مستخلصة من رسالة د. أحمد - الفجوة الغذائية في مصر، 756 صفحة). تشمل إعداد الصفحة والهوامش والخطوط والأحجام والمسافات واتجاهات العربية والإنجليزية وتنسيق الحواشي السفلية (م.س.ذ / نفس المرجع / Op.Cit / Ibid) وبنية قائمة المراجع وروابط المواقع المتصلة في سطر واحد.",
+      "source": "custom",
+      "status": "active",
+      "category": "core-agy",
+      "added_at": "2026-12-23",
+      "summary_ar": "تشغيل وإدارة «tanta law thesis formatting» ضمن مهارات مخصصة مضافة من المستخدم.",
+      "use_case_ar": "عند العمل على tanta law thesis formatting في custom",
       "github_file": "categories/01-core-agy/plugins/custom.md"
     }
   ]

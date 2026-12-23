@@ -15,7 +15,7 @@
 
 | إجمالي المهارات | عدد الإضافات | المهارات المفعّلة | ملف البيانات |
 | :---: | :---: | :---: | :---: |
-| **12** | **5** | **7** | [`skills.json`](./skills.json) |
+| **13** | **5** | **8** | [`skills.json`](./skills.json) |
 
 ## 🧩 الإضافات داخل هذا القسم
 
@@ -23,7 +23,7 @@
 | :--- | :--- | :---: | :---: | :--- |
 | **`antigravity-apps`** | تطبيقات ونشر Antigravity السحابية | 2 | 📦 كتالوج | [عرض المهارات](./plugins/antigravity-apps.md) |
 | **`builtin`** | المهارات المدمجة الأساسية في Antigravity | 7 | ✅ مفعّلة (6) | [عرض المهارات](./plugins/builtin.md) |
-| **`custom`** | مهارات مخصصة مضافة من المستخدم | 1 | ✅ مفعّلة (1) | [عرض المهارات](./plugins/custom.md) |
+| **`custom`** | مهارات مخصصة مضافة من المستخدم | 2 | ✅ مفعّلة (2) | [عرض المهارات](./plugins/custom.md) |
 | **`forge-agent-lens`** | تتبع ومراقبة جلسات الوكيل عبر Forge Agent Lens | 1 | 📦 كتالوج | [عرض المهارات](./plugins/forge-agent-lens.md) |
 | **`google-antigravity-sdk`** | حزمة تطوير Antigravity SDK | 1 | 📦 كتالوج | [عرض المهارات](./plugins/google-antigravity-sdk.md) |
 
@@ -44,9 +44,10 @@
 - **`run-workflow`**: تشغيل وتنفيذ تدفقات العمل المعرّفة خطوة بخطوة داخل مساحة العمل.
 - **`web-app-development`** ✅: تصميم وبناء وتطوير تطبيقات وصفحات الويب الحديثة بـ HTML/React/Next.js.
 
-### `custom` — مهارات مخصصة مضافة من المستخدم (1)
+### `custom` — مهارات مخصصة مضافة من المستخدم (2)
 
 - **`arabic-thesis-formatting-standard`** ✅: تشغيل وإدارة «arabic thesis formatting standard» ضمن مهارات مخصصة مضافة من المستخدم.
+- **`tanta-law-thesis-formatting`** ✅: تشغيل وإدارة «tanta law thesis formatting» ضمن مهارات مخصصة مضافة من المستخدم.
 
 ### `forge-agent-lens` — تتبع ومراقبة جلسات الوكيل عبر Forge Agent Lens (1)
 

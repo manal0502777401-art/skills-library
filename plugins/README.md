@@ -7,7 +7,7 @@
 | الإضافة (Plugin) | الوظيفة بالعربية | القسم | المهارات | الحالة | الرابط |
 | :--- | :--- | :--- | :---: | :---: | :--- |
 | **`builtin`** | المهارات المدمجة الأساسية في Antigravity | [المهارات الأساسية وتخصيص Antigravity](../categories/01-core-agy/README.md) | 7 | ✅ مفعّلة (6) | [المهارات](../categories/01-core-agy/plugins/builtin.md) |
-| **`custom`** | مهارات مخصصة مضافة من المستخدم | [المهارات الأساسية وتخصيص Antigravity](../categories/01-core-agy/README.md) | 1 | ✅ مفعّلة (1) | [المهارات](../categories/01-core-agy/plugins/custom.md) |
+| **`custom`** | مهارات مخصصة مضافة من المستخدم | [المهارات الأساسية وتخصيص Antigravity](../categories/01-core-agy/README.md) | 2 | ✅ مفعّلة (2) | [المهارات](../categories/01-core-agy/plugins/custom.md) |
 | **`github`** | إدارة مستودعات GitHub وطلبات الدمج والمشاكل والأكشنز | [هندسة البرمجيات وجودة الكود و GitHub](../categories/02-swe-dev/README.md) | 1 | ✅ مفعّلة (1) | [المهارات](../categories/02-swe-dev/plugins/github.md) |
 | **`scandit-sdk`** | دمج مسح الباركود والهويات بـ Scandit SDK | [تطوير الويب وتطبيقات الجوال والألعاب](../categories/03-web-mobile/README.md) | 87 | 📦 كتالوج | [المهارات](../categories/03-web-mobile/plugins/scandit-sdk.md) |
 | **`harness-antigravity`** | أتمتة خطوط التسليم المستمر CI/CD عبر Harness | [السحابة والبنية التحتية و DevOps](../categories/04-cloud-devops/README.md) | 71 | 📦 كتالوج | [المهارات](../categories/04-cloud-devops/plugins/harness-antigravity.md) |

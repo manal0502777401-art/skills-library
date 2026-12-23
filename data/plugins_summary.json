@@ -506,10 +506,11 @@
     "category_ar": "المهارات الأساسية وتخصيص Antigravity",
     "category_folder": "categories/01-core-agy",
     "github_file": "categories/01-core-agy/plugins/custom.md",
-    "skill_count": 1,
-    "active_count": 1,
+    "skill_count": 2,
+    "active_count": 2,
     "skills": [
-      "arabic-thesis-formatting-standard"
+      "arabic-thesis-formatting-standard",
+      "tanta-law-thesis-formatting"
     ]
   },
   {

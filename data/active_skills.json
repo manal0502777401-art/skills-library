@@ -103,5 +103,19 @@
     "summary_ar": "تشغيل وإدارة «arabic thesis formatting standard» ضمن مهارات مخصصة مضافة من المستخدم.",
     "use_case_ar": "عند العمل على arabic thesis formatting standard في custom",
     "github_file": "categories/01-core-agy/plugins/custom.md"
+  },
+  {
+    "id": "custom/tanta-law-thesis-formatting",
+    "plugin": "custom",
+    "plugin_ar": "مهارات مخصصة مضافة من المستخدم",
+    "name": "tanta-law-thesis-formatting",
+    "description": "حقوق طنطا — مهارة تنسيق الرسائل العلمية لكلية الحقوق جامعة طنطا (مستخلصة من رسالة د. أحمد - الفجوة الغذائية في مصر، 756 صفحة). تشمل إعداد الصفحة والهوامش والخطوط والأحجام والمسافات واتجاهات العربية والإنجليزية وتنسيق الحواشي السفلية (م.س.ذ / نفس المرجع / Op.Cit / Ibid) وبنية قائمة المراجع وروابط المواقع المتصلة في سطر واحد.",
+    "source": "custom",
+    "status": "active",
+    "category": "core-agy",
+    "added_at": "2026-12-23",
+    "summary_ar": "تشغيل وإدارة «tanta law thesis formatting» ضمن مهارات مخصصة مضافة من المستخدم.",
+    "use_case_ar": "عند العمل على tanta law thesis formatting في custom",
+    "github_file": "categories/01-core-agy/plugins/custom.md"
   }
 ]

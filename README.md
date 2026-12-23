@@ -1,6 +1,6 @@
 # ⚡ مكتبة المهارات الشاملة (All Skills Library)
 
-> **مكتبة مرجعية ذكية ومتجددة أسبوعياً** — تضم **1,187 مهارة** عبر **15 قسماً** و**123 إضافة**، مع **شرح لكل قسم** و**شرح مختصر بالعربية لوظيفة كل مهارة قبل الاستعمال**.
+> **مكتبة مرجعية ذكية ومتجددة أسبوعياً** — تضم **1,188 مهارة** عبر **15 قسماً** و**123 إضافة**، مع **شرح لكل قسم** و**شرح مختصر بالعربية لوظيفة كل مهارة قبل الاستعمال**.
 
 ### 🖥️ [افتح لوحة التحكم التفاعلية المباشرة (Live Dashboard)](https://manal0502777401-art.github.io/skills-library/)
 
@@ -12,7 +12,7 @@
 
 | إجمالي المهارات | مفعّلة وجاهزة الآن | الأقسام والتصنيفات | الإضافات (Plugins) | آخر تحديث |
 | :---: | :---: | :---: | :---: | :---: |
-| **1,187** | ✅ **8** | **15** | **123** | `2026-12-23` |
+| **1,188** | ✅ **9** | **15** | **123** | `2026-12-23` |
 
 ## 🧭 دليل أقسام المكتبة (مطابق لتبويبات الداش بورد)
 
@@ -38,6 +38,7 @@
 | **`web-app-development`** | تصميم وبناء وتطوير تطبيقات وصفحات الويب الحديثة بـ HTML/React/Next.js. | عند بناء موقع أو تطبيق ويب أو تحسين تصميم واجهة |
 | **`github`** | إدارة مستودعات GitHub وطلبات الدمج والمشاكل وGitHub Actions عبر gh CLI. | عند مراجعة PR أو فحص CI أو البحث والعمل على مستودعات GitHub |
 | **`arabic-thesis-formatting-standard`** | تشغيل وإدارة «arabic thesis formatting standard» ضمن مهارات مخصصة مضافة من المستخدم. | عند العمل على arabic thesis formatting standard في custom |
+| **`tanta-law-thesis-formatting`** | تشغيل وإدارة «tanta law thesis formatting» ضمن مهارات مخصصة مضافة من المستخدم. | عند العمل على tanta law thesis formatting في custom |
 
 ---
 
@@ -45,7 +46,7 @@
 
 | # | القسم | شرح مختصر لنطاق القسم | المهارات | الإضافات | الداش بورد |
 | :---: | :--- | :--- | :---: | :---: | :---: |
-| `01` | ✨ **[المهارات الأساسية وتخصيص Antigravity](./categories/01-core-agy/README.md)** | المهارات المدمجة الأساسية، تخصيص الوكيل، بناء واجهات تفاعلية، وتهيئة بيئة العمل. | **12** | 5 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=core-agy) |
+| `01` | ✨ **[المهارات الأساسية وتخصيص Antigravity](./categories/01-core-agy/README.md)** | المهارات المدمجة الأساسية، تخصيص الوكيل، بناء واجهات تفاعلية، وتهيئة بيئة العمل. | **13** | 5 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=core-agy) |
 | `02` | 💻 **[هندسة البرمجيات وجودة الكود و GitHub](./categories/02-swe-dev/README.md)** | إدارة GitHub، مراجعة الكود، الاختبارات، التوثيق البرمجي، وتصميم الأنظمة. | **78** | 12 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=swe-dev) |
 | `03` | 🌐 **[تطوير الويب وتطبيقات الجوال والألعاب](./categories/03-web-mobile/README.md)** | بناء ونشر مواقع الويب، تطبيقات Flutter و Expo و Android، منصات CMS، ومحرك Unity. | **248** | 14 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=web-mobile) |
 | `04` | ☁️ **[السحابة والبنية التحتية و DevOps](./categories/04-cloud-devops/README.md)** | Google Cloud و Firebase و Railway و CI/CD وخطوط النشر وخرائط Google Maps. | **108** | 6 | [فتح](https://manal0502777401-art.github.io/skills-library/#cat=cloud-devops) |
@@ -80,5 +81,5 @@ business-finance   | ████                          36 skills ( 5 plugins
 project-mgmt       | ███                           23 skills ( 6 plugins)
 ai-research        | ██                            21 skills ( 8 plugins)
 legal-compliance   | ██                            20 skills ( 7 plugins)
-core-agy           | █                             12 skills ( 5 plugins)
+core-agy           | █                             13 skills ( 5 plugins)
 ```
